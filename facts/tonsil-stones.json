@@ -1,0 +1,87 @@
+{
+  "slug": "tonsil-stones",
+  "topic": "What are tonsil stones and why do they smell so bad?",
+  "title": "The Stones Growing In The Back Of Your Throat",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.3,
+  "outro": 0.9,
+  "gap": 0.24,
+  "music": "tension",
+  "sources": [
+    "Mahajan A, Dhanuka A, Gupta K. 'World's Largest Tonsillolith Removal: A Case Report With Literature Review of Large Tonsil Stones on Record.' Case Rep Otolaryngol 2026:5530230 (PMID 41710596, published 2026-02-16): tonsil stones (tonsilloliths) are mineralised concretions in the crypts of the palatine tonsils; usually small and asymptomatic; sometimes recurrent, large, and producing a sense of a foreign body in the throat, mild pain, heaviness and halitosis; in such cases surgical intervention may be required for permanent cure; the case removed measured 5.2 x 2.5 x 2.5 cm",
+    "Rasat A, Yilmaz SG. 'Evaluation of the Association between Smoking and Tonsillolith Characteristics Using Cone-Beam Computed Tomography.' Med Princ Pract 2026 (PMID 42684968, published 2026-09-02): tonsilloliths were detected in 29.6% of 416 dental CBCT scans (123/416); age was the strongest factor associated with prevalence and size (higher in older groups); no significant sex difference",
+    "Choi KY, Lee BS, Kim JH, Kim JJ, Jang Y, Choi JW, Lee DJ. 'Assessment of Volatile Sulfur Compounds in Adult and Pediatric Chronic Tonsillitis Patients Receiving Tonsillectomy.' Clin Exp Otorhinolaryngol 2018;11(3):210-215 (PMID 29719951, published 2018-05-04): the concentrations of the three main volatile sulfur compounds related to halitosis - hydrogen sulfide, methyl mercaptan and dimethyl sulfide - were measured in chronic tonsillitis patients and decreased significantly after tonsillectomy",
+    "Yellamma Bai K, Vinod Kumar B. 'Tonsillolith: A polymicrobial biofilm.' Med J Armed Forces India 2015;71(Suppl 1):S95-8 (PMID 26265885): a tonsillolith is a polymicrobial biofilm, i.e. a dense community of bacteria rather than a simple piece of trapped food"
+  ],
+  "lines": [
+    {
+      "text": "You can grow stones in the back of your throat.",
+      "caps": "You can *grow | *stones | in the *back | of your *throat"
+    },
+    {
+      "text": "Not kidney stones. Tonsil stones.",
+      "caps": "Not *kidney stones | *tonsil stones"
+    },
+    {
+      "text": "Your tonsils are lymph tissue, full of narrow pockets.",
+      "caps": "Your *tonsils | are *lymph tissue | full of *narrow | *pockets"
+    },
+    {
+      "text": "Food, dead cells and bacteria get stuck inside.",
+      "caps": "*Food, dead cells | and *bacteria | get *stuck | *inside"
+    },
+    {
+      "text": "The bacteria build a sticky film called a biofilm.",
+      "caps": "The *bacteria | build a *sticky film | called a | *biofilm"
+    },
+    {
+      "text": "Minerals in that debris slowly harden.",
+      "caps": "*Minerals | in that *debris | slowly *harden"
+    },
+    {
+      "text": "A pale, crumbly stone forms in the pocket.",
+      "caps": "A *pale, crumbly | *stone forms | in the *pocket"
+    },
+    {
+      "text": "Most stay tiny, and you never notice.",
+      "caps": "*Most stay *tiny | you *never | *notice"
+    },
+    {
+      "text": "Some grow until you feel something stuck.",
+      "caps": "Some *grow | until you *feel | something *stuck"
+    },
+    {
+      "text": "Then the smell starts.",
+      "caps": "Then the *smell | *starts"
+    },
+    {
+      "text": "Those bacteria release sulfur gases.",
+      "caps": "Those *bacteria | release *sulfur | *gases"
+    },
+    {
+      "text": "Hydrogen sulfide. Methyl mercaptan.",
+      "caps": "*Hydrogen sulfide | *methyl mercaptan"
+    },
+    {
+      "text": "That is why the breath turns foul.",
+      "caps": "That is *why | the *breath | turns *foul"
+    },
+    {
+      "text": "Nearly one in three adults had them on scans.",
+      "caps": "*Nearly | *one in three | *adults | had them | on *scans"
+    },
+    {
+      "text": "Most need nothing at all.",
+      "caps": "*Most need | *nothing | at *all"
+    },
+    {
+      "text": "If they keep coming back, surgery fixes it for good.",
+      "caps": "If they keep *coming back | *surgery | *fixes it | for *good"
+    },
+    {
+      "text": "So, have you ever coughed one out?",
+      "caps": "So, have *you ever | *coughed | one *out?"
+    }
+  ]
+}

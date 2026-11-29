@@ -1,0 +1,35 @@
+{
+  "slug": "brain-freeze",
+  "topic": "What happens inside when you get a brain freeze?",
+  "title": "What Happens Inside When You Get A Brain Freeze?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.8,
+  "gap": 0.22,
+  "music": "tension",
+  "sources": [
+    "International Headache Society, ICHD-3, 4.5.2 'Headache attributed to ingestion or inhalation of a cold stimulus' (ichd-3.org, accessed 2026-11-28): short-lasting frontal or temporal pain brought on immediately by a cold stimulus to the palate and/or posterior pharyngeal wall, resolving within 10 minutes; previously called ice-cream headache / brain-freeze headache",
+    "Wake Forest Baptist Medical Center, 'Neuroscientists explain how the sensation of brain freeze works' (ScienceDaily, 22 May 2013), quoting neuroscientist Dwayne Godwin: cold at the back of the throat where the internal carotid artery meets the anterior cerebral artery causes the arteries to dilate and contract; the brain has no pain receptors, and the pain is sensed by receptors in the meninges; relief by pressing the warm tongue to the roof of the mouth or drinking something tepid",
+    "Hensel O, Burow P, Mages S, Wienke A, Kraya T, Zierz S. 'Increased Blood Flow Velocity in Middle Cerebral Artery and Headache Upon Ingestion of Ice Water.' Front Neurol 2019;10:677 (PMID 31316454): drinking 200 ml of ice water raised mean blood flow velocity in the middle cerebral arteries, significantly more in volunteers who developed the headache; suggests a trigeminal-parasympathetic vasodilator reflex",
+    "Kraya T, Schulz-Ehlbeck M, Burow P, Watzke S, Zierz S. 'Prevalence and characteristics of headache attributed to ingestion or inhalation of a cold stimulus (HICS): a cross-sectional study.' Cephalalgia 2020;40(3):299-306 (PMID 31645112): 51.3% of 618 adults reported HICS; duration under 30 seconds in 92.7%",
+    "Zierz AM, Mehl T, Kraya T, Wienke A, Zierz S. 'Ice cream headache in students and family history of headache.' J Neurol 2016;263(6):1106-10 (PMID 27039390): 62% of 283 students aged 10-14 reported ice-cream headache, versus 36% of adult women and 22% of adult men"
+  ],
+  "lines": [
+    { "text": "Your brain has no pain receptors.", "caps": "your *brain | has *no | pain receptors" },
+    { "text": "So brain freeze isn't your brain hurting.", "caps": "*brain freeze | isn't your | *brain hurting" },
+    { "text": "It starts on the roof of your mouth.", "caps": "it *starts | on the *roof | of your mouth" },
+    { "text": "Ice cream hits your palate.", "caps": "*ice cream | *hits | your palate" },
+    { "text": "At the back of your throat, two arteries meet.", "caps": "at the *back | two *arteries | *meet" },
+    { "text": "Cold makes them squeeze, then flood open.", "caps": "*cold | makes them *squeeze | then *flood open" },
+    { "text": "Blood flow to your brain jumps.", "caps": "*blood flow | *jumps" },
+    { "text": "Your meninges feel that stretch.", "caps": "your *meninges | feel that | *stretch" },
+    { "text": "So the pain lands in your forehead.", "caps": "the *pain | lands in | your *forehead" },
+    { "text": "That's referred pain.", "caps": "that's *referred | *pain" },
+    { "text": "It usually lasts under thirty seconds.", "caps": "usually *under | *30 | seconds" },
+    { "text": "About half of adults get it.", "caps": "about *half | of *adults | get it" },
+    { "text": "Kids get it even more.", "caps": "*kids | get it | even *more" },
+    { "text": "Press your warm tongue to your palate.", "caps": "*warm tongue | to your | *palate" },
+    { "text": "Your brain was never freezing.", "caps": "your *brain | was *never | *freezing" }
+  ]
+}

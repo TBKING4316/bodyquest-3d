@@ -135,3 +135,10 @@ uploads:
     produced_by: local-gpu (faceless-shorts no-water project, re-rendered 2026-11-27)
     title: "What Happens If You Stop Drinking Water?"
     notes: "Revived the never-published 2026-11-16 leftover. Fixed the blown-out brain shots (S04/S05: emissive + bloom clipping) and re-rendered at 1080x1920/30fps. QA PASS with frame checks at 2/8/13/14.5/16.5/24/34.5s."
+  - file: videos/2026-11-29-brain-freeze/brain-freeze.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-11-29T21:51:20.598457+05:00"
+    produced_by: cloud
+    title: What Happens Inside When You Get A Brain Freeze?

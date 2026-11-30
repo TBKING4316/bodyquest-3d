@@ -114,8 +114,8 @@ uploads:
     thumbnail_set: true
     notes: "MAX render res=2 aa=8 shadow=4096; NaN GRADE sanitization + no DOF in x-ray/skull worlds (fixed black box + white splat saw in first pass); pill auto-fit for long labels; QA PASS incl. frame-exact hook check"
   - file: videos/2026-11-20-stare-at-sun/stare-at-sun.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
+    youtube_id: SUPERSEDED_BY_a5FIWHDb5Cc
+    visibility: superseded (stale cloud render never uploaded; topic published 2026-11-26 as a5FIWHDb5Cc) - do not upload this file
     hosted_url: -
     uploaded_at: "2026-11-20T22:00:59.168681+05:00"
     produced_by: cloud
@@ -135,10 +135,43 @@ uploads:
     produced_by: local-gpu (faceless-shorts no-water project, re-rendered 2026-11-27)
     title: "What Happens If You Stop Drinking Water?"
     notes: "Revived the never-published 2026-11-16 leftover. Fixed the blown-out brain shots (S04/S05: emissive + bloom clipping) and re-rendered at 1080x1920/30fps. QA PASS with frame checks at 2/8/13/14.5/16.5/24/34.5s."
-  - file: videos/2026-11-29-brain-freeze/brain-freeze.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: -
-    uploaded_at: "2026-11-29T21:51:20.598457+05:00"
-    produced_by: cloud
+  - file: episodes/2026-11-29-brain-freeze/video.mp4
+    file_hash: A79BFEBE5F74BA3E0C9C1CAA9708403A227AA1C7A4B3E5EC463AEB1E1EC3B833
+    youtube_id: DELETED_DUPLICATE_t6AReQvDh_c
+    visibility: "duplicate - deleted 2026-11-30 (topic already PUBLIC as 216oKB8bwLM since 2026-11-29 10:00Z)"
+    hosted_url: "-"
+    uploaded_at: "2026-11-30T11:10:00Z"
+    deleted_at: "2026-11-30T11:28:00Z"
+    produced_by: cloud (2026-11-29 render, artifact recovered into episode folder)
     title: What Happens Inside When You Get A Brain Freeze?
+    notes: "CAUGHT BEFORE PUBLISHING: the pending upload was posted private+publishAt 18:00 PKT, then the live channel listing showed the same topic/title already public as 216oKB8bwLM (published 2026-11-29 10:00Z, 127 views). Uploaded copy t6AReQvDh_c (0 views, private) deleted via Data API to avoid duplicate-content risk. facts/brain-freeze bundle stays QA'd in the bank."
+  # --- ledger reconciliation 2026-11-30: videos found live on the channel that manual
+  # sessions uploaded without writing this ledger. Recorded for dedupe + accurate quota counts.
+  - file: (manual upload; no local file)
+    youtube_id: FygTUrJAe50
+    visibility: public (immediate)
+    uploaded_at: "2026-11-28T06:10:34Z"
+    produced_by: manual session (outside this runner)
+    title: "What Happens If You Stay Awake 24 Hours? 😳"
+    notes: "found via Data API 2026-11-30; 408 views, 10 likes by then"
+  - file: (manual upload; no local file)
+    youtube_id: 9uRwOsN4Lqc
+    visibility: public (immediate)
+    uploaded_at: "2026-11-29T13:00:09Z"
+    produced_by: manual session (outside this runner)
+    title: "What Happens If You Never Wash Your Belly Button?"
+    notes: "found via Data API 2026-11-30; 1,693 views, 35 likes, 1 comment by then (best performer of the week)"
+  - file: (manual upload; no local file)
+    youtube_id: FVBAJ2-2YwA
+    visibility: "private (publishAt 2026-12-01T10:00:00Z = 15:00 PKT)"
+    uploaded_at: "2026-11-29T02:36:21Z"
+    produced_by: manual session (outside this runner)
+    title: "What Happens If You Swallow A Cherry Pit?"
+    notes: "found via Data API 2026-11-30; scheduled"
+  - file: (manual upload; no local file)
+    youtube_id: kqUNpq2Cm_g
+    visibility: "private (publishAt 2026-12-01T13:00:00Z = 18:00 PKT)"
+    uploaded_at: "2026-11-29T02:39:42Z"
+    produced_by: manual session (outside this runner)
+    title: "What Happens If You Hold In A Cough?"
+    notes: "found via Data API 2026-11-30; scheduled"

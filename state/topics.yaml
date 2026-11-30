@@ -80,8 +80,10 @@ ideas:
     why: universal experience + real mechanism (sphenopalatine ganglioneuralgia, anterior cerebral artery dilation studies); mystery-to-science structure
     used: true
     used_on: "2026-11-29"
-    youtube_id: PENDING_UPLOAD
+    published_on: "2026-11-29"
+    youtube_id: 216oKB8bwLM
     produced_by: cloud
+    notes: "already PUBLIC on the channel since 2026-11-29 10:00Z (216oKB8bwLM); the 2026-11-29 cloud re-render could not upload (revoked OAuth), and the local recovery upload t6AReQvDh_c was deleted on 2026-11-30 as a duplicate before it went live"
   - topic: What happens if you hold in a fart?
     score: 80
     why: funny + gross + shareable; composition/absorption documented; rare spontaneous pneumoscrotum case reports give real evidence
@@ -104,7 +106,35 @@ ideas:
   - topic: What happens if you never wash your belly button?
     score: 79
     why: gross archetype; omphalolith case reports + the 2019 navel-biome study (2,300+ species); discovery moment is powerful
-    used: false
+    used: true
+    used_on: "2026-11-29"
+    youtube_id: 9uRwOsN4Lqc
+    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+    notes: "PUBLIC 2026-11-29 13:00Z; 1,693 views by 2026-11-30. Was still marked used:false here - fixed so the cloud cannot duplicate it."
+  - topic: What happens if you swallow a cherry pit?
+    score: 76
+    why: common panic moment; documented obstruction/perforation case reports; strong x-ray + gut-journey visual
+    used: true
+    used_on: "2026-11-29"
+    youtube_id: FVBAJ2-2YwA
+    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+    notes: "private + publishAt 2026-12-01T10:00Z (15:00 PKT)"
+  - topic: What happens if you hold in a cough?
+    score: 75
+    why: relatable suppression scenario; documented barotrauma/pneumothorax case reports; airway visuals
+    used: true
+    used_on: "2026-11-29"
+    youtube_id: kqUNpq2Cm_g
+    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+    notes: "private + publishAt 2026-12-01T13:00Z (18:00 PKT)"
+  - topic: What happens if you stay awake for 24 hours?
+    score: 77
+    why: extreme scenario; documented cognitive/immune effects after 24h wakefulness; strong before/after framing
+    used: true
+    used_on: "2026-11-28"
+    youtube_id: FygTUrJAe50
+    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+    notes: "PUBLIC 2026-11-28 06:10Z; title carries an emoji (legacy packaging)"
   - topic: What happens to your body if you sit for 24 hours straight?
     score: 76
     why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard

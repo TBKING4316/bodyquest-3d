@@ -63,6 +63,24 @@ def uploads_entries():
 
 
 def fetch_youtube():
+    """Live stats via the official API. When the OAuth token is revoked (the app is
+    still in OAuth 'Testing' mode, so refresh tokens die every 7 days), fall back to
+    state/live_stats.json, which the daily agent fills through the Zapier YouTube
+    connection. The report is never skipped because of a dead token."""
+    try:
+        return _fetch_youtube_api()
+    except Exception as e:
+        snap = read(ROOT + r"\state\live_stats.json")
+        if not snap.strip():
+            raise
+        j = json.loads(snap)
+        chan = dict(j["channel"])
+        chan["stats_source"] = "zapier snapshot (official API token revoked)"
+        print(f"report stats fallback: {type(e).__name__}: {str(e)[:120]}", file=sys.stderr)
+        return chan, j["videos"]
+
+
+def _fetch_youtube_api():
     yt = get_service()
     ch = yt.channels().list(part="snippet,statistics,contentDetails", id=CHANNEL_ID).execute()["items"][0]
     st = ch["statistics"]

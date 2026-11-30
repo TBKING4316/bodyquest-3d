@@ -1,0 +1,22 @@
+{
+  "fetched_at": "2026-11-30T11:26:59Z",
+  "source": "Zapier YouTubeV4CLIAPI raw GET (channels/playlistItems/videos) because token.json refresh is revoked",
+  "channel": {
+    "title": "BodyQuest 3D",
+    "subs": 22,
+    "views": 17776,
+    "videos": 19,
+    "hidden_subs": false
+  },
+  "videos": [
+    {"id": "9uRwOsN4Lqc", "title": "What Happens If You Never Wash Your Belly Button?", "status": "public", "publishAt": null, "publishedAt": "2026-11-29T13:00:09Z", "views": 1693, "likes": 35, "comments": 1},
+    {"id": "216oKB8bwLM", "title": "What Happens Inside When You Get A Brain Freeze?", "status": "public", "publishAt": null, "publishedAt": "2026-11-29T10:00:24Z", "views": 127, "likes": 1, "comments": 0},
+    {"id": "kqUNpq2Cm_g", "title": "What Happens If You Hold In A Cough?", "status": "private", "publishAt": "2026-12-01T13:00:00Z", "publishedAt": "2026-11-29T02:39:42Z", "views": 0, "likes": 0, "comments": 0},
+    {"id": "FVBAJ2-2YwA", "title": "What Happens If You Swallow A Cherry Pit?", "status": "private", "publishAt": "2026-12-01T10:00:00Z", "publishedAt": "2026-11-29T02:36:21Z", "views": 0, "likes": 0, "comments": 0},
+    {"id": "FygTUrJAe50", "title": "What Happens If You Stay Awake 24 Hours? 😳", "status": "public", "publishAt": null, "publishedAt": "2026-11-28T06:10:34Z", "views": 408, "likes": 10, "comments": 0},
+    {"id": "lYlhRrj_PRE", "title": "What Happens If You Stop Drinking Water? 💧", "status": "public", "publishAt": null, "publishedAt": "2026-11-27T10:00:23Z", "views": 128, "likes": 2, "comments": 0},
+    {"id": "a5FIWHDb5Cc", "title": "What Happens If You Stare At The Sun?", "status": "public", "publishAt": null, "publishedAt": "2026-11-26T10:00:17Z", "views": 126, "likes": 2, "comments": 0},
+    {"id": "YATY5kQUWYQ", "title": "What Happens If You Hold In A Fart? 💨", "status": "public", "publishAt": null, "publishedAt": "2026-11-25T06:10:29Z", "views": 1395, "likes": 21, "comments": 2},
+    {"id": "jJcMCIWjY20", "title": "What Happens If You Hold In A Cough? 🤫", "status": "public", "publishAt": null, "publishedAt": "2026-11-24T06:10:06Z", "views": 715, "likes": 7, "comments": 0}
+  ]
+}

@@ -37,8 +37,11 @@ export function kitchen(E) {
 export function xrayMaterial(color = '#4FD1E8', strength = 1) {
   return new THREE.ShaderMaterial({
     uniforms: { uCol: { value: new THREE.Color(color) }, uS: { value: strength } }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
-    vertexShader: 'varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }',
-    fragmentShader: 'uniform vec3 uCol; uniform float uS; varying vec3 vN; varying vec3 vV; void main(){ float f = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), 2.2); gl_FragColor = vec4(uCol * (0.06 + f * 1.6) * uS, 1.0); }',
+    // NaN-safe: marching-cubes bodies can carry a degenerate normal, and one NaN pixel in the
+    // additive x-ray pass blooms into a hard white box (seen 2026-11-30). Sanitize normal + colour
+    // here so a bad triangle can never reach the bloom chain.
+    vertexShader: 'varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); vec3 n = normalize(normalMatrix * normal); if (n.x != n.x || n.y != n.y || n.z != n.z || length(n) < 0.5) n = vec3(0.0, 1.0, 0.0); vN = n; vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }',
+    fragmentShader: 'uniform vec3 uCol; uniform float uS; varying vec3 vN; varying vec3 vV; void main(){ vec3 n = normalize(vN); vec3 v = normalize(vV); float d = dot(n, v); if (d != d) d = 0.0; float f = pow(clamp(1.0 - abs(d), 0.0, 1.0), 2.2); vec3 c = uCol * (0.06 + f * 1.6) * uS; if (c.r != c.r || c.g != c.g || c.b != c.b) c = vec3(0.0); gl_FragColor = vec4(clamp(c, 0.0, 3.0), 1.0); }',
   });
 }
 export function xrayStage(E) {

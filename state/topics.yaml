@@ -75,6 +75,9 @@ ideas:
     score: 83
     why: top gross-but-fascinating archetype; tonsilloliths documented (volatile sulfur compounds); huge search demand, people discover they have them mid-video
     used: false
+    ready: true
+    authored_on: "2026-12-01"
+    notes: "facts/tonsil-stones.json + shots.js + claims.csv + qa.md all committed 2026-12-01 (QA PASS at MAX res=2 aa=8 shadow=4096). Fixed in authoring: white NaN bloom box on the x-ray chest (xrayMaterial sanitized in the skill template too) and the stone that read as crumpled paper (stoneShape). CLOUD-READY - next run films it."
   - topic: What happens inside when you get a brain freeze?
     score: 80
     why: universal experience + real mechanism (sphenopalatine ganglioneuralgia, anterior cerebral artery dilation studies); mystery-to-science structure

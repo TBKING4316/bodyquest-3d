@@ -24,8 +24,8 @@
       "caps": "Not *kidney stones | *tonsil stones"
     },
     {
-      "text": "Your tonsils are lymph tissue, full of narrow pockets.",
-      "caps": "Your *tonsils | are *lymph tissue | full of *narrow | *pockets"
+      "text": "Your tonsils are full of narrow pockets called crypts.",
+      "caps": "Your *tonsils | are full of *narrow | *pockets | called *crypts"
     },
     {
       "text": "Food, dead cells and bacteria get stuck inside.",
@@ -68,8 +68,8 @@
       "caps": "That is *why | the *breath | turns *foul"
     },
     {
-      "text": "Nearly one in three adults had them on scans.",
-      "caps": "*Nearly | *one in three | *adults | had them | on *scans"
+      "text": "Nearly one in three people had them on scans.",
+      "caps": "*Nearly | *one in three | *people | had them | on *scans"
     },
     {
       "text": "Most need nothing at all.",

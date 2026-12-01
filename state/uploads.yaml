@@ -175,3 +175,10 @@ uploads:
     produced_by: manual session (outside this runner)
     title: "What Happens If You Hold In A Cough?"
     notes: "found via Data API 2026-11-30; scheduled"
+  - file: videos/2026-12-01-tonsil-stones/tonsil-stones.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-01T18:40:59.596248+05:00"
+    produced_by: cloud
+    title: The Stones Growing In The Back Of Your Throat

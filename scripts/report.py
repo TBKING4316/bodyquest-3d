@@ -218,8 +218,9 @@ def build_daily():
         L.append("  " + fmt_vid(v))
     L.append("")
     L.append("NEXT ACTIONS (automatic)")
-    L.append("  - Today's video goes public at 18:00 PKT automatically (no action needed).")
-    L.append("  - Tomorrow's run (16:00 PKT) produces/uploads video #4 into the next free slot.")
+    L.append("  - Cloud runs 07:30/10:30/13:30 UTC film the next READY topic (facts json + QA'd shots.js) and")
+    L.append("    schedule it private + publishAt = next free evening slot (15/18/21 PKT).")
+    L.append("  - The local 16:00 PKT run is fallback production only (cloud produced nothing) + authoring + reports.")
     L.append("")
     L.extend(ypp_block(chan))
     L.append("")
@@ -292,11 +293,22 @@ def build_weekly():
     return txt
 
 
-def build_monthly():
-    """Complete detailed month report: every video, every action, all stats."""
-    now = now_pkt()
-    month_start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
-    month_name = f"{now:%B %Y}"
+def build_monthly(month=None):
+    """Complete detailed month report: every video, every action, all stats.
+    `month` = "YYYY-MM"; defaults to the current month. On the 1st of a month the daily run
+    passes the month that just ended (a report about a 0-day-old month is useless)."""
+    now = now_pkt().replace(tzinfo=None)  # month maths stays naive; journal dates are naive too
+    if month:
+        try:
+            y, m = (int(x) for x in str(month).split("-")[:2])
+            month_start = datetime(y, m, 1)
+        except Exception:
+            month_start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    else:
+        month_start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    nxt = (month_start.replace(day=28) + timedelta(days=4)).replace(day=1)
+    month_end = min(nxt - timedelta(days=1), now)
+    month_name = f"{month_start:%B %Y}"
     chan, vids = fetch_youtube()
     append_stats_history(chan)
     now_s, old_s = stats_delta(31)
@@ -312,13 +324,13 @@ def build_monthly():
             d = datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone(PKT).replace(tzinfo=None)
         except ValueError:
             continue
-        if d.year == now.year and d.month == now.month:
+        if d.year == month_start.year and d.month == month_start.month:
             month_vids.append(v)
 
     # all journal lines of the month
     month_lines = []
     d = month_start
-    while d <= now:
+    while d <= month_end:
         month_lines += journal_lines(d.strftime("%Y-%m-%d"))
         d += timedelta(days=1)
 
@@ -337,7 +349,7 @@ def build_monthly():
     L.append(f"BODYQUEST 3D - MONTHLY COMPLETE REPORT - {month_name}")
     L.append("=" * 56)
     L.append("")
-    L.append(f"Period: {month_start:%Y-%m-%d} to {now:%Y-%m-%d} (PKT)")
+    L.append(f"Period: {month_start:%Y-%m-%d} to {month_end:%Y-%m-%d} (PKT)")
     L.append("")
     L.append("CHANNEL TOTALS (live from YouTube)")
     L.append(f'  {chan["title"]} (@bodyquest_3d)')
@@ -392,7 +404,7 @@ def build_monthly():
     L.append("  - daily cadence + QA gate before every upload")
     L.append("")
     L.append("SYSTEM HEALTH")
-    L.append("  - local daily task: scheduled 16:00 PKT | cloud fallback: cron 20:00 UTC")
+    L.append("  - local daily task: 16:00 PKT (fallback + authoring + reports) | cloud production: cron 07:30/10:30/13:30 UTC")
     L.append("  - reporting: daily + Friday weekly + 1st-of-month monthly, all emailed")
     txt = "\n".join(L)
     with open(ROOT + r"\state\report_monthly.md", "w", encoding="utf-8") as f:
@@ -406,4 +418,7 @@ if __name__ == "__main__":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, ValueError):
         pass
-    print({"weekly": build_weekly, "monthly": build_monthly}.get(mode, build_daily)())
+    if mode == "monthly":
+        print(build_monthly(sys.argv[2] if len(sys.argv) > 2 else None))
+    else:
+        print({"weekly": build_weekly}.get(mode, build_daily)())

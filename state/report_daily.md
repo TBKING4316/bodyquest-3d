@@ -1,4 +1,4 @@
-BODYQUEST 3D - DAILY REPORT - 2026-11-30
+BODYQUEST 3D - DAILY REPORT - 2026-12-01
 ==============================================
 
 CHANNEL
@@ -6,7 +6,11 @@ CHANNEL
   Subscribers: 22 | Total views: 17776 | Videos: 19
 
 TODAY'S WORK (from journal)
-  (no journal lines today - daily run may not have executed yet)
+  2026-12-01 | CLOUD | BLOCKED: GitHub Actions daily run 46505731119 (2026-11-30 20:24Z) failed in the check step with rc=2 'NO READY TOPIC - no unused topic has both facts/<slug>.json and facts/<slug>.shots.js'. No cloud 
+  2026-12-01 | AUTHOR | tonsil-stones finished + QA PASS: facts/tonsil-stones.json + shots.js + claims.csv + qa.md committed. Sheet review at MAX (res=2 aa=8 shadow=4096, 47 frames) caught and fixed two real defects: (1) a
+  2026-12-01 | QUOTA | uploads today (PKT) = 0/3; local fallback skipped because at the quota check no unused topic had BOTH facts json + QA'd shots.js (queue was dry). Today's public slots are already covered by scheduled
+  2026-12-01 | REPORT | report.py daily + monthly(2026-11) generated; report.py patched so 'monthly YYYY-MM' reports the month that just ended (on the 1st the current-month report is empty) and the SYSTEM HEALTH line shows
+  2026-12-01 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false, account disabled 2026-11-16) - no Zapier calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
 
 UPLOAD / PUBLISH PIPELINE
   - ""What Happens If You Stop Drinking Water?"" (lYlhRrj_PRE) | "private (publishAt 2026-11-27T10:00:00Z = 15:00 PKT)"
@@ -22,15 +26,16 @@ RECENT VIDEOS (live from YouTube)
   - "What Happens If You Stop Drinking Water? 💧" (lYlhRrj_PRE) - PUBLIC - 128 views, 2 likes, 0 comments
 
 NEXT ACTIONS (automatic)
-  - Today's video goes public at 18:00 PKT automatically (no action needed).
-  - Tomorrow's run (16:00 PKT) produces/uploads video #4 into the next free slot.
+  - Cloud runs 07:30/10:30/13:30 UTC film the next READY topic (facts json + QA'd shots.js) and
+    schedule it private + publishAt = next free evening slot (15/18/21 PKT).
+  - The local 16:00 PKT run is fallback production only (cloud produced nothing) + authoring + reports.
 
 FIRST RUPEE TRACKER (YouTube Partner Program = when money can start)
   Path A: 1,000 subs + 4,000 public watch-hours | Path B: 10M Shorts views in 90 days
   Subscribers: 22/1,000 (2%)
   Lifetime views: 17776
-  Current pace: 1.1 subs/day, 971 views/day (over last 17 days)
-  Projected 1,000-subs date at this pace: 11 Jun 2029
+  Current pace: 1.0 subs/day, 917 views/day (over last 18 days)
+  Projected 1,000-subs date at this pace: 05 Aug 2029
   Money begins ONLY after YPP approval; AdSense linking is done on the PC (no phone needed until eligibility nears).
 
-  report generated 2026-11-30T16:30:47.471030+05:00
+  report generated 2026-12-01T17:44:17.646176+05:00

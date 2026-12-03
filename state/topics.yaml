@@ -57,7 +57,7 @@ ideas:
     why: fear archetype + real Pseudomonas/corneal-ulcer case reports (CDC/FDA warnings); millions of contact wearers personally affected - high share rate
     used: true
     used_on: "2026-11-16"
-    produced_by: local (direct user order: 'make new content, ultra max detailed, check before upload')
+    produced_by: "local (direct user order: 'make new content, ultra max detailed, check before upload')"
     claimed_by: opencode-direct  # produced + uploaded directly by the interactive session, NOT the 16:00 runner
   - topic: What happens if you stare at the sun?
     score: 84
@@ -75,9 +75,10 @@ ideas:
     score: 83
     why: top gross-but-fascinating archetype; tonsilloliths documented (volatile sulfur compounds); huge search demand, people discover they have them mid-video
     used: true
-    used_on: "2026-12-01"
-    youtube_id: PENDING_UPLOAD
+    used_on: "2026-12-03"
+    youtube_id: lO4Q-Qp-WRw
     produced_by: cloud
+    uploaded_by: local-catchup
     ready: true
     authored_on: "2026-12-01"
     notes: "facts/tonsil-stones.json + shots.js + claims.csv + qa.md all committed 2026-12-01 (QA PASS at MAX res=2 aa=8 shadow=4096). Fixed in authoring: white NaN bloom box on the x-ray chest (xrayMaterial sanitized in the skill template too) and the stone that read as crumpled paper (stoneShape). CLOUD-READY - next run films it."
@@ -145,4 +146,49 @@ ideas:
     score: 76
     why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
     used: false
+
+  # --- reconciled 2026-12-03: topics already PUBLISHED by manual sessions (not in the slate) ---
+  - topic: What happens if you turn the volume up too loud?
+    score: 78
+    why: everyday habit + documented noise-induced hearing loss (WHO/NIH); strong "you are doing this right now" hook
+    used: true
+    used_on: "2026-12-02"
+    youtube_id: UI3lSZCCXnY
+    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+    notes: "private + publishAt 2026-12-06T20:00Z"
+  - topic: What happens if you get sunburned?
+    score: 77
+    why: universal summer/UV exposure; documented UV DNA damage + inflammation; strong skin cross-section visuals
+    used: true
+    used_on: "2026-12-02"
+    youtube_id: 9ZJleUqyGL8
+    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+    notes: "private + publishAt 2026-12-05T20:00Z"
+  - topic: What happens if you eat a ghost pepper?
+    score: 79
+    why: capsaicin receptor science + documented Scoville scale; extreme-reaction archetype, very shareable
+    used: true
+    used_on: "2026-12-02"
+    youtube_id: iv_0sS78S3Y
+    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+    notes: "private + publishAt 2026-12-04T20:00Z"
+  - topic: What happens if you eat moldy bread?
+    score: 76
+    why: gross-but-fascinating food-safety scenario; documented mycotoxin risk (WHO/EFSA); strong macro mould visuals
+    used: true
+    used_on: "2026-12-02"
+    youtube_id: jIgb9-skta4
+    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+    notes: "private + publishAt 2026-12-03T20:00Z"
+  - topic: What happens if you hold your breath too long?
+    score: 81
+    why: >-
+      fear/health-scare archetype with a counterintuitive mechanism (CO2, not oxygen, drives the
+      urge; hyperventilation removes the warning) and documented deaths (MMWR 2015: 16 cases in
+      NY State, 1988-2011). Reuses the lungs/x-ray/vessel kit; no new sets.
+    used: false
+    authored_on: "2026-12-03"
+    ready: true
+    notes: "facts/hold-breath.json + shots.js + claims.csv + qa.md committed 2026-12-03 (QA PASS at MAX res=2 aa=8 shadow=4096, review/max3.jpg). 45.81 s, 15 shots. CLOUD-READY - next cloud run films it."
+
 last_refreshed: "2026-11-15"

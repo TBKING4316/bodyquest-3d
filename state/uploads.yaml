@@ -227,3 +227,10 @@ uploads:
     produced_by: local MAX re-render (cloud render failed QA, fixed + re-rendered)
     title: What Happens If You Hold Your Breath Too Long?
     notes: "cloud artifact 47287205492 had broken face geometry at S09/S10; S09/S10 rewritten, full MAX re-render (GPU, res=2 aa=8 shadow=4096), sheet QA PASS, uploaded via Zapier (OAuth revoked)"
+  - file: videos/2026-12-04-cold-water/cold-water.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-04T22:17:45.316524+05:00"
+    produced_by: cloud
+    title: What Happens If You Drink Only Cold Water?

@@ -98,3 +98,4 @@
 2026-12-03 | STATS | refreshed state/live_stats.json through Zapier (channels/playlistItems/videos): 22 subs, 18,410 views, 21 videos; cherry-pit now public (5 views), hold-cough public (25). Report now shows live data instead of the 2026-11-30 fallback. | state/live_stats.json | - | - | COMPLETE
 2026-12-03 | REPORT | report.py daily generated (live stats) and emailed to the private report address: subject 'BodyQuest 3D - Daily Report 2026-12-03'. Separate ALERT email sent: 'BodyQuest 3D ALERT: 2 cloud runs failed on a dry queue + 4 unledgered uploads'. | state/report_daily.md | - | - | COMPLETE
 2026-12-03 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false) - no Zapier Facebook calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
+2026-12-04 | CLOUD-DAILY | What happens if you hold your breath too long? (cloud render+upload) | videos/2026-12-04-hold-breath/hold-breath.mp4 | PENDING_UPLOAD | pending_upload_local | 45.8s hosted: -

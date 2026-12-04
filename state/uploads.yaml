@@ -218,3 +218,10 @@ uploads:
     produced_by: manual session (outside this runner)
     title: "What Happens If You Eat Moldy Bread?"
     notes: "found via Data API 2026-12-03; scheduled publish 20:00Z (01:00 PKT) - left as scheduled, flagged in the report"
+  - file: videos/2026-12-04-hold-breath/hold-breath.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-04T13:14:03.314378+05:00"
+    produced_by: cloud
+    title: What Happens If You Hold Your Breath Too Long?

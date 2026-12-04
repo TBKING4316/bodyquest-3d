@@ -188,10 +188,10 @@ ideas:
       NY State, 1988-2011). Reuses the lungs/x-ray/vessel kit; no new sets.
     used: true
     used_on: "2026-12-04"
-    youtube_id: PENDING_UPLOAD
-    produced_by: cloud
+    youtube_id: Rs2E2yd4BFs
+    produced_by: local MAX re-render (cloud render failed QA, fixed + re-rendered)
     authored_on: "2026-12-03"
     ready: true
-    notes: "facts/hold-breath.json + shots.js + claims.csv + qa.md committed 2026-12-03 (QA PASS at MAX res=2 aa=8 shadow=4096, review/max3.jpg). 45.81 s, 15 shots. CLOUD-READY - next cloud run films it."
+    notes: "facts/hold-breath.json + shots.js + claims.csv + qa.md committed 2026-12-03 (QA PASS at MAX res=2 aa=8 shadow=4096, review/max3.jpg). 45.81 s, 15 shots. 2026-12-04: cloud S09/S10 face geometry was broken - shots rewritten (near-frontal, head yaw <= 18 deg, apple out of frame), full MAX re-render, sheet QA PASS (review/max4.jpg), uploaded private + publishAt 2026-12-04T16:00Z via Zapier = Rs2E2yd4BFs."
 
 last_refreshed: "2026-11-15"

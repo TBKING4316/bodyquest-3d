@@ -68,3 +68,20 @@ filmable episode. Project: `C:\Users\TB KING\faceless-shorts\hold-breath`
 
 ## Verdict
 RESULT: PASS - cloud-ready. Not rendered or uploaded by this local run (authoring only).
+
+## 2026-12-04 - cloud render failed local QA, fixed and re-rendered at MAX
+The 2026-12-04 cloud run (Actions 47287205492) produced the MP4 but could not upload (revoked
+OAuth). Frame QA of the actual artifact found a hard defect the 2026-12-03 sheet missed:
+- S09 (24.6-27.2 s): head turned 34 deg only ~0.5 m from the lens -> eyeball and eyebrow
+  detached outside the cheek, hairline cutting the face. Unusable.
+- S10 (27.0-29.0 s): same head-away pose plus a red prop (apple) blown up at the left edge.
+Fixes in `facts/hold-breath.shots.js` (and the local project):
+- S09: head yaw 34 -> 8 deg, camera near-frontal at ~1.0-1.2 m, lids fully closed (-0.05),
+  gentle head drop + blackout kept.
+- S10: head yaw 46 -> 14 deg, camera pulled back to a clean medium shot, apple out of frame;
+  eyes now open at 0.0 so the "first breath is water" beat reads.
+Re-QA: `review/fix1..fix6` frame checks + a fresh 23-frame sheet at MAX (`review/max4.jpg`,
+QS='&res=2&aa=8&shadow=4096', 1080x1920). Face geometry clean in every frame, hook at 0.8 s,
+final warning frame clean. Full re-render 1099 frames (45.79 s), GPU (no SOFTWARE_GL).
+RESULT: PASS. Uploaded private + publishAt 2026-12-04T16:00Z = Rs2E2yd4BFs (via Zapier; the
+official OAuth token is still revoked).

@@ -1,51 +1,65 @@
-BODYQUEST 3D - WEEKLY REPORT - week ending 2026-11-13
+BODYQUEST 3D - WEEKLY REPORT - week ending 2026-12-04
 ==================================================
 
 GROWTH (7 days)
-  Subscribers: 4 (+0 this week)
-  Total views: 1273 (+0 this week)
-  Videos: 1
+  Subscribers: 22 (+0 this week)
+  Total views: 18410 (+634 this week)
+  Videos: 21
 
 VIDEOS THIS WEEK (live stats)
-  - "What Happens When You Crack Your Knuckles?" (BOG831RQY3c) - scheduled public 14 Nov 2026 18:00 PKT - 0 views, 0 likes, 0 comments
-  - "What Happens If You Hold In A Sneeze?" (OgKfUT0gGH0) - PUBLIC - 1414 views, 37 likes, 1 comments
-  - "What Happens If You Sleep Only 5 Hours?" (86t9S_JerWA) - scheduled public 13 Nov 2026 18:00 PKT - 3 views, 0 likes, 0 comments
+  - "The Stones Growing In The Back Of Your Throat" (lO4Q-Qp-WRw) - scheduled public 03 Dec 2026 18:00 PKT - 0 views, 0 likes, 0 comments
+  - "What Happens If You Turn The Volume Up?" (UI3lSZCCXnY) - scheduled public 07 Dec 2026 01:00 PKT - 0 views, 0 likes, 0 comments
+  - "What Happens If You Get Sunburned?" (9ZJleUqyGL8) - scheduled public 06 Dec 2026 01:00 PKT - 0 views, 0 likes, 0 comments
+  - "What Happens If You Eat A Ghost Pepper?" (iv_0sS78S3Y) - scheduled public 05 Dec 2026 01:00 PKT - 0 views, 0 likes, 0 comments
+  - "What Happens If You Eat Moldy Bread?" (jIgb9-skta4) - scheduled public 04 Dec 2026 01:00 PKT - 0 views, 0 likes, 0 comments
+  - "What Happens If You Hold In A Cough?" (kqUNpq2Cm_g) - PUBLIC - 25 views, 0 likes, 0 comments
+  - "What Happens If You Swallow A Cherry Pit?" (FVBAJ2-2YwA) - PUBLIC - 5 views, 0 likes, 0 comments
+  - "What Happens If You Never Wash Your Belly Button?" (9uRwOsN4Lqc) - PUBLIC - 2004 views, 37 likes, 1 comments
 
 TOP PERFORMER
-  "What Happens If You Hold In A Sneeze?" - 1414 views, 37 likes
+  "What Happens If You Never Wash Your Belly Button?" - 2004 views, 37 likes
 
 WORK LOG (last 7 days, from journal)
-  2026-11-13 | BRAND | handle @BodyQuest3D NOT changed: automation cannot commit (publish stays disabled; signal binding won't register; only 2 handle changes/14 days) - optional manual step for user | 
-  2026-11-13 | SYSTEM | Studio Settings modal (upload defaults) blocked on content load failure (flaky network); per-video settings (madeForKids=false, category 27) already cover criticals | - | - | - |
-  2026-11-13 | SYSTEM | run_daily.cmd pinned to free model opencode/glm-5.3-flash-free (insufficient-balance failure fixed); skip-if-produced-ahead rule active | - | - | - | COMPLETE
-  2026-11-13 | BACKLOG | swallow-gum shots.js authored + locally QA'd (voice 33.28s, 91/91 words, 3 sheet reviews: mass emissive/fov fix, camera pullbacks, pill copy corrected to source); claims.csv + q
-  2026-11-13 | BRAND | channel-wide AUDIENCE set via API: channels.update selfDeclaredMadeForKids=false (verified madeForKids=false at channel level) | - | - | - | COMPLETE
-  2026-11-13 | BRAND | HANDLE CHANGED: @BodyQuest3D unavailable (owned by other channel UCA2B5GYyhk9w); committed @BodyQuest_3D via Studio customization page (React form: native value setter + input/cha
-  2026-11-13 | SYSTEM | Studio recipes proven: (a) settings content ONLY readable via shadow-piercing deepText on ytcp-settings-dialog; (b) save works even with stray "Oops/Retry" banner; (c) customizat
-  2026-11-13 | BRAND | upload defaults SAVED successfully (Settings dialog "All changes saved." toast + dialog closed): desc 0/5000, tags human body/science facts/what happens if/3d animation/education,
-  2026-11-13 | BRAND | AVATAR CORRECTION: prior session's avatar change had NOT actually taken (image at the "new" URL still showed old Entertainment-with-king logo — caught by downloading + visually in
-  2026-11-12 | DAILY | What happens if you sleep only 5 hours a night? (score 82) | videos/2026-11-12-sleep-5-hours/sleep-5-hours.mp4 | 86t9S_JerWA | private | COMPLETE
-  2026-11-12 | SYSTEM | never-stop autopilot live: Task Scheduler "BodyQuest 3D - Daily Autopilot" daily 16:00 + StartWhenAvailable catch-up, logs state/autopilot.log | - | - | - | COMPLETE
-  2026-11-12 | SYSTEM | notifications: email ACTIVE ([report-email], test delivered); WhatsApp pending user auth | - | - | - | IN_PROGRESS
-  2026-11-12 | SYSTEM | cloud fallback built: repo (channel+state+facts bank+skill engine+runner+workflow) committed; waiting GitHub auth to push + first run | - | - | - | IN_PROGRESS
-  2026-11-12 | SYSTEM | adopted youtube-master skill: channel-config.json, ledger.jsonl (2 migrated), episodes/ layout, QA gate, official-API upload path (pending client_secret.json from user; Zapier st
-  2026-11-12 | SYSTEM | CLOUD FALLBACK VERIFIED: full render pipeline on GitHub ubuntu runner (897 frames + mix, ~14 min, 2x local speed); remaining fix: git push rebase in commit step | - | - | - | COM
-  2026-11-12 | SYSTEM | official YouTube API connected: "Connected: Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"; token.json saved (gitignored); YT_TOKEN secret set for direct cloud upload; daily
-  2026-11-12 | SYSTEM | monetization guard added to channel-config.json (YPP rules: original assets, sourced claims, honest packaging, QA gate, daily public cadence) | - | - | - | COMPLETE
-  2026-11-12 | SYSTEM | cloud force test #2 SUCCESS with direct-upload wiring (token restore + google libs); upload_video.py now picks collision-free slots; schedule_videos.py added | - | - | - | COMPLE
-  2026-11-12 | SYSTEM | backlog scheduled via official API (user approved): OgKfUT0gGH0 publishAt Nov 12 13:00Z (18:00 PKT), 86t9S_JerWA Nov 13 13:00Z | OgKfUT0gGH0 | publishAt scheduled | - | COMPLETE
-  2026-11-12 | SYSTEM | crack-knuckles shots.js authored + locally QA'd (2 sheet reviews, 34 frames; 1 bad word-anchor caught by boot gate); facts bundle ready for PC-off cloud production | - | - | - | 
-  2026-11-12 | SYSTEM | user granted full autonomy ("fully your channel"); producing knuckles video ahead of schedule as de-risk; Mode B got skip-if-produced-ahead rule | - | - | - | COMPLETE
-  2026-11-12 | SYSTEM | channel rebrand applied via API: description (AI-niche text replaced with body-niche), keywords, country PK; title/avatar/banner need Studio (brand kit generated in brand/) | - |
-  2026-11-11 | ONBOARD | niche research + identity approved (BodyQuest 3D, deep-dive, private) | - | - | - | COMPLETE
-  2026-11-11 | ONBOARD | YouTube connected via Zapier (YouTubeV4CLIAPI conn 02d58ca0, auth OK) | - | - | - | COMPLETE
-  2026-11-11 | DAILY | What happens if you hold in a sneeze? (score 86) | videos/2026-11-11-sneeze-hold/sneeze-hold.mp4 | OgKfUT0gGH0 | private | COMPLETE
+  2026-12-04 | CLOUD-DAILY | What happens if you hold your breath too long? (cloud render+upload) | videos/2026-12-04-hold-breath/hold-breath.mp4 | SUPERSEDED_BY_QA_FIX | pending_upload_local | 45.8s ho
+  2026-12-04 | QA-FIX | hold-breath deliverable failed frame QA in the cloud render: S09/S10 head turned 34/46 deg at ~0.5 m put the eyeball outside the cheek and left a red apple clipping at the edge. 
+  2026-12-04 | UPLOAD | What Happens If You Hold Your Breath Too Long? uploaded via Zapier (official OAuth still invalid_grant): Rs2E2yd4BFs, private + publishAt 2026-12-04T16:00Z (21:00 PKT), 46 s, 108
+  2026-12-03 | CATCHUP | emailed cloud report 2026-12-01_1840 (tonsil-stones, PARTIAL) and archived it to state/reports_sent/; ALSO sent the 3 emails stranded in state/outbox since 2026-12-01 (productio
+  2026-12-03 | UPLOAD | tonsil-stones (cloud render recovered from Actions artifact, run 46649827277) uploaded via Zapier: lO4Q-Qp-WRw, private + publishAt 2026-12-03T13:00:00Z (18:00 PKT), thumbnail se
+  2026-12-03 | QUOTA | uploads today (PKT) = 1/3 after the tonsil-stones upload -> per the rule (count>=1 -> produce nothing new) no fallback render. The ready queue was dry anyway (0 unused topics with
+  2026-12-03 | RECONCILE | 4 unlogged manual uploads found on the channel (uploaded 2026-12-02 04:17-04:18Z, all still private with publishAt 20:00Z on 12-03..12-06 = 01:00 PKT): volume UI3lSZCCXnY, sun
+  2026-12-03 | SYSTEM | resolved merge-conflict markers left in state/journal.md (2026-12-01 block); both lines kept. | - | - | - | COMPLETE
+  2026-12-03 | CLOUD | cloud runs 46812197682 (2026-12-02 04:45Z) and 47074070911 (2026-12-03 09:14Z) both failed fast rc=2 NO READY TOPIC (queue dry: tonsil-stones was marked used while its upload was 
+  2026-12-03 | AUTHOR | hold-breath authored and QA'd at MAX: facts/hold-breath.json + shots.js + claims.csv + qa.md (RESULT: PASS, review/max3.jpg 23 frames, QS res=2 aa=8 shadow=4096). 45.81 s, 15 sho
+  2026-12-03 | YAML-FIX | state/topics.yaml failed to parse (unquoted ': ' inside produced_by) and state/uploads.yaml failed to parse (bare 'hosted_url: -'). Both repaired; yaml.safe_load now returns 24
+  2026-12-03 | STATS | refreshed state/live_stats.json through Zapier (channels/playlistItems/videos): 22 subs, 18,410 views, 21 videos; cherry-pit now public (5 views), hold-cough public (25). Report n
+  2026-12-03 | REPORT | report.py daily generated (live stats) and emailed to the private report address: subject 'BodyQuest 3D - Daily Report 2026-12-03'. Separate ALERT email sent: 'BodyQuest 3D ALERT
+  2026-12-03 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false) - no Zapier Facebook calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
+  2026-12-01 | CLOUD | BLOCKED: GitHub Actions daily run 46505731119 (2026-11-30 20:24Z) failed in the check step with rc=2 'NO READY TOPIC - no unused topic has both facts/<slug>.json and facts/<slug>.
+  2026-12-01 | AUTHOR | tonsil-stones finished + QA PASS: facts/tonsil-stones.json + shots.js + claims.csv + qa.md committed. Sheet review at MAX (res=2 aa=8 shadow=4096, 47 frames) caught and fixed two
+  2026-12-01 | QUOTA | uploads today (PKT) = 0/3; local fallback skipped because at the quota check no unused topic had BOTH facts json + QA'd shots.js (queue was dry). Today's public slots are already 
+  2026-12-01 | REPORT | report.py daily + monthly(2026-11) generated; report.py patched so 'monthly YYYY-MM' reports the month that just ended (on the 1st the current-month report is empty) and the SYST
+  2026-12-01 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false, account disabled 2026-11-16) - no Zapier calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
+  2026-12-01 | EMAIL | FAILED: the Zapier MCP server timed out during session start ('Request timed out', 163 s) and never reconnected; OAuth refresh succeeded but the tool list was never registered, so
+  2026-12-01 | SYNC | ledger.jsonl reconciled: 13 published videos present in state/uploads.yaml were missing from the ledger (it had only 4 lines); appended them with date/title/slug/video_id and note 
+  2026-12-01 | CLOUD-DAILY | What are tonsil stones and why do they smell so bad? (cloud render+upload) | videos/2026-12-01-tonsil-stones/tonsil-stones.mp4 | PENDING_UPLOAD | pending_upload_local | 46.5
+  2026-12-01 | CLOUD-FIX | Production gap closed: after committing tonsil-stones as READY, dispatched the cloud workflow by hand at 12:48 UTC (gh workflow run daily.yml -> run 46649827277) because no sc
+  2026-11-29 | CLOUD-DAILY | What happens inside when you get a brain freeze? (cloud render+upload) | videos/2026-11-29-brain-freeze/brain-freeze.mp4 | PENDING_UPLOAD | pending_upload_local | 32.6s host
 
 HEALTH / ISSUES
-  2026-11-13 | BRAND | handle @BodyQuest3D NOT changed: automation cannot commit (publish stays disabled; signal binding won't register; only 2 handle changes/14 days) - optional manual step for user | 
-  2026-11-13 | SYSTEM | Studio Settings modal (upload defaults) blocked on content load failure (flaky network); per-video settings (madeForKids=false, category 27) already cover criticals | - | - | - |
-  2026-11-13 | SYSTEM | run_daily.cmd pinned to free model opencode/glm-5.3-flash-free (insufficient-balance failure fixed); skip-if-produced-ahead rule active | - | - | - | COMPLETE
+  2026-12-03 | CLOUD | cloud runs 46812197682 (2026-12-02 04:45Z) and 47074070911 (2026-12-03 09:14Z) both failed fast rc=2 NO READY TOPIC (queue dry: tonsil-stones was marked used while its upload was 
+  2026-12-03 | YAML-FIX | state/topics.yaml failed to parse (unquoted ': ' inside produced_by) and state/uploads.yaml failed to parse (bare 'hosted_url: -'). Both repaired; yaml.safe_load now returns 24
+  2026-12-03 | REPORT | report.py daily generated (live stats) and emailed to the private report address: subject 'BodyQuest 3D - Daily Report 2026-12-03'. Separate ALERT email sent: 'BodyQuest 3D ALERT
+  2026-12-01 | CLOUD | BLOCKED: GitHub Actions daily run 46505731119 (2026-11-30 20:24Z) failed in the check step with rc=2 'NO READY TOPIC - no unused topic has both facts/<slug>.json and facts/<slug>.
+  2026-12-01 | EMAIL | FAILED: the Zapier MCP server timed out during session start ('Request timed out', 163 s) and never reconnected; OAuth refresh succeeded but the tool list was never registered, so
 
 PLAN
   - Daily Shorts continue at 18:00 PKT publish, 16:00 PKT production.
   - Facts backlog (swallow-gum etc.) keeps PC-off cloud production ready.
+
+FIRST RUPEE TRACKER (YouTube Partner Program = when money can start)
+  Path A: 1,000 subs + 4,000 public watch-hours | Path B: 10M Shorts views in 90 days
+  Subscribers: 22/1,000 (2%)
+  Lifetime views: 18410
+  Current pace: 0.9 subs/day, 816 views/day (over last 21 days)
+  Projected 1,000-subs date at this pace: 18 Jan 2030
+  Money begins ONLY after YPP approval; AdSense linking is done on the PC (no phone needed until eligibility nears).

@@ -218,10 +218,12 @@ uploads:
     produced_by: manual session (outside this runner)
     title: "What Happens If You Eat Moldy Bread?"
     notes: "found via Data API 2026-12-03; scheduled publish 20:00Z (01:00 PKT) - left as scheduled, flagged in the report"
-  - file: videos/2026-12-04-hold-breath/hold-breath.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: -
-    uploaded_at: "2026-12-04T13:14:03.314378+05:00"
-    produced_by: cloud
+  - file: episodes/2026-12-04-hold-breath/video.mp4
+    file_hash: 79EA6F2BE146AF88C4BAFE619B768D8D717B3639B6B831DCFCCE8CE9CFB014EA
+    youtube_id: Rs2E2yd4BFs
+    visibility: "private + publishAt 2026-12-04T16:00:00Z (21:00 PKT)"
+    hosted_url: "-"
+    uploaded_at: "2026-12-04T11:38:10Z"
+    produced_by: local MAX re-render (cloud render failed QA, fixed + re-rendered)
     title: What Happens If You Hold Your Breath Too Long?
+    notes: "cloud artifact 47287205492 had broken face geometry at S09/S10; S09/S10 rewritten, full MAX re-render (GPU, res=2 aa=8 shadow=4096), sheet QA PASS, uploaded via Zapier (OAuth revoked)"

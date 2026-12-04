@@ -1,4 +1,4 @@
-// WHAT HAPPENS IF YOU HOLD YOUR BREATH TOO LONG? : the shot list (Deep Dive 3D, BodyQuest 3D).
+﻿// WHAT HAPPENS IF YOU HOLD YOUR BREATH TOO LONG? : the shot list (Deep Dive 3D, BodyQuest 3D).
 // A shot: { id, at, note, draw(lt, d, t, blit) } : render the 3D frame with E.render(...), call blit() to put it on the
 // 2D canvas, then draw 2D overlays (labels, pills, water, stat card). The camera moves in EVERY shot.
 // Times come from the voice: cut(i) = just before line i, Wd('word', i) = when that word is said.
@@ -141,20 +141,21 @@ export function buildShots(E) {
   { const st = cut(8), off = 0.9;
     add({ id: 'S09', at: st, note: 'face: head drops, mouth opens, automatic breath', draw(lt, d, t, blit) {
       reset(); const k = eio(seg(lt, 0.15, off)); const br = eo(seg(lt, off + 0.25, d));
-      hero.pose({ head: [9 * k, 34 * k, 6 * k], spine: [5 * k, 0, 2 * k], lid: 0.55, look: [0, 0] });
+      // near-frontal: a 34 deg head turn this close put the eyeball outside the cheek (2026-12-04 QA fail)
+      hero.pose({ head: [11 * k, 8 * k, 4 * k], spine: [4 * k, 0, 1.5 * k], lid: -0.05, look: [0, 0] });
       chest(hero, 0.45 - 0.35 * k + br * 0.75);
-      cam.position.copy(lerpV(V3(-0.52, 1.71, 0.46), V3(-0.42, 1.61, 0.24), eio(lt / d))); cam.lookAt(V3(0.1, 1.62 - 0.05 * k, -0.6));
-      kitchenRender(0.8, { aperture: 0.004 }); blit();
-      blackout(0.55 * (1 - br));
+      cam.position.copy(lerpV(V3(-0.16, 1.72, 1.12), V3(-0.10, 1.62, 0.92), eio(lt / d))); cam.lookAt(V3(0.1, 1.61 - 0.045 * k, -0.6));
+      kitchenRender(cam.position.distanceTo(FACE), { aperture: 0.002 }); blit();
+      blackout(0.3 * (1 - br));
     } });
     cue(st, 'whoosh'); cue(st + off + 0.25, 'inhale', { dur: 1.1 }); }
 
   // 10 - underwater, that first breath is water (blue floods back in)
   { const st = cut(9);
     add({ id: 'S10', at: st, note: 'limp hero underwater, the first breath is water', draw(lt, d, t, blit) {
-      reset(); const k = eio(seg(lt, 0, 0.5)); hero.pose({ head: [16, 46, 9], spine: [7, 0, 3], lid: 0.5, look: [0, 0] }); chest(hero, 0.2);
-      cam.position.copy(lerpV(V3(0.78, 1.95, 1.5), V3(0.62, 1.76, 1.12), eio(lt / d))); cam.lookAt(V3(0.05, 1.34, -0.6));
-      kitchenRender(0.85, { aperture: 0.004, exposure: 0.55 }); blit(); water(0.75 + 0.2 * k, lt);
+      reset(); const k = eio(seg(lt, 0, 0.5)); hero.pose({ head: [18, 14, 6], spine: [10, 0, 2], lid: 0.0, look: [0, 0] }); chest(hero, 0.2);
+      cam.position.copy(lerpV(V3(0.34, 1.84, 1.72), V3(0.26, 1.72, 1.32), eio(lt / d))); cam.lookAt(V3(0.08, 1.46, -0.6));
+      kitchenRender(cam.position.distanceTo(FACE), { aperture: 0.002, exposure: 0.55 }); blit(); water(0.75 + 0.2 * k, lt);
       pill('WATER', 540, 1210, eob(seg(lt, 0.2, 0.45)), '#9BE8FF', 'rgba(4,18,28,0.82)', 62);
     } });
     cue(st, 'whoosh'); cue(st + 0.1, 'bubbles', { dur: cut(10) - st }); }

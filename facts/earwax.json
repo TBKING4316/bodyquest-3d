@@ -1,0 +1,74 @@
+{
+  "slug": "earwax",
+  "topic": "What happens if you never clean your ears?",
+  "title": "What Happens If You Never Clean Your Ears?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Sutton AE, Geiger Z. 'External Ear Anatomy.' StatPearls, updated 2026 Aug 18 (PMID 29262017): the adult ear canal is an approximately 2.5 cm S-shaped tube; its outer third is cartilaginous with ceruminous glands; the bony-cartilaginous junction (isthmus) is the narrowest part and a common site of impaction; continuous lateral epithelial migration gives the canal self-cleansing, moving cerumen and debris outward; cerumen provides lubrication, a hydrophobic barrier and antimicrobial activity from lipids and an acidic pH; excessive cleaning or disrupting cerumen increases otitis externa and microtrauma risk.",
+    "Schwartz SR, Magit AE, Rosenfeld RM, et al. 'Clinical Practice Guideline (Update): Earwax (Cerumen Impaction).' Otolaryngol Head Neck Surg 2017;156(1_suppl):S1-S29 (PMID 28045591): clinicians should not routinely remove cerumen in asymptomatic patients whose ears can be adequately examined; explain proper ear hygiene; recommend against ear candling; persistent impaction is treated by a clinician with cerumenolytics, irrigation or manual removal.",
+    "Sutton AE, Toscano ML, Launico MV. 'Ear Irrigation.' StatPearls, updated 2026 Feb 23 (PMID 29083577): cerumen is normally expelled as the jaw moves; impaction is more common with hearing aids, earplugs or cotton-tipped applicators; symptoms include fullness and decreased hearing.",
+    "Ameen ZS, Chounthirath T, Smith GA, Jatana KR. 'Pediatric Cotton-Tip Applicator-Related Ear Injury Treated in United States Emergency Departments, 1990-2010.' J Pediatr 2017;186:124-130 (PMID 28473166): an estimated 263,338 children were treated for cotton-tip applicator ear injuries in US emergency departments over 21 years; 73.2% were cleaning their ears; a foreign body was diagnosed in 29.7% and tympanic membrane perforation in 25.3%.",
+    "Gutierrez Perez ML, Vahidi R, Kani N, Shohet JA, Djalilian HR. 'Management of Incus Dislocation From Attempted Foreign Body Removal With Alligator Forceps.' Ear Nose Throat J 2025;104(3_suppl):25S-28S (PMID 40884278): a 29-year-old man developed hearing loss, aural fullness and tinnitus after a cotton-tipped applicator became impacted in the ear canal; the incus was dislocated through the tympanic membrane and he needed tympanoplasty with ossicular chain reconstruction.",
+    "Han K, Roh HG, Shin JE, Kim CH. 'Facial Nerve Hematoma After Penetrating Middle Ear Trauma: A Cause of Delayed Facial Palsy.' Pediatr Emerg Care 2021;37(12):e1726-e1728 (PMID 31356480): a 3-year-old developed delayed facial palsy four days after a cotton-tipped swab perforated the tympanic membrane; MRI showed high signal along the facial nerve canal, suggesting a hematoma compressing the nerve.",
+    "Weissman B, Chowdhury S, Mattin MD, Viola F, Flanagan OL. 'Ear-Rational Behavior: A Survey Study of Q-tip (Cotton Swab) Habits and Health Perceptions.' Cureus 2025;17(9):e92402 (PMID 40970231): among 229 adults, 95.6% used cotton swabs for ear care, 31.9% reported a complication (most commonly discomfort, cerumen impaction or hearing loss), and 92.6% already knew medical professionals discourage the practice."
+  ],
+  "lines": [
+    {
+      "text": "You're pushing wax straight at your eardrum with that cotton bud.",
+      "caps": "You're *pushing wax | straight at | your *eardrum"
+    },
+    {
+      "text": "Your ear canal is two and a half centimetres long, and it cleans itself.",
+      "caps": "Your ear *canal | is two and a *half | centimetres *long"
+    },
+    {
+      "text": "That wax isn't dirt. It's a waterproof shield that fights bacteria.",
+      "caps": "That wax *isn't dirt | it's a *waterproof | shield *against | *bacteria"
+    },
+    {
+      "text": "But a bud shoves it backwards, into the narrowest part of the canal.",
+      "caps": "A bud *shoves it | *backwards | into the *narrowest part"
+    },
+    {
+      "text": "It packs into a plug. Your ear feels full, and your hearing drops.",
+      "caps": "It packs *into | a *plug | your *hearing drops"
+    },
+    {
+      "text": "Then the bud slips, and the membrane at the end tears.",
+      "caps": "Then the bud *slips | the *membrane | at the end *tears"
+    },
+    {
+      "text": "In America, cotton buds sent two hundred sixty thousand children to emergency rooms.",
+      "caps": "*260,000 kids | sent to *emergency | rooms in *America"
+    },
+    {
+      "text": "One in four had a hole in the eardrum.",
+      "caps": "One in *four | had a *hole | in the *eardrum"
+    },
+    {
+      "text": "One man dislocated a hearing bone.",
+      "caps": "One man *dislocated | a *hearing bone"
+    },
+    {
+      "text": "A torn eardrum can even bruise the nerve that moves your face.",
+      "caps": "A torn *eardrum | can *bruise | the *facial nerve"
+    },
+    {
+      "text": "So put the bud down. Your ears clean themselves.",
+      "caps": "So *put | the bud *down | they *clean themselves"
+    },
+    {
+      "text": "If one feels blocked, see a doctor - not a bud.",
+      "caps": "If one feels *blocked | see a *doctor | not a *bud"
+    },
+    {
+      "text": "So, have you ever pushed one in too far?",
+      "caps": "Have *you | ever pushed | one in *too far?"
+    }
+  ]
+}

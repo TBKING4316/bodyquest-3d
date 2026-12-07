@@ -149,7 +149,10 @@ ideas:
   - topic: What happens to your body if you sit for 24 hours straight?
     score: 76
     why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
-    used: false
+    used: true
+    used_on: "2026-12-08"
+    youtube_id: PENDING_UPLOAD
+    produced_by: cloud
     authored_on: "2026-12-07"
     ready: true
     notes: "facts/sit-24-hours.json + claims.csv + shots.js + qa.md committed 2026-12-07 (13 lines, 50.6 s, 13 shots; sheet QA PASS at MAX res=2 aa=8 shadow=4096, review/sheet4.jpg 101 frames). Fixed 7 real defects found in review: face-only hook and case shots, unreadable calf close-ups, red pools leaking outside the legs, clipped head on the stat card and stand-up, neck-only end card, pill over the eyes. Not rendered or uploaded locally: authored for the cloud queue."

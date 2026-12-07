@@ -247,3 +247,10 @@ uploads:
     produced_by: cloud (artifact recovered 2026-12-05)
     title: What Happens If You Drink Only Cold Water?
     notes: "uploaded via Zapier YouTubeV4CLIAPI + official YouTube API transfer (OAuth revoked); thumbnail set, status processed, 32 s, 1080x1920; temporary GitHub release asset removed with --cleanup-tag"
+  - file: videos/2026-12-08-sit-24-hours/sit-24-hours.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-08T03:08:17.304891+05:00"
+    produced_by: cloud
+    title: What Happens If You Sit For 24 Hours Straight?

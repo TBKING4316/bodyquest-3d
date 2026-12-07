@@ -204,7 +204,7 @@ def build_daily():
     jl = journal_lines(day)
     if jl:
         for line in jl:
-            L.append("  " + line[:220])
+            L.append("  " + line[:2000])
     else:
         L.append("  (no journal lines today - daily run may not have executed yet)")
     L.append("")

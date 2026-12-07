@@ -1,0 +1,74 @@
+{
+  "slug": "sit-24-hours",
+  "topic": "What happens to your body if you sit for 24 hours straight?",
+  "title": "What Happens If You Sit For 24 Hours Straight?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Beasley R, Raymond N, Hill S, Nowitz M, Hughes R. 'eThrombosis: the 21st century variant of venous thromboembolism associated with immobility.' Eur Respir J 2003;21(2):374-376 (PMID 12608454): a 32-year-old man developed life-threatening venous thromboembolism whose major provoking risk factor was immobility from sitting for long periods at a computer; the authors proposed the term 'eThrombosis' for this variant of venous thromboembolism.",
+    "Elikowski W, Malek M, Zytkiewicz M, Kurosz J, Gorny J, Zawilska K. '\"eThrombosis\" - venous thromboembolism provoked by prolonged sitting position by a computer. A case series report of six patients.' Kardiol Pol 2011;69(4):370-374 (PMID 21523675): six patients with eThrombosis are described; the authors note it 'affects mainly young people, but it may occur at any age', and that other risk factors can usually also be found.",
+    "Ghorbanzadeh A, Abud A, Liedl D, Rooke T, Wennberg P, Wysokinski W, McBane R. 'Reduced calf muscle pump function is not explained by handgrip strength measurements.' J Vasc Surg Venous Lymphat Disord 2024 (PMID 38460817): the calf muscle pump drives venous return from the lower extremity, and reduced calf muscle pump function is an independent risk factor for venous thromboembolism and mortality.",
+    "Stephens BR, Granados K, Zderic TW, Hamilton MT, Braun B. 'Effects of 1 day of inactivity on insulin action in healthy men and women: interaction with energy intake.' Metabolism 2011;60(7):941-949 (PMID 21067784): in 14 young, fit adults, one 24-hour day of sitting reduced whole-body insulin action by 39% compared with an active no-sitting day (P < .001); the reduction was 18% when energy intake was matched to the low expenditure.",
+    "Global burden of venous thromboembolism: incidence and outcome estimates of deep-vein thrombosis and pulmonary embolism. Nat Rev Cardiol 2026 (PMID 42802155): venous thromboembolism, including deep-vein thrombosis and pulmonary embolism, is the third most common cause of vascular death worldwide; among patients with pulmonary embolism, 30-day all-cause mortality ranged from 1.0% to 9.0%.",
+    "Carter SE, Draijer R, Holder SM, Brown L, Thijssen DHJ, Hopkins ND. 'Regular walking breaks prevent the decline in cerebral blood flow associated with prolonged sitting.' J Appl Physiol 2018;125(3):790-798 (PMID 29878870): in 15 desk workers, 4-hour sitting with 2-minute light-intensity walking breaks every 30 minutes prevented the decline in cerebral blood flow seen with uninterrupted sitting.",
+    "Kuipers S, Cannegieter SC, Middeldorp S, Robyn L, Buller HR, Rosendaal FR. 'The absolute risk of venous thrombosis after air travel: a cohort study of 8,755 employees of international organisations.' PLoS Med 2007;4(9):e290 (PMID 17896862): the risk of venous thrombosis is approximately 2- to 4-fold increased after air travel, the classic model of prolonged seated immobility."
+  ],
+  "lines": [
+    {
+      "text": "Twenty-four hours in this chair can put a blood clot in your leg.",
+      "caps": "24 *hours | in this *chair | a *blood clot"
+    },
+    {
+      "text": "The moment you stop moving, blood pools in your calves.",
+      "caps": "Stop *moving | blood *pools | in your *calves"
+    },
+    {
+      "text": "Your calf muscles are the pump that pushes it back up.",
+      "caps": "Your *calf muscles | are the *pump | that sends it *up"
+    },
+    {
+      "text": "Switch the pump off, and the flow slows to a crawl.",
+      "caps": "Pump *off | flow *slows | to a *crawl"
+    },
+    {
+      "text": "Cells stack up, and a clot starts to build.",
+      "caps": "Cells *stack up | a *clot | starts to *build"
+    },
+    {
+      "text": "Then a piece breaks free, and rides the blood.",
+      "caps": "A piece *breaks free | and *rides | the *blood"
+    },
+    {
+      "text": "It lodges in your lungs. That is a pulmonary embolism.",
+      "caps": "It lodges | in your *lungs | a *pulmonary embolism"
+    },
+    {
+      "text": "Worldwide, it is the third most common cause of vascular death.",
+      "caps": "*Third most common | cause of *vascular | *death"
+    },
+    {
+      "text": "Doctors call this eThrombosis. The first case was a thirty-two year old at his screen.",
+      "caps": "eThrombosis | a *32 year old | at his *screen"
+    },
+    {
+      "text": "Then six more patients in one series. Mostly young.",
+      "caps": "Six more *patients | mostly *young"
+    },
+    {
+      "text": "One day of sitting can cut your insulin action by thirty-nine percent.",
+      "caps": "One *day | cuts insulin *action | by *39 percent"
+    },
+    {
+      "text": "So get up every half hour. Two minutes of walking is enough.",
+      "caps": "Every *half hour | *two minutes | of *walking"
+    },
+    {
+      "text": "So, how long have you been sitting right now?",
+      "caps": "How *long | have you been *sitting | right *now?"
+    }
+  ]
+}

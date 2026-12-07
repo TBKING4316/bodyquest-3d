@@ -34,8 +34,9 @@ ideas:
     why: seasonal (winter), calorie-burn fact, mild-evidence flag (keep claims conservative)
     used: true
     used_on: "2026-12-04"
-    youtube_id: PENDING_UPLOAD
+    youtube_id: LPXeN5cYeXI
     produced_by: cloud
+    notes: "uploaded 2026-12-06 14:20Z via Zapier (private + publishAt 2026-12-06T16:00Z); OAuth still revoked"
   # --- VIRAL SPRINT SLATE added 2026-11-15 (websearch API down; scored on evergreen demand
   # + documented medical evidence, same scoring as the original slate. All used:false.) ---
   - topic: What happens if you never sleep at all?
@@ -149,6 +150,9 @@ ideas:
     score: 76
     why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
     used: false
+    authored_on: "2026-12-07"
+    ready: true
+    notes: "facts/sit-24-hours.json + claims.csv + shots.js + qa.md committed 2026-12-07 (13 lines, 50.6 s, 13 shots; sheet QA PASS at MAX res=2 aa=8 shadow=4096, review/sheet4.jpg 101 frames). Fixed 7 real defects found in review: face-only hook and case shots, unreadable calf close-ups, red pools leaking outside the legs, clipped head on the stat card and stand-up, neck-only end card, pill over the eyes. Not rendered or uploaded locally: authored for the cloud queue."
 
   # --- reconciled 2026-12-03: topics already PUBLISHED by manual sessions (not in the slate) ---
   - topic: What happens if you turn the volume up too loud?
@@ -196,5 +200,20 @@ ideas:
     authored_on: "2026-12-03"
     ready: true
     notes: "facts/hold-breath.json + shots.js + claims.csv + qa.md committed 2026-12-03 (QA PASS at MAX res=2 aa=8 shadow=4096, review/max3.jpg). 45.81 s, 15 shots. 2026-12-04: cloud S09/S10 face geometry was broken - shots rewritten (near-frontal, head yaw <= 18 deg, apple out of frame), full MAX re-render, sheet QA PASS (review/max4.jpg), uploaded private + publishAt 2026-12-04T16:00Z via Zapier = Rs2E2yd4BFs."
+
+  - topic: What happens if you never clean your ears?
+    score: 84
+    why: >-
+      universal daily habit with a counterintuitive reveal (the canal cleans itself and wax is a
+      protective shield); hard documented numbers (263,338 US ER visits for cotton-bud ear injuries,
+      25.3% eardrum perforation) plus case reports of dislocated hearing bone and facial-nerve palsy;
+      strong macro/x-ray ear visuals. No gore, clear "don't do this" framing.
+    used: true
+    used_on: "2026-12-07"
+    youtube_id: 0cPpP16KCXk
+    produced_by: local MAX (fallback production - cloud produced 0 today)
+    authored_on: "2026-12-06"
+    ready: true
+    notes: "facts/earwax.json + claims.csv + shots.js + qa.md committed 2026-12-07. 13 lines, 49.2 s, 13 shots. Local MAX render (res=2 aa=8 shadow=4096, 1181 frames) + sheet QA PASS after fixing the S07 black slab (camera hold). Uploaded private + publishAt 2026-12-07T13:00Z via Zapier = 0cPpP16KCXk."
 
 last_refreshed: "2026-11-15"

@@ -151,11 +151,16 @@ ideas:
     why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
     used: true
     used_on: "2026-12-08"
+<<<<<<< Updated upstream
     youtube_id: PENDING_UPLOAD
     produced_by: cloud
+=======
+    youtube_id: "-kzZJHTG1tc"
+    produced_by: cloud (run 47916697216) + Zapier upload
+>>>>>>> Stashed changes
     authored_on: "2026-12-07"
     ready: true
-    notes: "facts/sit-24-hours.json + claims.csv + shots.js + qa.md committed 2026-12-07 (13 lines, 50.6 s, 13 shots; sheet QA PASS at MAX res=2 aa=8 shadow=4096, review/sheet4.jpg 101 frames). Fixed 7 real defects found in review: face-only hook and case shots, unreadable calf close-ups, red pools leaking outside the legs, clipped head on the stat card and stand-up, neck-only end card, pill over the eyes. Not rendered or uploaded locally: authored for the cloud queue."
+    notes: "cloud HQ render recovered from artifact 16108293301 and uploaded 2026-12-08 08:33Z via Zapier (private + publishAt 13:00Z = 18:00 PKT); official OAuth still invalid_grant. QA of the actual MP4: contact sheet + frames at 28/44.5/49.8 s; one pill rests on the hairline at 44 s, not on the face."
 
   # --- reconciled 2026-12-03: topics already PUBLISHED by manual sessions (not in the slate) ---
   - topic: What happens if you turn the volume up too loud?

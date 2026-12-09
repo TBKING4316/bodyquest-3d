@@ -247,16 +247,6 @@ uploads:
     produced_by: cloud (artifact recovered 2026-12-05)
     title: What Happens If You Drink Only Cold Water?
     notes: "uploaded via Zapier YouTubeV4CLIAPI + official YouTube API transfer (OAuth revoked); thumbnail set, status processed, 32 s, 1080x1920; temporary GitHub release asset removed with --cleanup-tag"
-<<<<<<< Updated upstream
-  - file: videos/2026-12-08-sit-24-hours/sit-24-hours.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: -
-    uploaded_at: "2026-12-08T03:08:17.304891+05:00"
-    produced_by: cloud
-    title: What Happens If You Sit For 24 Hours Straight?
-=======
-
   - file: episodes/2026-12-08-sit-24-hours/video.mp4
     file_hash: 2D66713FE816C39C34A653A85C2C0ED7E4DCAF2881C0E4663FF52A9312C46040
     youtube_id: "-kzZJHTG1tc"
@@ -268,5 +258,4 @@ uploads:
     thumbnail_set: true
     channel: Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)
     title: What Happens If You Sit For 24 Hours Straight?
-    notes: "50.6 s 1080x1920 24 fps, HQ cloud render; artifact recovered from run 47916697216, QA'd (contact sheet + full frames 28/44.5/49.8 s), built episode, uploaded via Zapier; status processed, custom thumbnail; official API upload still dead (invalid_grant)."
->>>>>>> Stashed changes
+    notes: "50.6 s 1080x1920 24 fps, HQ cloud render; artifact recovered from run 47916697216, QA'd (contact sheet + full frames 28/44.5/49.8 s), built episode, uploaded via Zapier; status processed, custom thumbnail; official API upload still dead (invalid_grant). Now PUBLIC since 2026-12-08T13:00:14Z, 1,001 views by 2026-12-09 11:00Z."

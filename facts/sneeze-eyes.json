@@ -1,0 +1,35 @@
+{
+  "slug": "sneeze-eyes",
+  "topic": "What happens if you sneeze with your eyes open?",
+  "title": "What Happens If You Sneeze With Your Eyes Open?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Sangha MS, Rajwani KM, Pescador AM, Ashkan K, Vergani F, Bhangoo R, Lavrador JP. 'Intraoperative Sneezing Secondary to Indirect Olfactory Nerve Stimulation.' World Neurosurg 2022;159:134-135 (PMID 34990839): the sneeze sequence is eye closure, inspiration, glottic closure, forced expiration with sudden glottic opening and release of elevated intrathoracic pressure through the nose; the sneezing area is in the lateral medulla, and sneezing remains poorly understood.",
+    "Mahan M, Patel BC, Chou E. 'Benign Orbital Tumors.' StatPearls 2026 (PMID 36256772): the lamina papyracea is the thinnest portion of the orbital wall and separates the orbit from the ethmoid sinuses.",
+    "Shah SS, Patel BC. 'Enophthalmos.' StatPearls 2025 (PMID 33085447): the globe occupies a stable position in the orbit, maintained by equilibrium among the bony walls, orbital fat, extraocular muscles, connective tissue septae and vascular components; about 40% of orbital volume is fat.",
+    "Koenen L, Waseem M. 'Orbital Floor Fracture.' StatPearls 2023 (PMID 30521246): the orbit contains six extraocular muscles attached to the globe, surrounded by fat and connective tissue that cushion the eye.",
+    "Marfatia H, Rattan A, Dixit R, Mohapatra P. 'Spontaneous Orbital Emphysema: A Case Report.' Indian J Otolaryngol Head Neck Surg 2025;77(5):2145-2148 (PMID 40321402): two cases of spontaneous orbital emphysema, one after a bout of sneezing; CT showed a fracture of the lamina papyracea in both; most cases resolve with conservative treatment, but some need urgent intervention to prevent vision loss.",
+    "Ornek K, Karacan Ersekerci T. 'Orbital fracture and emphysema after sneezing.' Clin Exp Optom 2026 (PMID 42680168): a case report of orbital fracture and emphysema after sneezing."
+  ],
+  "lines": [
+    { "text": "Force your eyes open through a sneeze, and the pressure has to go somewhere.", "caps": "Force your *eyes open | through a *sneeze | and the *pressure | has to go *somewhere" },
+    { "text": "Your eyelids slam shut first. Before the blast.", "caps": "Your *eyelids slam shut | *before the blast" },
+    { "text": "That closure is part of the sneeze reflex, wired into your brainstem.", "caps": "That closure *is | part of the *reflex | wired into your *brainstem" },
+    { "text": "Sneezing is still poorly understood. But that closure is not what holds your eyes in.", "caps": "*Sneezing is still | *poorly understood | but *that closure | is *not what holds | your *eyes in" },
+    { "text": "Your eye sits in a cone of bone, packed in fat and held by six muscles.", "caps": "Your *eye sits | in a *cone of bone | packed in *fat and *held | by *six muscles" },
+    { "text": "The socket is built to hold it. A sneeze does not change that.", "caps": "The *socket | is *built to hold it | a *sneeze does not | *change that" },
+    { "text": "So where does the pressure go? Into your sinuses.", "caps": "So *where does the | *pressure go? | *into your sinuses" },
+    { "text": "The thinnest wall of your eye socket is paper-thin bone.", "caps": "The *thinnest wall | of your *eye socket | is *paper-thin bone" },
+    { "text": "Air can force its way through a crack in that bone.", "caps": "*Air can force | its way *through | a *crack in that bone" },
+    { "text": "Doctors have reported air in the eye socket after a sneeze.", "caps": "*Doctors have *reported | *air in the eye socket | after a *sneeze" },
+    { "text": "In twenty twenty-six, they reported an eye socket fracture after a sneeze.", "caps": "In *twenty twenty-six | they *reported an | *eye socket fracture | after a *sneeze" },
+    { "text": "It usually settles on its own. Sometimes it threatens vision.", "caps": "It usually *settles | on its *own | sometimes it *threatens vision" },
+    { "text": "So sneeze into a tissue or your elbow. Let your eyes close.", "caps": "So *sneeze into | a *tissue or your *elbow | let your *eyes close" },
+    { "text": "Your eyes were never the problem. Your sinuses were.", "caps": "Your eyes were *never | the *problem | your *sinuses were" }
+  ]
+}

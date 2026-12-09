@@ -1,26 +1,26 @@
-BODYQUEST 3D - DAILY REPORT - 2026-12-07
+BODYQUEST 3D - DAILY REPORT - 2026-12-09
 ==============================================
 
 CHANNEL
   BodyQuest 3D (@bodyquest_3d)
-  Subscribers: 22 | Total views: 18410 | Videos: 21
+  Subscribers: 25 | Total views: 25313 | Videos: 30
+  (live totals via the Zapier YouTube API; official OAuth is invalid_grant, so report.py's cache is stale)
 
 TODAY'S WORK (from journal)
-  2026-12-07 | CLOUD-CATCHUP | no state/cloud_report_*.md present today, so there was no cloud report to email; nothing moved to state/reports_sent/. | - | - | - | COMPLETE
-  2026-12-07 | PENDING | uploads.yaml has no pending_upload_local entries (cold-water was uploaded 2026-12-06T14:20Z = LPXeN5cYeXI), so no re-host/re-render was needed. | - | - | - | COMPLETE
-  2026-12-07 | QUOTA | uploads today (PKT) = 0 at the quota check (last upload 2026-12-06), so the local fallback fired: earwax was the only QA-ready bundle (score 84). | - | - | - | FALLBACK
-  2026-12-07 | FALLBACK | earwax: fixed the S07 black slab at the root (the open canal trough's unlit cut edge swept across the left third as the camera pushed from z 0.84 to 0.74; ruled out bloom and the canal mesh by bisect, then held the camera on the lit-rim framing). MAX render on GPU (res=2 aa=8 shadow=4096, 24 fps, 1181 frames, 49.21 s), 49-frame sheet + 4 frame checks PASS, facts/earwax.qa.md gate PASS. Built episodes/2026-12-07-earwax and uploaded via Zapier (official OAuth still invalid_grant): 0cPpP16KCXk, private + publishAt 2026-12-07T13:00Z (18:00 PKT), thumbnail set. | episodes/2026-12-07-earwax/video.mp4 | 0cPpP16KCXk | private+publishAt 18:00 PKT | UPLOADED
-  2026-12-07 | AUTHOR | sit-24-hours authored from scratch: facts/sit-24-hours.json + shots.js + claims.csv + qa.md (50.6 s, 13 shots, 140/141 Whisper words, 7 dated sources: Beasley 2003, Elikowski 2011, Nat Rev Cardiol 2026, Stephens 2011, Ghorbanzadeh 2024, Kuipers 2007, Carter 2018). Sheet QA at MAX (review/sheet4.jpg, 101 frames) PASS after fixing 7 real defects: face-only hook and eThrombosis case shots (no desk/chair), unreadable calf close-ups (camera inside the leg), red pools leaking outside the shins, clipped head on the stat card and stand-up shots, a neck-only end card, and a pill covering the eyes; also hid the red kettle that read as a floating balloon. Advised 2-min walking breaks every 30 min to match Carter 2018. NOT rendered or uploaded locally. | facts/sit-24-hours.* | - | - | READY
-  2026-12-07 | CLOUD | gh run list: no cloud run at all on 2026-12-07; the last two runs (47673260217 on 12-06 16:28Z, 47542180160 on 12-05 16:28Z) both failed fast rc=2 NO READY TOPIC. The GitHub cron is 30 7,10,13 * * * but has been firing ~1x/day at ~16:28Z for a week. Queue now holds 1 READY unused topic (sit-24-hours), so the next run can produce; a second authoring pass is still needed to reach 2. No ALERT: today's production gap was closed locally (earwax). | - | - | - | FLAGGED
-  2026-12-07 | REPORT | report.py daily generated; emailed to the private report address. | state/report_daily.md | - | - | COMPLETE
-  2026-12-07 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false) - no Zapier Facebook calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
+  2026-12-09 | CLOUD-CATCHUP | emailed 1 cloud report (2026-12-08_0308, PARTIAL - video produced, upload pending) to the private report address; moved to state/reports_sent/ via git mv. | state/reports_sent/cloud_report_2026-12-08_0308.md | - | - | COMPLETE
+  2026-12-09 | PENDING | uploads.yaml has no pending_upload_local entries. The 2026-12-08 sit-24-hours PENDING_UPLOAD duplicate was stale: verified live via the YouTube API as -kzZJHTG1tc, public, published 2026-12-08T13:00:14Z; duplicate removed. No re-host/re-render needed. | state/uploads.yaml | -kzZJHTG1tc | public | COMPLETE
+  2026-12-09 | CLOUD | gh run list: no scheduled cloud run fired on 2026-12-09 (07:30/10:30/13:30 UTC all missing); last run 48144385006 (2026-12-08T19:38Z) failed rc=2 NO READY TOPIC. Cloud produced 0 today. Repaired committed merge-conflict markers in state/topics.yaml + state/uploads.yaml that broke yaml.safe_load and were the likely cause of the NO READY TOPIC failures. | state/topics.yaml + state/uploads.yaml | - | - | FLAGGED
+  2026-12-09 | QUOTA | uploads today (PKT) = 0 (last upload 2026-12-08), so the local fallback was due, but no unused topic had both facts/<slug>.json and a QA'd facts/<slug>.shots.js, so nothing could be rendered. Production gap => ALERT sent. | - | - | - | ALERT
+  2026-12-09 | AUTHOR | sneeze-eyes authored + QA'd at MAX (facts/sneeze-eyes.json + .shots.js + .qa.md): 14 lines, 58.70 s, 15 shots, 6 dated PMID sources (Sangha 2022, Mahan 2026, Shah 2025, Koenen 2023, Marfatia 2025, Ornek 2026). Fixed the S13 hand-on-nose defect (mitten at the nose, against the no-hand-close-up rule) by re-posing the head/arm; 59-frame MAX sheet + 5 frame checks PASS. NOT rendered or uploaded. Queue now holds 1 READY unused topic. | facts/sneeze-eyes.* | - | - | READY
+  2026-12-09 | REPORT | report.py daily generated and emailed; official OAuth still invalid_grant, so the cached channel totals were patched with the live Zapier API values (25 subs / 25,313 views / 30 videos). | state/report_daily.md | - | - | COMPLETE
+  2026-12-09 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false) - no Zapier Facebook calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
 
 UPLOAD / PUBLISH PIPELINE
-  - "What Happens If You Hold Your Breath Too Long?" (Rs2E2yd4BFs) | "private + publishAt 2026-12-04T16:00:00Z (21:00 PKT)"
   - "What Happens If You Never Clean Your Ears?" (0cPpP16KCXk) | "private + publishAt 2026-12-07T13:00:00Z (18:00 PKT)"
   - "What Happens If You Drink Only Cold Water?" (LPXeN5cYeXI) | "private + publishAt 2026-12-06T16:00:00Z (21:00 PKT)"
+  - "What Happens If You Sit For 24 Hours Straight?" ("-kzZJHTG1tc") | "private + publishAt 2026-12-08T13:00:00Z (18:00 PKT)"
 
-RECENT VIDEOS (live from YouTube)
+RECENT VIDEOS (report.py cache - OAuth revoked; verify in YouTube Studio)
   - "The Stones Growing In The Back Of Your Throat" (lO4Q-Qp-WRw) - scheduled public 03 Dec 2026 18:00 PKT - 0 views, 0 likes, 0 comments
   - "What Happens If You Turn The Volume Up?" (UI3lSZCCXnY) - scheduled public 07 Dec 2026 01:00 PKT - 0 views, 0 likes, 0 comments
   - "What Happens If You Get Sunburned?" (9ZJleUqyGL8) - scheduled public 06 Dec 2026 01:00 PKT - 0 views, 0 likes, 0 comments
@@ -35,10 +35,10 @@ NEXT ACTIONS (automatic)
 
 FIRST RUPEE TRACKER (YouTube Partner Program = when money can start)
   Path A: 1,000 subs + 4,000 public watch-hours | Path B: 10M Shorts views in 90 days
-  Subscribers: 22/1,000 (2%)
-  Lifetime views: 18410
-  Current pace: 0.8 subs/day, 714 views/day (over last 24 days)
-  Projected 1,000-subs date at this pace: 03 Jul 2030
+  Subscribers: 25/1,000 (3%)
+  Lifetime views: 25313
+  Current pace: cached figure unavailable while OAuth is revoked (last cached: 0.7 subs/day, 659 views/day)
+  Projected 1,000-subs date: recompute once OAuth is restored.
   Money begins ONLY after YPP approval; AdSense linking is done on the PC (no phone needed until eligibility nears).
 
-  report generated 2026-12-07T17:28:09.067057+05:00
+  report generated 2026-12-09T16:39:02.928076+05:00

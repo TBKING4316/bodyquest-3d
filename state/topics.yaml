@@ -107,6 +107,10 @@ ideas:
     score: 78
     why: the most argued body myth (eyes pop out - they do not; orbit anatomy); myth-bust archetype with strong comment bait 'try it'
     used: false
+    authored_on: "2026-12-09"
+    ready: true
+    facts: "facts/sneeze-eyes.json + facts/sneeze-eyes.shots.js"
+    qa: "facts/sneeze-eyes.qa.md - RESULT: PASS (local MAX render 2026-12-09, 58.7 s)"
   - topic: What happens if you pop a pimple?
     score: 77
     why: gross-but-fascinating archetype (added 2026-11-17 - facts + QA'd shots already in facts/ bank, ready for cloud render)
@@ -151,13 +155,8 @@ ideas:
     why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
     used: true
     used_on: "2026-12-08"
-<<<<<<< Updated upstream
-    youtube_id: PENDING_UPLOAD
-    produced_by: cloud
-=======
     youtube_id: "-kzZJHTG1tc"
     produced_by: cloud (run 47916697216) + Zapier upload
->>>>>>> Stashed changes
     authored_on: "2026-12-07"
     ready: true
     notes: "cloud HQ render recovered from artifact 16108293301 and uploaded 2026-12-08 08:33Z via Zapier (private + publishAt 13:00Z = 18:00 PKT); official OAuth still invalid_grant. QA of the actual MP4: contact sheet + frames at 28/44.5/49.8 s; one pill rests on the hairline at 44 s, not on the face."

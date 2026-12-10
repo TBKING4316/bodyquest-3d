@@ -108,12 +108,13 @@ ideas:
     why: the most argued body myth (eyes pop out - they do not; orbit anatomy); myth-bust archetype with strong comment bait 'try it'
     used: true
     used_on: "2026-12-10"
-    youtube_id: PENDING_UPLOAD
+    youtube_id: yeizy_JQrIc
     produced_by: cloud
     authored_on: "2026-12-09"
     ready: true
     facts: "facts/sneeze-eyes.json + facts/sneeze-eyes.shots.js"
     qa: "facts/sneeze-eyes.qa.md - RESULT: PASS (local MAX render 2026-12-09, 58.7 s)"
+    notes: "uploaded 2026-12-10 via Zapier (official OAuth still invalid_grant), private + publishAt 2026-12-10T13:00Z (18:00 PKT); 58.7 s, custom thumbnail, uploadStatus processed."
   - topic: What happens if you pop a pimple?
     score: 77
     why: gross-but-fascinating archetype (added 2026-11-17 - facts + QA'd shots already in facts/ bank, ready for cloud render)
@@ -225,5 +226,20 @@ ideas:
     authored_on: "2026-12-06"
     ready: true
     notes: "facts/earwax.json + claims.csv + shots.js + qa.md committed 2026-12-07. 13 lines, 49.2 s, 13 shots. Local MAX render (res=2 aa=8 shadow=4096, 1181 frames) + sheet QA PASS after fixing the S07 black slab (camera hold). Uploaded private + publishAt 2026-12-07T13:00Z via Zapier = 0cPpP16KCXk."
+
+  - topic: What happens if you swallow a pill without water?
+    score: 85
+    why: >-
+      daily habit + fear/health-scare archetype. Documented caustic injury (979 reported cases,
+      nearly 100 medications), hard transit numbers (22% of tablet swallows not cleared at 90 s;
+      10 of 11 supine swallows delayed) and a clear, actionable fix (a full glass, stay upright).
+      Macro lumen + x-ray esophagus visuals reuse the existing kit.
+    used: false
+    ready: true
+    authored_on: "2026-12-10"
+    produced_by: local authoring only (cloud queue)
+    facts: "facts/pill-no-water.json + facts/pill-no-water.shots.js"
+    qa: "facts/pill-no-water.qa.md - RESULT: PASS (MAX sheet 2026-12-10, 58.32 s)"
+    notes: "13 lines, 58.32 s, 13 shots. Authored for the cloud queue on 2026-12-10; NOT rendered or uploaded by this runner. QA sheet: facts/pill-no-water.qa-sheet.jpg (29 frames at MAX res=2 aa=8 shadow=4096). Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733)."
 
 last_refreshed: "2026-11-15"

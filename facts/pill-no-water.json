@@ -1,0 +1,72 @@
+{
+  "slug": "pill-no-water",
+  "topic": "What happens if you swallow a pill without water?",
+  "title": "What Happens If You Swallow A Pill Without Water?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Sharma M, Sharma A, Goosenberg E. 'Pill-Induced Esophagitis.' StatPearls 2026 (PMID 31747225): pill-induced esophagitis is esophageal mucosal injury from the direct toxic effect of a medication that lodges or dissolves slowly in the esophagus; common symptoms are retrosternal pain, dysphagia or odynophagia within hours or days of ingestion; injury can be self-limiting but persistent damage can cause severe ulceration, strictures and, rarely, perforation.",
+    "Kikendall JW. 'Pill esophagitis.' J Clin Gastroenterol 1999;28(4):298-305 (PMID 10372925): 979 cases of pill esophagitis due to nearly 100 different medications are reviewed; most patients have self-limited pain, but esophageal hemorrhage, stricture and perforation occur, and fatal injuries have been reported; risk is reduced by taking pills upright with plenty of fluid.",
+    "Hey H, Jorgensen F, Sorensen K, Hasselbalch H, Wamberg T. 'Oesophageal transit of six commonly used tablets and capsules.' Br Med J (Clin Res Ed) 1982;285(6356):1717-1719 (PMID 6816343): in 121 healthy volunteers and 726 swallows, oesophageal transit took longer than 90 seconds in 22% of swallowings; many preparations adhered to the oesophageal membrane and began to disintegrate in the lower oesophagus; the authors recommend remaining standing at least 90 seconds after taking a tablet and taking all preparations with at least 100 ml of water.",
+    "Channer KS, Roberts CJ. 'Effect of delayed esophageal transit on acetaminophen absorption.' Clin Pharmacol Ther 1985;37(1):72-76 (PMID 3965238): of 11 subjects who swallowed a tablet while supine, transit was delayed in 10; in the nine who swallowed standing, the tablet entered the stomach immediately.",
+    "Kadayifci A, Gulsen MT, Koruk M, Savas MC. 'Doxycycline-induced pill esophagitis.' Dis Esophagus 2004;17(2):168-171 (PMID 15230733): five cases of doxycycline-induced esophagitis, all with dysphagia or odynophagia and retrosternal pain; injuries were in the middle third of the esophagus; every patient had swallowed the capsule with a small amount of water or in a recumbent position."
+  ],
+  "lines": [
+    {
+      "text": "Swallow a pill with almost no water, and it can burn your esophagus.",
+      "caps": "Swallow a *pill | with *almost no water | and it can *burn | your *esophagus"
+    },
+    {
+      "text": "It should slide straight down. Instead, it sticks.",
+      "caps": "It should *slide | *straight down | instead, it *sticks"
+    },
+    {
+      "text": "Your esophagus is a muscular tube. A stuck pill presses the wall.",
+      "caps": "Your esophagus is | a *muscular tube | a *stuck pill | presses the *wall"
+    },
+    {
+      "text": "Then it starts to dissolve. Right there, on the tissue.",
+      "caps": "*Then it starts | to *dissolve | *right there | on the *tissue"
+    },
+    {
+      "text": "One study: twenty-two percent of tablet swallows still stuck at ninety seconds.",
+      "caps": "*One study | *twenty-two percent | of tablet swallows | still *stuck | at *ninety seconds"
+    },
+    {
+      "text": "Lying down made it worse: ten of eleven supine swallows were delayed.",
+      "caps": "*Lying down | made it *worse | *ten of eleven | supine swallows | were *delayed"
+    },
+    {
+      "text": "That contact is caustic. Doctors call it pill esophagitis.",
+      "caps": "That contact | is *caustic | doctors call it | *pill esophagitis"
+    },
+    {
+      "text": "The pain lands within hours, behind the breastbone, and swallowing hurts.",
+      "caps": "The *pain lands | within *hours | behind the *breastbone | and *swallowing hurts"
+    },
+    {
+      "text": "Nearly a thousand cases, blamed on almost a hundred medications.",
+      "caps": "*Nearly a thousand | cases | blamed on | almost a *hundred | *medications"
+    },
+    {
+      "text": "Doxycycline is the classic. Five cases, all injured mid-esophagus.",
+      "caps": "*Doxycycline | is the *classic | *five cases | all injured *mid-esophagus"
+    },
+    {
+      "text": "Most heal. Some scar or perforate. Deaths have been reported.",
+      "caps": "*Most heal | some *scar | or *perforate | *deaths have been reported"
+    },
+    {
+      "text": "So take pills with a full glass, and stay upright for ninety seconds.",
+      "caps": "So take pills | with a *full glass | and *stay upright | for *ninety seconds"
+    },
+    {
+      "text": "So, how much water did you chase your last pill with?",
+      "caps": "So, *how much water | did you *chase | your *last pill | with?"
+    }
+  ]
+}

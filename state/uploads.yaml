@@ -260,9 +260,46 @@ uploads:
     title: What Happens If You Sit For 24 Hours Straight?
     notes: "50.6 s 1080x1920 24 fps, HQ cloud render; artifact recovered from run 47916697216, QA'd (contact sheet + full frames 28/44.5/49.8 s), built episode, uploaded via Zapier; status processed, custom thumbnail; official API upload still dead (invalid_grant). Now PUBLIC since 2026-12-08T13:00:14Z, 1,001 views by 2026-12-09 11:00Z."
   - file: videos/2026-12-10-sneeze-eyes/sneeze-eyes.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: -
-    uploaded_at: "2026-12-10T05:11:33.938881+05:00"
-    produced_by: cloud
+    file_hash: 1D9BDF6311EB2062B87AE339C42F102A93B0A73CFAD7CD707DC5D1CC2BA933BC
+    youtube_id: yeizy_JQrIc
+    visibility: "private + publishAt 2026-12-10T13:00:00Z (18:00 PKT)"
+    hosted_url: "temporary GitHub release asset tmp-sneeze-20261210 (deleted after upload)"
+    uploaded_at: "2026-12-10T11:22:00Z"
+    produced_by: cloud (artifact 48422001855)
+    uploaded_via: zapier (YouTubeV4CLIAPI) - official OAuth still invalid_grant
+    thumbnail_set: true
+    channel: Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)
     title: What Happens If You Sneeze With Your Eyes Open?
+    notes: "58.7 s 1080x1920 24 fps; artifact recovered with gh run download, QA sheet + 5 frames checked, episode built; uploaded via Zapier, category 27, madeForKids false, uploadStatus processed."
+  - file: videos/manual-2026-12-09-seawater/seawater.mp4
+    youtube_id: ixQdkc5vLfU
+    visibility: "private -> public 2026-12-09T20:00:38Z"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-09T01:34:00Z"
+    produced_by: manual session (ledger reconciled 2026-12-10)
+    title: What Happens If You Drink Seawater?
+    notes: "Uploaded by a manual session on 2026-12-09 and never ledgered; found live via the Zapier YouTube API on 2026-12-10. 935 views by 2026-12-10 11:00Z. Channel total reconciled here."
+  - file: videos/manual-2026-12-10-nails/nails.mp4
+    youtube_id: tlkiI4eWr_0
+    visibility: "private + publishAt 2026-12-10T20:00:00Z (01:00 PKT Dec 11)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-09T01:34:00Z"
+    produced_by: manual session (ledger reconciled 2026-12-10)
+    title: What Happens If You Never Cut Your Nails?
+    notes: "Scheduled 20:00Z, which is off the configured 15/18/21 PKT slots - flagged in the 2026-12-10 daily report."
+  - file: videos/manual-2026-12-11-no-shower/no-shower.mp4
+    youtube_id: epUcT9fBhXU
+    visibility: "private + publishAt 2026-12-11T20:00:00Z (01:00 PKT Dec 12)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-09T01:34:00Z"
+    produced_by: manual session (ledger reconciled 2026-12-10)
+    title: What Happens If You Never Shower?
+    notes: "Scheduled 20:00Z, off the configured 15/18/21 PKT slots - flagged in the 2026-12-10 daily report."
+  - file: videos/manual-2026-12-12-sugar/sugar.mp4
+    youtube_id: PoQKnHkGWTA
+    visibility: "private + publishAt 2026-12-12T20:00:00Z (01:00 PKT Dec 13)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-09T01:34:00Z"
+    produced_by: manual session (ledger reconciled 2026-12-10)
+    title: What Happens If You Eat Too Much Sugar?
+    notes: "Scheduled 20:00Z, off the configured 15/18/21 PKT slots - flagged in the 2026-12-10 daily report."

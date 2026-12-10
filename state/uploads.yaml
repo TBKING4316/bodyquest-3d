@@ -259,3 +259,10 @@ uploads:
     channel: Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)
     title: What Happens If You Sit For 24 Hours Straight?
     notes: "50.6 s 1080x1920 24 fps, HQ cloud render; artifact recovered from run 47916697216, QA'd (contact sheet + full frames 28/44.5/49.8 s), built episode, uploaded via Zapier; status processed, custom thumbnail; official API upload still dead (invalid_grant). Now PUBLIC since 2026-12-08T13:00:14Z, 1,001 views by 2026-12-09 11:00Z."
+  - file: videos/2026-12-10-sneeze-eyes/sneeze-eyes.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-10T05:11:33.938881+05:00"
+    produced_by: cloud
+    title: What Happens If You Sneeze With Your Eyes Open?

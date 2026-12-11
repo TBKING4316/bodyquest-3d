@@ -128,3 +128,4 @@
 
 2026-12-10 | REPORT | report.py daily generated state/report_daily.md; channel block patched with live Zapier values (26 subs / 25,420 views / 31 videos) because official OAuth is still invalid_grant. Full report emailed to mbking4141@gmail.com (subject "BodyQuest 3D - Daily Report 2026-12-10"). | state/report_daily.md | - | - | COMPLETE
 2026-12-10 | FACEBOOK | facebook paused (channel.yaml facebook.enabled=false) - no Zapier Facebook calls, no cross-posts, no Question of the Week. | - | - | - | PAUSED
+2026-12-11 | CLOUD-DAILY | What happens if you swallow a pill without water? (cloud render+upload) | videos/2026-12-11-pill-no-water/pill-no-water.mp4 | PENDING_UPLOAD | pending_upload_local | 58.3s hosted: -

@@ -234,7 +234,10 @@ ideas:
       nearly 100 medications), hard transit numbers (22% of tablet swallows not cleared at 90 s;
       10 of 11 supine swallows delayed) and a clear, actionable fix (a full glass, stay upright).
       Macro lumen + x-ray esophagus visuals reuse the existing kit.
-    used: false
+    used: true
+    used_on: "2026-12-11"
+    youtube_id: PENDING_UPLOAD
+    produced_by: cloud
     ready: true
     authored_on: "2026-12-10"
     produced_by: local authoring only (cloud queue)

@@ -303,3 +303,10 @@ uploads:
     produced_by: manual session (ledger reconciled 2026-12-10)
     title: What Happens If You Eat Too Much Sugar?
     notes: "Scheduled 20:00Z, off the configured 15/18/21 PKT slots - flagged in the 2026-12-10 daily report."
+  - file: videos/2026-12-11-pill-no-water/pill-no-water.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-11T06:23:23.925807+05:00"
+    produced_by: cloud
+    title: What Happens If You Swallow A Pill Without Water?

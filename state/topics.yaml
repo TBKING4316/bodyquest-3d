@@ -240,9 +240,116 @@ ideas:
     produced_by: cloud
     ready: true
     authored_on: "2026-12-10"
-    produced_by: local authoring only (cloud queue)
     facts: "facts/pill-no-water.json + facts/pill-no-water.shots.js"
     qa: "facts/pill-no-water.qa.md - RESULT: PASS (MAX sheet 2026-12-10, 58.32 s)"
-    notes: "13 lines, 58.32 s, 13 shots. Authored for the cloud queue on 2026-12-10; NOT rendered or uploaded by this runner. QA sheet: facts/pill-no-water.qa-sheet.jpg (29 frames at MAX res=2 aa=8 shadow=4096). Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733)."
+    notes: "13 lines, 58.32 s, 13 shots. Cloud episode built at episodes/2026-12-14-pill-no-water. LOCAL UPLOAD PENDING: 5 Zapier upload attempts on 2026-12-17 were throttled by the ~5 uploads/24h cap; re-hosted at GitHub release tmp-pill-20261217; retry after 2026-12-18T02:45Z. Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733)."
 
-last_refreshed: "2026-11-15"
+  - topic: What happens if you drink an energy drink?
+    score: 82
+    why: >-
+      Everyday habit + stimulant/caffeine scare; high search demand among teens and shift workers.
+      Produced by a manual session (dir energy-drink), not this runner.
+    used: true
+    used_on: "2026-12-16"
+    youtube_id: Fq9glpRKOaA
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Public 2026-12-16T06:00:00Z; 485 views by 2026-12-17 11:20Z. Found live via Zapier YouTube API and reconciled into uploads.yaml + ledger.jsonl."
+
+  - topic: What happens if you get a tattoo?
+    score: 83
+    why: >-
+      Evergreen curiosity + fear/health-scare archetype (ink in immune cells, infection risk);
+      manual session project dir tattoo (2026-12-15).
+    used: true
+    used_on: "2026-12-17"
+    youtube_id: TqLeqywDCOM
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Uploaded 2026-12-17T02:42:55Z, private + publishAt 2026-12-17T20:00:00Z (01:00 PKT Dec 18; off configured slots). Unledgered manual upload found live via Zapier and reconciled."
+
+  - topic: What happens if you eat raw chicken?
+    score: 84
+    why: >-
+      Strong food-safety fear archetype (Salmonella/Campylobacter); manual session project dir raw-chicken.
+    used: true
+    used_on: "2026-12-17"
+    youtube_id: RhUjdW5xSIQ
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Uploaded 2026-12-17T02:43:38Z, private + publishAt 2026-12-18T20:00:00Z (01:00 PKT Dec 19; off configured slots). Reconciled."
+
+  - topic: What happens if you swallow a coin?
+    score: 80
+    why: >-
+      Classic kid-curiosity + foreign-body scare; manual session project dir coin.
+    used: true
+    used_on: "2026-12-17"
+    youtube_id: Wi8YWptNlHs
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Uploaded 2026-12-17T02:43:45Z, private + publishAt 2026-12-19T20:00:00Z (01:00 PKT Dec 20; off configured slots). Reconciled."
+
+  - topic: What happens if you sleep with your mouth open?
+    score: 78
+    why: >-
+      Common sleep habit with dry-mouth, snoring and oral-health consequences; manual session project bq-mouth-open.
+    used: true
+    used_on: "2026-12-17"
+    youtube_id: Bkvhobxqvpg
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Replacement upload 2026-12-17T02:43:53Z, private + publishAt 2026-12-20T20:00:00Z (off configured slots); old public duplicate tk0-wWvMXzo still live - do not delete until all 5 replacements have IDs."
+
+  - topic: What happens if you swallow too much air?
+    score: 76
+    why: >-
+      Belching/bloating everyday curiosity; manual session project bq-swallow-air.
+    used: true
+    used_on: "2026-12-17"
+    youtube_id: n7De9yqqaVw
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Replacement upload 2026-12-17T03:35:23Z, private + publishAt 2026-12-21T20:00:00Z (off configured slots); old public duplicate 1-gZA2gGmbU still live - do not delete until all 5 replacements have IDs."
+
+  - topic: What happens if you eat too many meals in one day?
+    score: 77
+    why: >-
+      Holiday/feasting overeating curiosity; manual session project bq-meals.
+    used: true
+    used_on: "2026-12-16"
+    youtube_id: yTyVqWdAAdo
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Old public upload 2026-12-16T01:59:54Z; replacement bq-meals rendered manually but NOT yet uploaded (pending-uploads.json, no ID). Keep old live until all 5 replacements have IDs."
+
+  - topic: What happens if you yawn too much?
+    score: 74
+    why: >-
+      Everyday reflex curiosity (brain cooling, contagious yawning, fatigue); manual session project bq-yawn.
+    used: true
+    used_on: "2026-12-16"
+    youtube_id: s-bmSZ0I3FE
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Old public upload 2026-12-16T02:00:00Z; replacement bq-yawn rendered manually but NOT yet uploaded (pending-uploads.json, no ID). Keep old live until all 5 replacements have IDs."
+
+  - topic: What happens if you hold your breath while sleeping?
+    score: 79
+    why: >-
+      Sleep-apnea-adjacent fear curiosity; manual session project bq-breath-sleep.
+    used: true
+    used_on: "2026-12-16"
+    youtube_id: g6mPkix5Ji4
+    produced_by: manual session (ledger reconciled 2026-12-17)
+    notes: "Old public upload 2026-12-16T02:00:04Z; replacement bq-breath-sleep rendered manually but NOT yet uploaded (pending-uploads.json, no ID). Keep old live until all 5 replacements have IDs."
+
+  - topic: What happens if you eat too much salt?
+    score: 87
+    why: >-
+      Universal daily habit plus a fear/health-scare archetype with a counterintuitive mechanism
+      (sodium pulls water into the blood, the kidneys dump the excess, thirst follows, and habitual
+      high salt keeps pressure high). Strong dated evidence (DASH-Sodium, a 34-trial Cochrane
+      review, a 177k-adult stroke meta-analysis, WHO intake data) and fresh salt-specific visuals:
+      shaker/grains live, amber kidneys with sodium traffic, brain thirst signal, pressure stat
+      cards, WHO 11 g vs 5 g. Does not reuse the pill lumen; adds a kidney/heart x-ray kit.
+    used: false
+    authored_on: "2026-12-17"
+    ready: true
+    facts: "facts/too-much-salt.json + facts/too-much-salt.shots.js"
+    qa: "facts/too-much-salt.qa.md - RESULT: PASS (MAX sheet 2026-12-17, 59.67 s)"
+    notes: "13 lines, 59.67 s, 13 shots, am_michael x1.07. Authored locally for the cloud queue on 2026-12-17; NOT rendered or uploaded by this runner. QA sheet: facts/too-much-salt.qa-sheet.jpg (119 frames at MAX res=2 aa=8 shadow=4096). Sources: Sacks 2001 NEJM (PMID 11136953), He 2013 BMJ (PMID 23558162), Strazzullo 2009 BMJ (PMID 19934192), Sonani 2023 StatPearls (PMID 28722989), Shrimanker 2023 StatPearls (PMID 31082167), Merck Manual Jul 2025, Yun 2023 Korean J Intern Med (PMID 36578134), WHO Sodium reduction fact sheet."
+
+last_refreshed: "2026-12-17"

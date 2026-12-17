@@ -1,25 +1,113 @@
 {
-  "fetched_at": "2026-12-03T11:05:00Z",
+  "fetched_at": "2026-12-17T13:01:41Z",
   "source": "Zapier YouTubeV4CLIAPI raw GET (channels/playlistItems/videos) because token.json refresh is revoked",
   "channel": {
     "title": "BodyQuest 3D",
-    "subs": 22,
-    "views": 18410,
-    "videos": 21,
+    "subs": 29,
+    "views": 31050,
+    "videos": 38,
     "hidden_subs": false
   },
   "videos": [
-    {"id": "lO4Q-Qp-WRw", "title": "The Stones Growing In The Back Of Your Throat", "status": "private", "publishAt": "2026-12-03T13:00:00Z", "publishedAt": "2026-12-03T11:14:28Z", "views": 0, "likes": 0, "comments": 0},
-    {"id": "UI3lSZCCXnY", "title": "What Happens If You Turn The Volume Up?", "status": "private", "publishAt": "2026-12-06T20:00:00Z", "publishedAt": "2026-12-02T04:18:05Z", "views": 0, "likes": 0, "comments": 0},
-    {"id": "9ZJleUqyGL8", "title": "What Happens If You Get Sunburned?", "status": "private", "publishAt": "2026-12-05T20:00:00Z", "publishedAt": "2026-12-02T04:18:04Z", "views": 0, "likes": 0, "comments": 0},
-    {"id": "iv_0sS78S3Y", "title": "What Happens If You Eat A Ghost Pepper?", "status": "private", "publishAt": "2026-12-04T20:00:00Z", "publishedAt": "2026-12-02T04:18:04Z", "views": 0, "likes": 0, "comments": 0},
-    {"id": "jIgb9-skta4", "title": "What Happens If You Eat Moldy Bread?", "status": "private", "publishAt": "2026-12-03T20:00:00Z", "publishedAt": "2026-12-02T04:17:22Z", "views": 0, "likes": 0, "comments": 0},
-    {"id": "kqUNpq2Cm_g", "title": "What Happens If You Hold In A Cough?", "status": "public", "publishAt": null, "publishedAt": "2026-12-01T13:00:04Z", "views": 25, "likes": 0, "comments": 0},
-    {"id": "FVBAJ2-2YwA", "title": "What Happens If You Swallow A Cherry Pit?", "status": "public", "publishAt": null, "publishedAt": "2026-12-01T10:00:33Z", "views": 5, "likes": 0, "comments": 0},
-    {"id": "9uRwOsN4Lqc", "title": "What Happens If You Never Wash Your Belly Button?", "status": "public", "publishAt": null, "publishedAt": "2026-11-29T13:00:09Z", "views": 2004, "likes": 37, "comments": 1},
-    {"id": "216oKB8bwLM", "title": "What Happens Inside When You Get A Brain Freeze?", "status": "public", "publishAt": null, "publishedAt": "2026-11-29T10:00:24Z", "views": 132, "likes": 1, "comments": 0},
-    {"id": "FygTUrJAe50", "title": "What Happens If You Stay Awake 24 Hours?", "status": "public", "publishAt": null, "publishedAt": "2026-11-28T06:10:34Z", "views": 410, "likes": 10, "comments": 0},
-    {"id": "lYlhRrj_PRE", "title": "What Happens If You Stop Drinking Water?", "status": "public", "publishAt": null, "publishedAt": "2026-11-27T10:00:23Z", "views": 128, "likes": 2, "comments": 0},
-    {"id": "a5FIWHDb5Cc", "title": "What Happens If You Stare At The Sun?", "status": "public", "publishAt": null, "publishedAt": "2026-11-26T10:00:17Z", "views": 133, "likes": 2, "comments": 0}
+    {
+      "id": "n7De9yqqaVw",
+      "title": "What Happens If You Swallow Too Much Air? 💨",
+      "status": "private",
+      "publishAt": "2026-12-21T20:00:00Z",
+      "publishedAt": "2026-12-17T03:35:23Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "Bkvhobxqvpg",
+      "title": "What Happens If You Sleep With Your Mouth Open? 😴",
+      "status": "private",
+      "publishAt": "2026-12-20T20:00:00Z",
+      "publishedAt": "2026-12-17T02:43:53Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "Wi8YWptNlHs",
+      "title": "What Happens If You Swallow A Coin? 🪙",
+      "status": "private",
+      "publishAt": "2026-12-19T20:00:00Z",
+      "publishedAt": "2026-12-17T02:43:45Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "RhUjdW5xSIQ",
+      "title": "What Happens If You Eat Raw Chicken? 🍗",
+      "status": "private",
+      "publishAt": "2026-12-18T20:00:00Z",
+      "publishedAt": "2026-12-17T02:43:38Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "TqLeqywDCOM",
+      "title": "What Happens If You Get A Tattoo? 🖋️",
+      "status": "private",
+      "publishAt": "2026-12-17T20:00:00Z",
+      "publishedAt": "2026-12-17T02:42:55Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "Fq9glpRKOaA",
+      "title": "What Happens If You Drink An Energy Drink? ⚡",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "views": 486,
+      "likes": 8,
+      "comments": 0
+    },
+    {
+      "id": "g6mPkix5Ji4",
+      "title": "What Happens If You Hold Your Breath While Sleeping? 😶",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-16T02:00:04Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "s-bmSZ0I3FE",
+      "title": "What Happens If You Yawn Too Much? 🥱",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-16T02:00:00Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "yTyVqWdAAdo",
+      "title": "What Happens If You Eat Too Many Meals In One Day? 🍽️",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-16T01:59:54Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "1-gZA2gGmbU",
+      "title": "What Happens If You Swallow Too Much Air? 💨",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-16T01:58:20Z",
+      "views": 2,
+      "likes": 0,
+      "comments": 0
+    }
   ]
 }

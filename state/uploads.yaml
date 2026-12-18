@@ -399,3 +399,10 @@ uploads:
     produced_by: manual session (ledger reconciled 2026-12-17)
     title: What Happens If You Hold Your Breath While Sleeping?
     notes: "Old public upload; replacement bq-breath-sleep rendered manually but not yet uploaded (pending-uploads.json, no ID). Keep old until all 5 replacements have IDs."
+  - file: videos/2026-12-18-too-much-salt/too-much-salt.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-18T20:05:24.710355+05:00"
+    produced_by: cloud
+    title: What Happens If You Eat Too Much Salt?

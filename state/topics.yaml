@@ -345,7 +345,10 @@ ideas:
       review, a 177k-adult stroke meta-analysis, WHO intake data) and fresh salt-specific visuals:
       shaker/grains live, amber kidneys with sodium traffic, brain thirst signal, pressure stat
       cards, WHO 11 g vs 5 g. Does not reuse the pill lumen; adds a kidney/heart x-ray kit.
-    used: false
+    used: true
+    used_on: "2026-12-18"
+    youtube_id: PENDING_UPLOAD
+    produced_by: cloud
     authored_on: "2026-12-17"
     ready: true
     facts: "facts/too-much-salt.json + facts/too-much-salt.shots.js"

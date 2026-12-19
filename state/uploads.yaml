@@ -304,13 +304,14 @@ uploads:
     title: What Happens If You Eat Too Much Sugar?
     notes: "Scheduled 20:00Z, off the configured 15/18/21 PKT slots - flagged in the 2026-12-10 daily report."
   - file: videos/2026-12-11-pill-no-water/pill-no-water.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: "GitHub release tmp-pill-20261217: https://github.com/TBKING4316/bodyquest-3d/releases/download/tmp-pill-20261217/video.mp4"
-    uploaded_at: "2026-12-11T06:23:23.925807+05:00"
+    file_hash: E5F58681FEFC49CE9E31F434FFCF8C4555248F149715D28E49B732FCAE66087C
+    youtube_id: FiSH7GogbZs
+    visibility: "private + publishAt 2026-12-19T13:00:00Z (18:00 PKT)"
+    hosted_url: "GitHub release tmp-pill-20261217 (deleted after upload)"
+    uploaded_at: "2026-12-19T11:16:18Z"
     produced_by: cloud
     title: What Happens If You Swallow A Pill Without Water?
-    notes: "PENDING upload: 5 Zapier YouTube upload attempts on 2026-12-17 all returned 'This action has been throttled without retry' (Zapier YouTube ~5 uploads/rolling 24h cap exhausted by the 5 manual uploads at 02:42-03:35Z). Re-hosted on release tmp-pill-20261217 (video.mp4 + thumbnail.png live, 302->200, 33,802,609 bytes). Retry after 2026-12-18T02:45Z; do not delete release until upload succeeds. Off configured slots; next free configured slot was 2026-12-17T16:00Z (21:00 PKT)."
+    notes: "Recovered pending upload from episodes/2026-12-14-pill-no-water (58.32 s, 1080x1920, 24 fps, QA PASS), re-hosted on release tmp-pill-20261217, uploaded via Zapier YouTube 2026-12-19T11:16:18Z (official OAuth still invalid_grant), thumbnail set, uploadStatus processed. Private + publishAt 2026-12-19T13:00:00Z (18:00 PKT). Release deleted after upload."
   - file: videos/manual-2026-12-16-energy-drink/energy-drink.mp4
     youtube_id: Fq9glpRKOaA
     visibility: "public (immediate 2026-12-16T06:00:00Z)"
@@ -366,7 +367,7 @@ uploads:
     uploaded_at: "2026-12-14T08:02:53Z"
     produced_by: manual session (ledger reconciled 2026-12-17)
     title: What Happens If You Sleep With Your Mouth Open?
-    notes: "Old public duplicate; 1 view by 2026-12-17. Replacement Bkvhobxqvpg pending public 2026-12-21 01:00 PKT. Do NOT delete old until all 5 replacements have IDs per pending-uploads.json (meals/yawn/breath-sleep still missing IDs)."
+    notes: "Old public duplicate; deleted 2026-12-18T02:58Z after all 5 Deep Dive replacements were verified (pending-uploads.json). Replacement Bkvhobxqvpg (publishAt 2026-12-20T20:00Z)."
   - file: videos/manual-2026-12-16-swallow-air-old/swallow-air.mp4
     youtube_id: 1-gZA2gGmbU
     visibility: "public (published 2026-12-16T01:58:20Z)"
@@ -374,7 +375,7 @@ uploads:
     uploaded_at: "2026-12-16T01:58:20Z"
     produced_by: manual session (ledger reconciled 2026-12-17)
     title: What Happens If You Swallow Too Much Air?
-    notes: "Old public duplicate; 2 views by 2026-12-17. Replacement n7De9yqqaVw pending public 2026-12-22 01:00 PKT; keep old until all 5 replacements have IDs."
+    notes: "Old public duplicate; deleted 2026-12-18T02:58Z after all 5 Deep Dive replacements were verified (pending-uploads.json). Replacement n7De9yqqaVw (publishAt 2026-12-21T20:00Z)."
   - file: videos/manual-2026-12-16-meals-old/meals.mp4
     youtube_id: yTyVqWdAAdo
     visibility: "public (published 2026-12-16T01:59:54Z)"
@@ -382,7 +383,7 @@ uploads:
     uploaded_at: "2026-12-16T01:59:54Z"
     produced_by: manual session (ledger reconciled 2026-12-17)
     title: What Happens If You Eat Too Many Meals In One Day?
-    notes: "Old public upload; replacement bq-meals rendered manually but not yet uploaded (pending-uploads.json, no ID). Keep old until all 5 replacements have IDs."
+    notes: "Old public upload; deleted 2026-12-18T02:58Z after replacement pKl5Q1qxWDk was uploaded and verified (pending-uploads.json)."
   - file: videos/manual-2026-12-16-yawn-old/yawn.mp4
     youtube_id: s-bmSZ0I3FE
     visibility: "public (published 2026-12-16T02:00:00Z)"
@@ -390,7 +391,7 @@ uploads:
     uploaded_at: "2026-12-16T02:00:00Z"
     produced_by: manual session (ledger reconciled 2026-12-17)
     title: What Happens If You Yawn Too Much?
-    notes: "Old public upload; replacement bq-yawn rendered manually but not yet uploaded (pending-uploads.json, no ID). Keep old until all 5 replacements have IDs."
+    notes: "Old public upload; deleted 2026-12-18T02:58Z after replacement sLAPTeUx3hQ was uploaded and verified (pending-uploads.json)."
   - file: videos/manual-2026-12-16-breath-sleep-old/breath-sleep.mp4
     youtube_id: g6mPkix5Ji4
     visibility: "public (published 2026-12-16T02:00:04Z)"
@@ -398,11 +399,37 @@ uploads:
     uploaded_at: "2026-12-16T02:00:04Z"
     produced_by: manual session (ledger reconciled 2026-12-17)
     title: What Happens If You Hold Your Breath While Sleeping?
-    notes: "Old public upload; replacement bq-breath-sleep rendered manually but not yet uploaded (pending-uploads.json, no ID). Keep old until all 5 replacements have IDs."
+    notes: "Old public upload; deleted 2026-12-18T02:58Z after replacement UtcrQJDER9M was uploaded and verified (pending-uploads.json)."
   - file: videos/2026-12-18-too-much-salt/too-much-salt.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: -
-    uploaded_at: "2026-12-18T20:05:24.710355+05:00"
+    file_hash: 673F0B16EB668A7FA8B4A675D15856B7211F2BFEBA7F9CEE141B1B374D8E444C
+    youtube_id: TDz8Ym0PfKc
+    visibility: "private + publishAt 2026-12-19T16:00:00Z (21:00 PKT)"
+    hosted_url: "GitHub release tmp-salt-20261219 (deleted after upload)"
+    uploaded_at: "2026-12-19T11:19:30Z"
     produced_by: cloud
     title: What Happens If You Eat Too Much Salt?
+    notes: "Cloud artifact 50311769716 (59.67 s, 1080x1920, 24 fps, QA PASS) re-hosted on release tmp-salt-20261219, uploaded via Zapier YouTube 2026-12-19T11:19:30Z (official OAuth still invalid_grant), thumbnail set, uploadStatus processed. Private + publishAt 2026-12-19T16:00:00Z (21:00 PKT). Release deleted after upload."
+  - file: videos/manual-2026-12-18-meals/meals.mp4
+    youtube_id: pKl5Q1qxWDk
+    visibility: "private + publishAt 2026-12-22T20:00:00Z (01:00 PKT Dec 23)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-18T02:53:22Z"
+    produced_by: manual session (ledger reconciled 2026-12-19)
+    title: What Happens If You Eat Too Many Meals In One Day?
+    notes: "Manual replacement upload 2026-12-18T02:53:22Z found live via Zapier YouTube API and reconciled 2026-12-19; old public duplicate yTyVqWdAAdo deleted 2026-12-18T02:58Z per pending-uploads.json. Scheduled 20:00Z, off configured 15/18/21 PKT slots - flagged."
+  - file: videos/manual-2026-12-18-yawn/yawn.mp4
+    youtube_id: sLAPTeUx3hQ
+    visibility: "private + publishAt 2026-12-23T20:00:00Z (01:00 PKT Dec 24)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-18T02:54:41Z"
+    produced_by: manual session (ledger reconciled 2026-12-19)
+    title: What Happens If You Yawn Too Much?
+    notes: "Manual replacement upload 2026-12-18T02:54:41Z found live via Zapier YouTube API and reconciled 2026-12-19; old public duplicate s-bmSZ0I3FE deleted 2026-12-18T02:58Z per pending-uploads.json. Scheduled 20:00Z, off configured 15/18/21 PKT slots - flagged."
+  - file: videos/manual-2026-12-18-breath-sleep/breath-sleep.mp4
+    youtube_id: UtcrQJDER9M
+    visibility: "private + publishAt 2026-12-24T20:00:00Z (01:00 PKT Dec 25)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-18T02:55:17Z"
+    produced_by: manual session (ledger reconciled 2026-12-19)
+    title: What Happens If You Hold Your Breath While Sleeping?
+    notes: "Manual replacement upload 2026-12-18T02:55:17Z found live via Zapier YouTube API and reconciled 2026-12-19; old public duplicate g6mPkix5Ji4 deleted 2026-12-18T02:58Z per pending-uploads.json. Scheduled 20:00Z, off configured 15/18/21 PKT slots - flagged."

@@ -1,0 +1,51 @@
+1
+00:00:00,350 --> 00:00:03,128
+Eat a salty meal, and your blood pulls in water.
+
+2
+00:00:03,388 --> 00:00:05,576
+Sodium decides where that water goes.
+
+3
+00:00:05,836 --> 00:00:08,655
+Your kidneys dump the excess sodium into your urine.
+
+4
+00:00:08,915 --> 00:00:11,852
+Your brain turns on thirst, so you drink to dilute it.
+
+5
+00:00:12,112 --> 00:00:15,638
+But that extra water raises pressure inside your arteries.
+
+6
+00:00:15,898 --> 00:00:18,246
+Do it every day, and the pressure stays high.
+
+7
+00:00:18,506 --> 00:00:23,863
+In 2001, cutting sodium lowered systolic pressure by almost seven points.
+
+8
+00:00:24,123 --> 00:00:30,481
+A 2013 review of 34 trials: a modest salt cut lowered it about four points.
+
+9
+00:00:30,741 --> 00:00:36,557
+A 2009 meta-analysis linked high salt to a 23 percent higher stroke risk.
+
+10
+00:00:36,817 --> 00:00:42,629
+Can one salty meal kill you? Blood sodium above 145 is hypernatremia.
+
+11
+00:00:42,889 --> 00:00:48,506
+That usually means dehydration. Severe cases cause confusion, seizures, and death.
+
+12
+00:00:48,766 --> 00:00:53,626
+Adults average 11 grams of salt daily, over double the WHO's 5-gram limit.
+
+13
+00:00:53,886 --> 00:00:58,408
+So check the label, ease off the salt, and ask: how much did you eat today?

@@ -1,0 +1,78 @@
+{
+  "slug": "too-much-licorice",
+  "topic": "What happens if you eat too much black licorice?",
+  "title": "What Happens If You Eat Too Much Black Licorice?",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Omar HR, Komarova I, El-Ghonemi M, et al. 'Licorice abuse: time to send a warning message.' Ther Adv Endocrinol Metab 2012;3(4):125-138 (PMID 23185686): glycyrrhetic acid, the active metabolite in licorice, inhibits the enzyme 11-beta-hydroxysteroid dehydrogenase type 2 with a resultant cortisol-induced mineralocorticoid effect and a tendency to elevate sodium and reduce potassium levels; this aldosterone-like action is the basis of its adverse effects.",
+    "Sabbadin C, Bordin L, Donà G, et al. 'Licorice: From Pseudohyperaldosteronism to Therapeutic Uses.' Front Endocrinol (Lausanne) 2019;10:484 (PMID 31379750): glycyrrhetinic acid and its metabolites block 11-beta-hydroxysteroid dehydrogenase type 2 and also bind mineralocorticoid receptors directly as agonists, so licorice can induce hypertension and apparent pseudohyperaldosteronism.",
+    "Nazari S, Rameshrad M, Hosseinzadeh H. 'Toxicological Effects of Glycyrrhiza glabra (Licorice): A Review.' Phytother Res 2017;31(11):1635-1650 (PMID 28833680): the most important side effects of licorice and glycyrrhizin are hypertension and hypokalemic-induced secondary disorders; side effects are increased by hypokalemia, decreased type 2 11-beta-hydroxysteroid dehydrogenase activity, old age and female sex.",
+    "Penninkilampi R, Eslick EM, Eslick GD. 'The association between consistent licorice ingestion, hypertension and hypokalaemia: a systematic review and meta-analysis.' J Hum Hypertens 2017;31(11):699-707 (PMID 28660884): 18 studies (n=337) of products containing at least 100 mg glycyrrhizic acid daily; chronic licorice ingestion raised systolic blood pressure by 5.45 mm Hg (95% CI 3.51-7.39) and diastolic by 3.19 mm Hg (95% CI 0.10-6.29), lowered plasma potassium by 0.33 mmol/L, and lowered plasma renin activity and aldosterone.",
+    "Hautaniemi EJ, Tahvanainen AM, Koskela JK, et al. 'Voluntary liquorice ingestion increases blood pressure via increased volume load, elevated peripheral arterial resistance, and decreased aortic compliance.' Sci Rep 2017;7(1):10947 (PMID 28887501): in 22 healthy volunteers, two weeks of liquorice (glycyrrhizin 290-370 mg/day) elevated systolic and diastolic blood pressure, systemic vascular resistance, extracellular fluid volume and arterial stiffness versus 30 controls.",
+    "Smedegaard SB, Svart MV. 'Licorice induced pseudohyperaldosteronism, severe hypertension, and long QT.' Endocrinol Diabetes Metab Case Rep 2019;2019:19-0109 (PMID 31829973): a 43-year-old woman eating about 70 g licorice daily had a peak blood pressure of 177/98 mm Hg, plasma potassium 1.9 mmol/L, flattened T-waves and a long QT interval; stopping licorice and giving potassium normalized her potassium and ECG. Severe hypokalemia can progress to malignant arrhythmias and cardiac arrest.",
+    "Han EJ, Park JS. 'Lethal Arrhythmia Induced by Licorice.' J Korean Med Sci 2023;38(12):e107 (PMID 36974404): an 89-year-old woman who took licorice-containing herbal medicine for constipation for 2 months presented with potassium 1.5 mmol/L, corrected QT 686 ms and recurrent polymorphic ventricular tachycardia requiring more than 30 defibrillations over 10 hours; intravenous potassium raised potassium to 3.9 mmol/L and shortened the corrected QT to 500 ms, with no further ventricular arrhythmia.",
+    "Kwon YE, Oh DJ, Choi HM. 'Severe asymptomatic hypokalemia associated with prolonged licorice ingestion: A case report.' Medicine (Baltimore) 2020;99(30):e21094 (PMID 32791684): a 79-year-old man who drank licorice tea daily for 18 months had serum potassium 1.8 mmol/L, metabolic alkalosis, hypertension and low renin and aldosterone; potassium replacement and stopping licorice normalized his potassium.",
+    "Je DD, Tan YM, Fuller G, Nigam P. 'Licorice-Induced Pseudohyperaldosteronism: A Case Report.' Clin Case Rep 2025;13(1):e70005 (PMID 39807221): a 71-year-old man was admitted to intensive care with severe hypokalemia after eating licorice-containing confectionery over 6 weeks; excess glycyrrhizic acid can precipitate pseudohyperaldosteronism with life-threatening hypokalemia.",
+    "Benge E, Shah P, Yamaguchi L, Josef V. 'Trick or Treat? Licorice-Induced Hypokalemia: A Case Report.' Cureus 2020;12(11):e11656 (PMID 33391895): a 74-year-old woman taking fludrocortisone who also ate excessive black licorice developed severe hypokalemia (2.4 mmol/L), illustrating the synergistic risk when licorice is combined with another mineralocorticoid drug.",
+    "Erkuş ME, Altıparmak İH, Demirbağ R, Günebakmaz Ö. 'Atrial fibrillation due to licorice root syrup.' Turk Kardiyol Dern Ars 2016;44(3):237-239 (PMID 27138313): a 57-year-old man with no prior heart disease presented with atrial fibrillation, potassium 2.0 mmol/L and suppressed renin and aldosterone after licorice root syrup."
+  ],
+  "lines": [
+    {
+      "text": "Eat black licorice every day, and your blood pressure climbs.",
+      "caps": "EAT *BLACK LICORICE | *EVERY DAY | AND YOUR *BLOOD | PRESSURE *CLIMBS"
+    },
+    {
+      "text": "The culprit is glycyrrhizic acid.",
+      "caps": "THE *CULPRIT | IS *GLYCYRRHIZIC ACID"
+    },
+    {
+      "text": "In your kidneys, it blocks an enzyme: eleven-beta-HSD-two.",
+      "caps": "IN YOUR *KIDNEYS | IT BLOCKS AN *ENZYME | *11-BETA-HSD2"
+    },
+    {
+      "text": "Normally, it stops cortisol acting like aldosterone.",
+      "caps": "NORMALLY | IT STOPS *CORTISOL | ACTING LIKE *ALDOSTERONE"
+    },
+    {
+      "text": "Blocked, cortisol floods the receptors and orders your kidneys to hold sodium.",
+      "caps": "*BLOCKED | *CORTISOL FLOODS | THE *RECEPTORS | AND ORDERS YOUR *KIDNEYS | TO *HOLD SODIUM"
+    },
+    {
+      "text": "Your body keeps sodium, loses potassium, water follows, raising blood volume.",
+      "caps": "YOUR BODY *KEEPS SODIUM | *LOSES POTASSIUM | *WATER FOLLOWS | RAISING BLOOD *VOLUME"
+    },
+    {
+      "text": "A 2017 review found licorice raised systolic pressure five points.",
+      "caps": "A *2017 REVIEW | FOUND *LICORICE | RAISED SYSTOLIC *PRESSURE | *FIVE POINTS"
+    },
+    {
+      "text": "Two weeks of licorice raised blood pressure and fluid volume.",
+      "caps": "*TWO WEEKS | OF *LICORICE | RAISED *BLOOD PRESSURE | AND *FLUID VOLUME"
+    },
+    {
+      "text": "Low potassium weakens muscles and stretches the heart's electrical rhythm.",
+      "caps": "*LOW POTASSIUM | *WEAKENS MUSCLES | AND *STRETCHES | THE HEART'S | *ELECTRICAL RHYTHM"
+    },
+    {
+      "text": "In 2023, a woman on licorice had potassium one point five, and a QT of six eighty-six.",
+      "caps": "IN *2023 | A *WOMAN ON LICORICE | HAD *POTASSIUM 1.5 | AND A *QT OF 686"
+    },
+    {
+      "text": "Her heart fell into a lethal rhythm, needing more than thirty shocks.",
+      "caps": "HER *HEART FELL | INTO A *LETHAL RHYTHM | *NEEDING MORE THAN | *THIRTY SHOCKS"
+    },
+    {
+      "text": "Stop the licorice, replace the potassium: the rhythm can return to normal.",
+      "caps": "*STOP THE LICORICE | *REPLACE THE POTASSIUM | *RHYTHM | CAN RETURN TO *NORMAL"
+    },
+    {
+      "text": "So check the label for glycyrrhizic acid: how much black licorice did you eat?",
+      "caps": "SO CHECK THE *LABEL | FOR *GLYCYRRHIZIC ACID | *HOW MUCH | *BLACK LICORICE | DID YOU *EAT?"
+    }
+  ]
+}

@@ -236,13 +236,13 @@ ideas:
       Macro lumen + x-ray esophagus visuals reuse the existing kit.
     used: true
     used_on: "2026-12-11"
-    youtube_id: PENDING_UPLOAD
+    youtube_id: FiSH7GogbZs
     produced_by: cloud
     ready: true
     authored_on: "2026-12-10"
     facts: "facts/pill-no-water.json + facts/pill-no-water.shots.js"
     qa: "facts/pill-no-water.qa.md - RESULT: PASS (MAX sheet 2026-12-10, 58.32 s)"
-    notes: "13 lines, 58.32 s, 13 shots. Cloud episode built at episodes/2026-12-14-pill-no-water. LOCAL UPLOAD PENDING: 5 Zapier upload attempts on 2026-12-17 were throttled by the ~5 uploads/24h cap; re-hosted at GitHub release tmp-pill-20261217; retry after 2026-12-18T02:45Z. Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733)."
+    notes: "13 lines, 58.32 s, 13 shots. Cloud episode built at episodes/2026-12-14-pill-no-water (QA PASS). Uploaded via Zapier YouTube 2026-12-19T11:16:18Z as FiSH7GogbZs, private + publishAt 2026-12-19T13:00:00Z (18:00 PKT), thumbnail set, uploadStatus processed; 2026-12-17 throttle cleared. Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733)."
 
   - topic: What happens if you drink an energy drink?
     score: 82
@@ -312,9 +312,9 @@ ideas:
       Holiday/feasting overeating curiosity; manual session project bq-meals.
     used: true
     used_on: "2026-12-16"
-    youtube_id: yTyVqWdAAdo
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Old public upload 2026-12-16T01:59:54Z; replacement bq-meals rendered manually but NOT yet uploaded (pending-uploads.json, no ID). Keep old live until all 5 replacements have IDs."
+    youtube_id: pKl5Q1qxWDk
+    produced_by: manual session (replacement upload reconciled 2026-12-19)
+    notes: "Old public upload yTyVqWdAAdo (2026-12-16T01:59:54Z) deleted 2026-12-18T02:58Z after replacement pKl5Q1qxWDk was uploaded 2026-12-18T02:53:22Z (private + publishAt 2026-12-22T20:00:00Z = 01:00 PKT Dec 23, off configured slots) and all 5 replacements were verified (pending-uploads.json)."
 
   - topic: What happens if you yawn too much?
     score: 74
@@ -322,9 +322,9 @@ ideas:
       Everyday reflex curiosity (brain cooling, contagious yawning, fatigue); manual session project bq-yawn.
     used: true
     used_on: "2026-12-16"
-    youtube_id: s-bmSZ0I3FE
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Old public upload 2026-12-16T02:00:00Z; replacement bq-yawn rendered manually but NOT yet uploaded (pending-uploads.json, no ID). Keep old live until all 5 replacements have IDs."
+    youtube_id: sLAPTeUx3hQ
+    produced_by: manual session (replacement upload reconciled 2026-12-19)
+    notes: "Old public upload s-bmSZ0I3FE (2026-12-16T02:00:00Z) deleted 2026-12-18T02:58Z after replacement sLAPTeUx3hQ was uploaded 2026-12-18T02:54:41Z (private + publishAt 2026-12-23T20:00:00Z = 01:00 PKT Dec 24, off configured slots) and all 5 replacements were verified (pending-uploads.json)."
 
   - topic: What happens if you hold your breath while sleeping?
     score: 79
@@ -332,9 +332,9 @@ ideas:
       Sleep-apnea-adjacent fear curiosity; manual session project bq-breath-sleep.
     used: true
     used_on: "2026-12-16"
-    youtube_id: g6mPkix5Ji4
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Old public upload 2026-12-16T02:00:04Z; replacement bq-breath-sleep rendered manually but NOT yet uploaded (pending-uploads.json, no ID). Keep old live until all 5 replacements have IDs."
+    youtube_id: UtcrQJDER9M
+    produced_by: manual session (replacement upload reconciled 2026-12-19)
+    notes: "Old public upload g6mPkix5Ji4 (2026-12-16T02:00:04Z) deleted 2026-12-18T02:58Z after replacement UtcrQJDER9M was uploaded 2026-12-18T02:55:17Z (private + publishAt 2026-12-24T20:00:00Z = 01:00 PKT Dec 25, off configured slots) and all 5 replacements were verified (pending-uploads.json)."
 
   - topic: What happens if you eat too much salt?
     score: 87
@@ -347,12 +347,31 @@ ideas:
       cards, WHO 11 g vs 5 g. Does not reuse the pill lumen; adds a kidney/heart x-ray kit.
     used: true
     used_on: "2026-12-18"
-    youtube_id: PENDING_UPLOAD
+    youtube_id: TDz8Ym0PfKc
     produced_by: cloud
     authored_on: "2026-12-17"
     ready: true
     facts: "facts/too-much-salt.json + facts/too-much-salt.shots.js"
     qa: "facts/too-much-salt.qa.md - RESULT: PASS (MAX sheet 2026-12-17, 59.67 s)"
-    notes: "13 lines, 59.67 s, 13 shots, am_michael x1.07. Authored locally for the cloud queue on 2026-12-17; NOT rendered or uploaded by this runner. QA sheet: facts/too-much-salt.qa-sheet.jpg (119 frames at MAX res=2 aa=8 shadow=4096). Sources: Sacks 2001 NEJM (PMID 11136953), He 2013 BMJ (PMID 23558162), Strazzullo 2009 BMJ (PMID 19934192), Sonani 2023 StatPearls (PMID 28722989), Shrimanker 2023 StatPearls (PMID 31082167), Merck Manual Jul 2025, Yun 2023 Korean J Intern Med (PMID 36578134), WHO Sodium reduction fact sheet."
+    notes: "13 lines, 59.67 s, 13 shots, am_michael x1.07. Authored locally for the cloud queue on 2026-12-17; cloud artifact 50311769716 recovered 2026-12-19 (59.67 s, 1080x1920, 24 fps, QA PASS), uploaded via Zapier YouTube 2026-12-19T11:19:30Z as TDz8Ym0PfKc, private + publishAt 2026-12-19T16:00:00Z (21:00 PKT), thumbnail set, uploadStatus processed. Sources: Sacks 2001 NEJM (PMID 11136953), He 2013 BMJ (PMID 23558162), Strazzullo 2009 BMJ (PMID 19934192), Sonani 2023 StatPearls (PMID 28722989), Shrimanker 2023 StatPearls (PMID 31082167), Merck Manual Jul 2025, Yun 2023 Korean J Intern Med (PMID 36578134), WHO Sodium reduction fact sheet."
 
-last_refreshed: "2026-12-17"
+
+  - topic: What happens if you eat too much black licorice?
+    score: 90
+    why: >-
+      Evergreen candy + health-scare hook with a counterintuitive mechanism (glycyrrhizic acid
+      blocks kidney 11-beta-HSD2, so cortisol acts like aldosterone: sodium kept, potassium lost,
+      water follows, blood pressure climbs). Deep dated evidence: a 2017 meta-analysis of 18
+      studies (n=337, systolic +5.45 mmHg, potassium -0.33 mmol/L), a 2-week 22-volunteer trial,
+      and severe hypokalemia / long-QT case reports including an 89-year-old woman with QTc
+      686 ms and >30 defibrillations. Fresh x-ray visuals: kidneys with enzyme lock, potassium
+      drain vs sodium/water, ECG normal -> long QT -> lethal rhythm -> normalized rhythm, stat
+      and case cards. Does not reuse the salt or pill spot.
+    used: false
+    ready: true
+    authored_on: "2026-12-19"
+    facts: "facts/too-much-licorice.json + facts/too-much-licorice.shots.js"
+    qa: "facts/too-much-licorice.qa.md - RESULT: PASS (MAX sheet 2026-12-19, 62.17 s)"
+    notes: "13 lines, 62.17 s, 13 shots, am_michael x1.07. Authored locally for the cloud queue on 2026-12-19; NOT rendered or uploaded. Visual QA fixes: S02 acid label anchored onto the twist; S11 30+ SHOCKS pill and S12 K+/QTc pill moved clear of captions; S13 HOW MUCH TODAY? pill synced to the spoken question. Sources: Omar 2012 (PMID 23185686), Sabbadin 2019 (PMID 31379750), Nazari 2017 (PMID 28833680), Penninkilampi 2017 (PMID 28660884), Hautaniemi 2017 (PMID 28887501), Smedegaard 2019 (PMID 31829973), Han & Park 2023 (PMID 36974404), Kwon 2020 (PMID 32791684), Je 2025 (PMID 39807221), Benge 2020 (PMID 33391895), Erkuş 2016 (PMID 27138313)."
+
+last_refreshed: "2026-12-19"

@@ -1,14 +1,84 @@
 {
-  "fetched_at": "2026-12-17T13:01:41Z",
+  "fetched_at": "2026-12-19T13:45:51Z",
   "source": "Zapier YouTubeV4CLIAPI raw GET (channels/playlistItems/videos) because token.json refresh is revoked",
   "channel": {
     "title": "BodyQuest 3D",
-    "subs": 29,
-    "views": 31050,
-    "videos": 38,
+    "subs": 32,
+    "views": 32264,
+    "videos": 39,
     "hidden_subs": false
   },
   "videos": [
+    {
+      "id": "FiSH7GogbZs",
+      "title": "What Happens If You Swallow A Pill Without Water?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-19T13:00:25Z",
+      "views": 502,
+      "likes": 8,
+      "comments": 0
+    },
+    {
+      "id": "TDz8Ym0PfKc",
+      "title": "What Happens If You Eat Too Much Salt?",
+      "status": "private",
+      "publishAt": "2026-12-19T16:00:00Z",
+      "publishedAt": "2026-12-19T11:19:30Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "RhUjdW5xSIQ",
+      "title": "What Happens If You Eat Raw Chicken? 🍗",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-18T20:00:03Z",
+      "views": 1025,
+      "likes": 15,
+      "comments": 0
+    },
+    {
+      "id": "UtcrQJDER9M",
+      "title": "What Happens If You Hold Your Breath While Sleeping? 😶",
+      "status": "private",
+      "publishAt": "2026-12-24T20:00:00Z",
+      "publishedAt": "2026-12-18T02:55:17Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "sLAPTeUx3hQ",
+      "title": "What Happens If You Yawn Too Much? 🥱",
+      "status": "private",
+      "publishAt": "2026-12-23T20:00:00Z",
+      "publishedAt": "2026-12-18T02:54:41Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "pKl5Q1qxWDk",
+      "title": "What Happens If You Eat Too Many Meals In One Day? 🍽️",
+      "status": "private",
+      "publishAt": "2026-12-22T20:00:00Z",
+      "publishedAt": "2026-12-18T02:53:22Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "TqLeqywDCOM",
+      "title": "What Happens If You Get A Tattoo? 🖋️",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-17T20:00:40Z",
+      "views": 1119,
+      "likes": 14,
+      "comments": 0
+    },
     {
       "id": "n7De9yqqaVw",
       "title": "What Happens If You Swallow Too Much Air? 💨",
@@ -36,76 +106,6 @@
       "publishAt": "2026-12-19T20:00:00Z",
       "publishedAt": "2026-12-17T02:43:45Z",
       "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "RhUjdW5xSIQ",
-      "title": "What Happens If You Eat Raw Chicken? 🍗",
-      "status": "private",
-      "publishAt": "2026-12-18T20:00:00Z",
-      "publishedAt": "2026-12-17T02:43:38Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "TqLeqywDCOM",
-      "title": "What Happens If You Get A Tattoo? 🖋️",
-      "status": "private",
-      "publishAt": "2026-12-17T20:00:00Z",
-      "publishedAt": "2026-12-17T02:42:55Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "Fq9glpRKOaA",
-      "title": "What Happens If You Drink An Energy Drink? ⚡",
-      "status": "public",
-      "publishAt": null,
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "views": 486,
-      "likes": 8,
-      "comments": 0
-    },
-    {
-      "id": "g6mPkix5Ji4",
-      "title": "What Happens If You Hold Your Breath While Sleeping? 😶",
-      "status": "public",
-      "publishAt": null,
-      "publishedAt": "2026-12-16T02:00:04Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "s-bmSZ0I3FE",
-      "title": "What Happens If You Yawn Too Much? 🥱",
-      "status": "public",
-      "publishAt": null,
-      "publishedAt": "2026-12-16T02:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "yTyVqWdAAdo",
-      "title": "What Happens If You Eat Too Many Meals In One Day? 🍽️",
-      "status": "public",
-      "publishAt": null,
-      "publishedAt": "2026-12-16T01:59:54Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "1-gZA2gGmbU",
-      "title": "What Happens If You Swallow Too Much Air? 💨",
-      "status": "public",
-      "publishAt": null,
-      "publishedAt": "2026-12-16T01:58:20Z",
-      "views": 2,
       "likes": 0,
       "comments": 0
     }

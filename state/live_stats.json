@@ -1,32 +1,52 @@
 {
-  "fetched_at": "2026-12-19T13:45:51Z",
+  "fetched_at": "2026-12-20T14:16:41Z",
   "source": "Zapier YouTubeV4CLIAPI raw GET (channels/playlistItems/videos) because token.json refresh is revoked",
   "channel": {
     "title": "BodyQuest 3D",
-    "subs": 32,
-    "views": 32264,
-    "videos": 39,
+    "subs": 33,
+    "views": 34704,
+    "videos": 42,
     "hidden_subs": false
   },
   "videos": [
+    {
+      "id": "Wr0helbcSXo",
+      "title": "What Happens If You Eat Too Much Black Licorice?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-20T13:00:03Z",
+      "views": 13,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "id": "Wi8YWptNlHs",
+      "title": "What Happens If You Swallow A Coin? 🪙",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-19T20:00:06Z",
+      "views": 446,
+      "likes": 7,
+      "comments": 1
+    },
+    {
+      "id": "TDz8Ym0PfKc",
+      "title": "What Happens If You Eat Too Much Salt?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-19T16:00:21Z",
+      "views": 97,
+      "likes": 1,
+      "comments": 0
+    },
     {
       "id": "FiSH7GogbZs",
       "title": "What Happens If You Swallow A Pill Without Water?",
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-19T13:00:25Z",
-      "views": 502,
-      "likes": 8,
-      "comments": 0
-    },
-    {
-      "id": "TDz8Ym0PfKc",
-      "title": "What Happens If You Eat Too Much Salt?",
-      "status": "private",
-      "publishAt": "2026-12-19T16:00:00Z",
-      "publishedAt": "2026-12-19T11:19:30Z",
-      "views": 0,
-      "likes": 0,
+      "views": 1040,
+      "likes": 13,
       "comments": 0
     },
     {
@@ -35,8 +55,8 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-18T20:00:03Z",
-      "views": 1025,
-      "likes": 15,
+      "views": 1055,
+      "likes": 16,
       "comments": 0
     },
     {
@@ -75,8 +95,8 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-17T20:00:40Z",
-      "views": 1119,
-      "likes": 14,
+      "views": 1385,
+      "likes": 12,
       "comments": 0
     },
     {
@@ -85,26 +105,6 @@
       "status": "private",
       "publishAt": "2026-12-21T20:00:00Z",
       "publishedAt": "2026-12-17T03:35:23Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "Bkvhobxqvpg",
-      "title": "What Happens If You Sleep With Your Mouth Open? 😴",
-      "status": "private",
-      "publishAt": "2026-12-20T20:00:00Z",
-      "publishedAt": "2026-12-17T02:43:53Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "id": "Wi8YWptNlHs",
-      "title": "What Happens If You Swallow A Coin? 🪙",
-      "status": "private",
-      "publishAt": "2026-12-19T20:00:00Z",
-      "publishedAt": "2026-12-17T02:43:45Z",
       "views": 0,
       "likes": 0,
       "comments": 0

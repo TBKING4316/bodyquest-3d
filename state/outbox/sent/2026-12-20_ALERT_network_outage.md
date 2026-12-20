@@ -1,8 +1,8 @@
 To: (report_email from state/private.yaml - redacted in git)
 From name: BodyQuest 3D Autopilot
-Subject: BodyQuest 3D ALERT: network outage blocked report/alert email + git push (licorice produced locally, nutmeg authored)
+Subject: BodyQuest 3D ALERT: OAuth still invalid_grant + DNS outage delayed report/push + duplicate cloud run cancelled (production covered by local fallback)
 Created: 2026-12-20T18:58+05:00
-Status: NOT SENT - Zapier MCP / DNS outage this run; send when network returns
+Status: SENT 2026-12-20T19:17+05:00 via Zapier outbound (email_by_zapier_send_outbound_email) after network recovery
 ------------------------------------------------------------
 
 BODYQUEST 3D ALERT - 2026-12-20

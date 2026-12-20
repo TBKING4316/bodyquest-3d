@@ -3,7 +3,7 @@
   "topic": "What happens if you eat too much black licorice?",
   "title": "What Happens If You Eat Too Much Black Licorice?",
   "voice": "am_michael",
-  "speed": 1.07,
+  "speed": 1.15,
   "lead": 0.35,
   "outro": 1.0,
   "gap": 0.26,
@@ -36,7 +36,7 @@
     },
     {
       "text": "Normally, it stops cortisol acting like aldosterone.",
-      "caps": "NORMALLY | IT STOPS *CORTISOL | ACTING LIKE *ALDOSTERONE"
+      "caps": "*NORMALLY | IT STOPS *CORTISOL | ACTING LIKE *ALDOSTERONE"
     },
     {
       "text": "Blocked, cortisol floods the receptors and orders your kidneys to hold sodium.",
@@ -56,7 +56,7 @@
     },
     {
       "text": "Low potassium weakens muscles and stretches the heart's electrical rhythm.",
-      "caps": "*LOW POTASSIUM | *WEAKENS MUSCLES | AND *STRETCHES | THE HEART'S | *ELECTRICAL RHYTHM"
+      "caps": "*LOW POTASSIUM | *WEAKENS MUSCLES | AND *STRETCHES | THE *HEART'S | *ELECTRICAL RHYTHM"
     },
     {
       "text": "In 2023, a woman on licorice had potassium one point five, and a QT of six eighty-six.",

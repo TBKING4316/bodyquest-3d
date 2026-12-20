@@ -1,0 +1,75 @@
+{
+  "slug": "too-much-nutmeg",
+  "topic": "What happens if you eat too much nutmeg?",
+  "title": "What Happens If You Eat Too Much Nutmeg?",
+  "voice": "am_michael",
+  "speed": 1.3,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Duarte D, Mendonca M, Ramos L. 'The Psychoactive Power of Foods: A Case of Acute Nutmeg Intoxication.' Acta Med Port 2019 Sep 30 (PMID 31962059): symptoms of nutmeg intoxication begin 3 to 6 hours after ingestion and resolve within the first 24 to 48 hours, usually leaving no sequelae; a man who consumed 18 to 28 g of nutmeg developed a severe psychotic episode with disorganized speech, psychomotor agitation and mystical/grandiose delusional ideation; myristicin is believed responsible for most psychoactive effects, though the exact mechanism is not known.",
+    "Johnson-Arbor K, Smolinske S. 'Stoned on spices: a mini-review of three commonly abused household spices.' Clin Toxicol (Phila) 2021;59(2):101-105 (PMID 33191804): the major component of nutmeg is myristicin; myristicin has activity at serotonergic receptors and may produce psychomimetic symptoms after exposure; misuse of household spices frequently causes mild to moderate symptoms but more serious intoxications may require hospitalization.",
+    "Imtiaz A, Almutairy BM, Almutairi TM, Aloufi MM, Almutairi AH. 'Mace Poisoning: Accidental Toxic Ingestion in a Child Leading to a Reversible Coma.' Cureus 2024;16(12):e76284 (PMID 39850188): a six-year-old child ingested six pieces of mace (the dried covering of the nutmeg seed) and presented with serotonergic and anticholinergic symptoms, altered consciousness and respiratory acidosis; she recovered with supportive care alone and was discharged 36 hours post-ingestion; myristicin moderately inhibits monoamine oxidase, causing anticholinergic symptoms, and leads to the metabolite MMDA (3-methoxy-4,5-methylendioxy amphetamine), responsible for its psychedelic effects.",
+    "Ichibayashi R, Sato T, Ohashi R, Konishi K. 'Nutmeg Poisoning With Electrolyte Abnormalities: A Case Report.' Cureus 2024;16(10):e71840 (PMID 39559662): a 33-year-old woman accidentally ingested a toxic amount of nutmeg while cooking and presented with dry mouth, tremors, dizziness and anxiety with electrolyte abnormalities; she was treated with fluid restriction and symptomatic management and symptoms resolved within 24 hours.",
+    "Casale MJ, MacDonald LL, Mitra A. 'Nutmeg Intoxication: A Case Report.' Cureus 2023;15(9):e46286 (PMID 37915877): a young adult presented with hyperactive delirium with severe agitation (HDSA) and anticholinergic features, was intubated and transferred to the medical intensive care unit, later self-extubated and reported excessive nutmeg ingestion; discharged after a short period of observation.",
+    "Flam B, Bendz E, Jonsson Fagerlund M, Hojer J. 'Seizures associated with intentional severe nutmeg intoxication.' Clin Toxicol (Phila) 2015;53(9):917 (PMID 26294051): seizures were reported in association with intentional severe nutmeg intoxication.",
+    "Usui K, Kubota E, Kobayashi H, et al. 'Detection of major psychoactive compounds (safrole, myristicin, and elemicin) of nutmeg in human serum via GC-MS/MS using MonoSpin extraction: Application in a nutmeg poisoning case.' J Pharm Biomed Anal 2023;234:115565 (PMID 37453146): a male patient was hospitalized after ingesting 75 g of commercially available nutmeg powder; the use of nutmeg powder as a recreational drug for its hallucinogenic effects is resulting in an increase in overdose rates; safrole, myristicin and elemicin are the major psychoactive compounds.",
+    "LactMed (Drugs and Lactation Database). 'Nutmeg.' Bethesda (MD): National Institute of Child Health and Human Development; updated 2026 Oct 15 (PMID 30000898): nutmeg seeds contain an essential oil thought to be responsible for nutmeg intoxication, containing myristicin, elemicin, eugenol and safrole; high doses (e.g., a spoonful) of nutmeg can cause intoxication that includes anticholinergic symptoms."
+  ],
+  "lines": [
+    {
+      "text": "A few spoonfuls of nutmeg can land you in the hospital, hallucinating.",
+      "caps": "A FEW *SPOONFULS | OF *NUTMEG | CAN LAND YOU | IN THE *HOSPITAL | *HALLUCINATING"
+    },
+    {
+      "text": "The culprit is myristicin, the oil inside the seed.",
+      "caps": "THE *CULPRIT | IS *MYRISTICIN | THE *OIL INSIDE | THE *SEED"
+    },
+    {
+      "text": "Your body may turn it into MMDA, an amphetamine-like hallucinogen, while slowing monoamine oxidase.",
+      "caps": "YOUR BODY MAY *TURN IT | INTO *MMDA | AN *AMPHETAMINE-LIKE | *HALLUCINOGEN | WHILE SLOWING | *MONOAMINE OXIDASE"
+    },
+    {
+      "text": "It blocks acetylcholine, so your mouth dries and your heart races.",
+      "caps": "IT BLOCKS | *ACETYLCHOLINE | SO YOUR *MOUTH DRIES | AND YOUR *HEART RACES"
+    },
+    {
+      "text": "Symptoms start three to six hours later, and can last forty-eight hours.",
+      "caps": "SYMPTOMS START | *THREE TO SIX | *HOURS LATER | AND CAN LAST | *FORTY-EIGHT HOURS"
+    },
+    {
+      "text": "In 2019, a man ate 18 to 28 grams and had a severe psychotic episode.",
+      "caps": "IN *2019 | A MAN ATE | *18 TO 28 GRAMS | AND HAD A *SEVERE | *PSYCHOTIC EPISODE"
+    },
+    {
+      "text": "In 2023, a young adult with severe agitation was intubated in intensive care.",
+      "caps": "IN *2023 | A *YOUNG ADULT | WITH *SEVERE AGITATION | WAS *INTUBATED | IN *INTENSIVE CARE"
+    },
+    {
+      "text": "In 2024, a woman accidentally used a toxic amount while cooking: tremors, dizziness, anxiety.",
+      "caps": "IN *2024 | A WOMAN *ACCIDENTALLY | USED A *TOXIC AMOUNT | WHILE *COOKING | *TREMORS, *DIZZINESS | *ANXIETY"
+    },
+    {
+      "text": "A six-year-old who ate six pieces of mace fell into a reversible coma.",
+      "caps": "A *SIX-YEAR-OLD | WHO ATE *SIX PIECES | OF *MACE | FELL INTO A | *REVERSIBLE COMA"
+    },
+    {
+      "text": "Doctors also reported seizures from severe nutmeg intoxication.",
+      "caps": "DOCTORS ALSO REPORTED | *SEIZURES | FROM *SEVERE | NUTMEG *INTOXICATION"
+    },
+    {
+      "text": "Treatment is supportive: fluids, monitoring, and sometimes a breathing tube.",
+      "caps": "TREATMENT IS *SUPPORTIVE | *FLUIDS, *MONITORING | AND SOMETIMES | A *BREATHING TUBE"
+    },
+    {
+      "text": "Most people recover within 24 to 48 hours.",
+      "caps": "MOST PEOPLE *RECOVER | WITHIN *24 TO 48 HOURS"
+    },
+    {
+      "text": "So how much nutmeg is too much? Could a few spoonfuls be too many?",
+      "caps": "SO *HOW MUCH NUTMEG | IS *TOO MUCH? | COULD *A FEW SPOONFULS | BE *TOO MANY?"
+    }
+  ]
+}

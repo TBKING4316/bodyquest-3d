@@ -433,3 +433,15 @@ uploads:
     produced_by: manual session (ledger reconciled 2026-12-19)
     title: What Happens If You Hold Your Breath While Sleeping?
     notes: "Manual replacement upload 2026-12-18T02:55:17Z found live via Zapier YouTube API and reconciled 2026-12-19; old public duplicate g6mPkix5Ji4 deleted 2026-12-18T02:58Z per pending-uploads.json. Scheduled 20:00Z, off configured 15/18/21 PKT slots - flagged."
+  - file: episodes/2026-12-20-too-much-licorice/video.mp4
+    file_hash: 467F8F8058EB34D79367F3D05ED17F4B05A0392623228D583291EF82708FE175
+    youtube_id: Wr0helbcSXo
+    visibility: "private + publishAt 2026-12-20T13:00:00Z (18:00 PKT)"
+    hosted_url: "GitHub release tmp-licorice-20261220 (deleted after upload)"
+    uploaded_at: "2026-12-20T11:50:21Z"
+    produced_by: "local MAX render (fallback production; cloud produced 0 today)"
+    uploaded_via: "zapier (YouTubeV4CLIAPI) - official OAuth still invalid_grant"
+    thumbnail_set: true
+    channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
+    title: What Happens If You Eat Too Much Black Licorice?
+    notes: "Local fallback MAX render (GPU, QS='&res=2&aa=8&shadow=4096', FPS=24, no SOFTWARE_GL; 1425 frames, 59.38 s, 1080x1920, QA PASS). Speed trimmed 1.07 -> 1.15 before render so duration fits the 60 s build gate; re-ran voice/words/cues/mix, 119-frame MAX sheet re-QA PASS; captions NORMALLY / THE HEART'S keyword fixes; S13 HOW MUCH TODAY? pill keyed to spoken word. Uploaded via Zapier YouTube (official OAuth invalid_grant), thumbnail set, private + publishAt 2026-12-20T13:00:00Z (18:00 PKT). Release tmp-licorice-20261220 deleted after upload."

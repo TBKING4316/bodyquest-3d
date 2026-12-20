@@ -1,0 +1,51 @@
+1
+00:00:00,350 --> 00:00:03,731
+Eat black licorice every day, and your blood pressure climbs.
+
+2
+00:00:03,991 --> 00:00:05,942
+The culprit is glycyrrhizic acid.
+
+3
+00:00:06,202 --> 00:00:10,009
+In your kidneys, it blocks an enzyme: eleven-beta-HSD-two.
+
+4
+00:00:10,269 --> 00:00:13,448
+Normally, it stops cortisol acting like aldosterone.
+
+5
+00:00:13,708 --> 00:00:18,335
+Blocked, cortisol floods the receptors and orders your kidneys to hold sodium.
+
+6
+00:00:18,595 --> 00:00:23,603
+Your body keeps sodium, loses potassium, water follows, raising blood volume.
+
+7
+00:00:23,863 --> 00:00:29,342
+A 2017 review found licorice raised systolic pressure five points.
+
+8
+00:00:29,602 --> 00:00:33,067
+Two weeks of licorice raised blood pressure and fluid volume.
+
+9
+00:00:33,327 --> 00:00:37,602
+Low potassium weakens muscles and stretches the heart's electrical rhythm.
+
+10
+00:00:37,862 --> 00:00:44,972
+In 2023, a woman on licorice had potassium one point five, and a QT of six eighty-six.
+
+11
+00:00:45,232 --> 00:00:48,888
+Her heart fell into a lethal rhythm, needing more than thirty shocks.
+
+12
+00:00:49,148 --> 00:00:53,392
+Stop the licorice, replace the potassium: the rhythm can return to normal.
+
+13
+00:00:53,652 --> 00:00:58,118
+So check the label for glycyrrhizic acid: how much black licorice did you eat?

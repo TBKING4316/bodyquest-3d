@@ -1,8 +1,8 @@
 # QA - What Happens If You Eat Too Much Black Licorice? (too-much-licorice)
 
-Date: 2026-12-19 (local MAX QA pass, BodyQuest 3D, authored for the cloud queue)
-Source: 1080x1920, 24 fps, 62.17 s, 13 shots, 13 lines, am_michael x1.07.
-QA sheet: `facts/too-much-licorice.qa-sheet.jpg` (124 frames, every 0.5 s from 0.25 s, MAX tier:
+Date: 2026-12-19 (authored + first MAX QA pass); re-QA 2026-12-20 after speed trim for local fallback render
+Source: 1080x1920, 24 fps, 59.38 s (2026-12-20 re-voice, am_michael x1.15; first pass 62.17 s at x1.07), 13 shots, 13 lines.
+QA sheet: `facts/too-much-licorice.qa-sheet.jpg` (119 frames, every 0.5 s, 2026-12-20 re-QA sheet at MAX tier:
 `QS='&res=2&aa=8&shadow=4096'`, no SOFTWARE_GL). 13 key frames re-rendered after the final fixes.
 
 ## Script and facts
@@ -95,3 +95,17 @@ QA sheet: `facts/too-much-licorice.qa-sheet.jpg` (124 frames, every 0.5 s from 0
   `node tools/capture.mjs check` reports CHECK OK with no console errors.
 
 RESULT: PASS
+
+## 2026-12-20 re-QA (local fallback production)
+- [PASS] Duration trim: build_episode gate requires <=60 s; 62.17 s at x1.07 was raised to x1.15 ->
+  narration 58.12 s, total 59.38 s (1425 frames @24fps, 1080x1920). Re-ran voice.py, words.py,
+  capture.mjs cues, tools/mix.py; CHECK OK, 13 lines / 13 shots.
+- [PASS] Caption fixes: L03 "NORMALLY" and L08 "THE HEART'S" now carry the single yellow keyword
+  (added * markers); all captions fit.
+- [PASS] S13 pill timing: "HOW MUCH TODAY?" now keyed to Wd('how', 12) instead of a hardcoded 2.95 s,
+  so it lands on the spoken question at the new speed.
+- [PASS] 119-frame MAX contact sheet (every 0.5 s) reviewed: S01-S13 intact, labels/pills clear of
+  captions and faces, ECG panel states correct, no black frames or glitches.
+- [PASS] Final render QA gate (build_episode.py): 59.375 s, 1080x1920, QA PASS.
+- [PASS] Uploaded via Zapier YouTube (official OAuth invalid_grant): Wr0helbcSXo, private +
+  publishAt 2026-12-20T13:00:00Z (18:00 PKT), thumbnail set.

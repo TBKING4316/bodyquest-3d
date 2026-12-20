@@ -591,7 +591,7 @@ export function buildShots(E) {
     cue(st, 'whoosh'); cue(st + tRep, 'sparkle', { dur: 1.2, gain: 0.35 }); cue(st + tNorm, 'pop', { gain: 0.35 }); }
 
   // 13 — end card: check the label for glycyrrhizic acid, how much did you eat today?
-  { const st = cut(12);
+  { const st = cut(12), tHow = Wd('how', 12) - st;
     add({ id: 'S13', at: st, note: 'end card: hero face to camera, green check CHECK THE LABEL, HOW MUCH TODAY?', draw(lt, d, t, blit) {
       resetLive(); hero.pose({ head: [0, 0, 0], lid: 0.08, look: [0, 0], shL: [4, 0, 9], shR: [4, 0, -9], spine: [-1, 0, 0] });
       cam.position.copy(lerpV(V3(0.01, 1.60, 1.04), V3(-0.11, 1.63, 0.70), eio(lt / d))); cam.lookAt(FACE.x, FACE.y - 0.02, FACE.z);
@@ -601,7 +601,7 @@ export function buildShots(E) {
         ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = '#57E08A'; ctx.lineWidth = 11; ctx.lineCap = 'round';
         ctx.beginPath(); ctx.moveTo(176, 236); ctx.lineTo(200, 262); ctx.lineTo(248, 208); ctx.stroke(); ctx.restore();
       }
-      pill('HOW MUCH TODAY?', 540, 1245, eob(seg(lt, 2.95, 3.2)), '#FFD43B', 'rgba(14,12,8,0.86)', 54);
+      pill('HOW MUCH TODAY?', 540, 1245, eob(seg(lt, tHow, tHow + 0.25)), '#FFD43B', 'rgba(14,12,8,0.86)', 54);
     } });
     cue(st, 'whoosh'); cue(st + 0.22, 'pop', { gain: 0.4 }); }
 

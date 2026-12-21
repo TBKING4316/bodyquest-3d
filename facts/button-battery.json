@@ -1,0 +1,75 @@
+{
+  "slug": "button-battery",
+  "topic": "What happens if you swallow a button battery?",
+  "title": "What Happens If You Swallow A Button Battery?",
+  "voice": "am_michael",
+  "speed": 1.38,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Litovitz T, Whitaker N, Clark L, White NC, Marsolek M. 'Emerging battery-ingestion hazard: clinical implications.' Pediatrics 2010;125(6):1168-1177 (PMID 20498173): analysis of 56,535 National Poison Data System cases (1985-2009) plus 8,648 hotline cases; severe burns with sequelae occurred in just 2 to 2.5 hours; outcomes were significantly worse for large-diameter lithium cells (20 mm or larger) and children younger than 4 years; the 20-mm lithium cell was implicated in most severe outcomes; 92% of fatal and 56% of major outcomes were not witnessed; 27% of major and 54% of fatal cases were misdiagnosed; injuries extended after removal, with delayed esophageal perforations, tracheoesophageal fistulas, fistulization into major vessels and massive hemorrhage.",
+    "Jatana KR, Litovitz T, Reilly JS, Koltai PJ, Rider G, Jacobs IN. 'Pediatric button battery injuries: 2013 task force update.' Int J Pediatr Otorhinolaryngol 2013;77(9):1392-1399 (PMID 23896385): smaller batteries often pass, but batteries 20 mm and larger lodge more easily in the esophagus and cause significant damage; children can be asymptomatic or have non-specific symptoms until catastrophic injuries develop over hours or days; the battery can erode into the aorta, causing massive hemorrhage and death.",
+    "Volker J, Volker C, Schendzielorz P, Schraven SP, Radeloff A, Mlynski R, Hagen R, Rak K. 'Pathophysiology of esophageal impairment due to button battery ingestion.' Int J Pediatr Otorhinolaryngol 2017;100:77-85 (PMID 28802391): porcine esophagus experiments with a CR2032 lithium cell showed the battery drives an electrolysis reaction in moist tissue: the positive pole turns acidic and the negative pole turns basic (hydroxide/lye), causing deep liquefactive necrosis at the negative pole; after only 2 hours of exposure, significant tissue damage appeared and progressed continuously to complete esophageal perforation.",
+    "Krom H, Visser M, Hulst JM, et al. 'Serious complications after button battery ingestion in children.' Eur J Pediatr 2018;177(7):1063-1070 (PMID 29717359): 16 serious complications in Dutch children (2008-2016), including death from massive bleeding through an esophageal-aortic fistula, esophageal-tracheal fistulas, stenosis, perforation with mediastinitis and vocal cord paralysis; 18.8% of the children were asymptomatic; all were 5 years or younger (median 1.4 years).",
+    "Lerner DG, Brumbaugh D, Lightdale JR, Jatana KR, Jacobs IN, Mamula P. 'Mitigating Risks of Swallowed Button Batteries: New Strategies Before and After Removal.' J Pediatr Gastroenterol Nutr 2020;70(5):542-546 (PMID 32022776): starting sucralfate or honey shortly after some button battery ingestions is crucial to protect the tissue and prevent further injury while awaiting emergent removal; endoscopic acetic acid irrigation after removal may halt deeper injury.",
+    "Philteos J, James AL, Propst EJ, Ostrow O, McKinnon N, Everett T, Wolter NE. 'Airway Complications Resulting From Pediatric Esophageal Button Battery Impaction: A Systematic Review.' JAMA Otolaryngol Head Neck Surg 2022;148(7):677-683 (PMID 35616924): 195 children with airway injuries after button battery ingestion; mean age 17.8 months; the most common airway injuries were 155 tracheoesophageal fistulas, 16 unilateral and 23 bilateral vocal cord paralyses (39 total); vocal cord paralysis followed a shorter exposure time (mean 17.8 hours vs 138.7 hours).",
+    "Xu G, Jia D, Chen J, Pan H, Wu Z. 'Esophageal button battery impactions in children: an analysis of 89 cases.' BMC Pediatr 2024;24(1):388 (PMID 38851720): 89 children with esophageal button battery impaction (2013-2023); 79.8% were under 3 years old (average age 25.8 months); most (77.5%) lodged in the upper esophagus; all 89 had varying degrees of esophageal mucosal erosion; 31 (34.8%) had severe complications including esophageal perforation (9, with 4 tracheoesophageal fistulas), vocal cord paralysis (6), hemorrhage (2), mediastinitis (2) and stenosis (11).",
+    "Duan Q, Zhang F, Wang G, et al. 'Vocal cord paralysis following lithium button battery ingestion in children.' Eur J Pediatr 2021;180(4):1059-1066 (PMID 33048238): five children (aged 9-58 months) developed vocal cord paralysis after swallowing 20-mm lithium button batteries; four had bilateral and one had unilateral vocal cord paralysis; three needed tracheotomy."
+  ],
+  "lines": [
+    {
+      "text": "A tiny coin-shaped battery can burn a hole in your food pipe in two hours.",
+      "caps": "A *TINY | *COIN-SHAPED BATTERY | CAN *BURN A HOLE | IN YOUR *FOOD PIPE | IN *TWO HOURS"
+    },
+    {
+      "text": "It's a button battery, and kids swallow them from remotes and toys.",
+      "caps": "IT'S A | *BUTTON BATTERY | AND *KIDS SWALLOW THEM | FROM *REMOTES | AND *TOYS"
+    },
+    {
+      "text": "The danger isn't that it's sharp. It's the electricity.",
+      "caps": "THE *DANGER | ISN'T THAT | IT'S *SHARP | IT'S THE *ELECTRICITY"
+    },
+    {
+      "text": "In wet tissue, the current turns water into hydroxide, a caustic lye.",
+      "caps": "IN *WET TISSUE | THE *CURRENT | TURNS *WATER | INTO *HYDROXIDE | A *CAUSTIC LYE"
+    },
+    {
+      "text": "That lye burns through tissue, and the damage keeps spreading.",
+      "caps": "THAT *LYE BURNS | THROUGH *TISSUE | AND THE *DAMAGE | KEEPS *SPREADING"
+    },
+    {
+      "text": "The worst are big lithium cells, twenty millimeters wide.",
+      "caps": "THE WORST ARE | *BIG LITHIUM CELLS | *TWENTY MILLIMETERS | *WIDE"
+    },
+    {
+      "text": "Poison data show severe burns in as little as two hours.",
+      "caps": "*POISON DATA | SHOW *SEVERE BURNS | IN AS LITTLE AS | *TWO HOURS"
+    },
+    {
+      "text": "In 2024, doctors reviewed 89 children with swallowed button batteries.",
+      "caps": "IN *2024 | DOCTORS REVIEWED | *89 CHILDREN | WITH *SWALLOWED | *BUTTON BATTERIES"
+    },
+    {
+      "text": "Every one had tissue damage; about a third had severe complications: perforation, fistula, vocal cord paralysis, or bleeding.",
+      "caps": "EVERY ONE HAD | *TISSUE DAMAGE | ABOUT A *THIRD | HAD *SEVERE COMPLICATIONS | *PERFORATION, FISTULA | *VOCAL CORD PARALYSIS | OR *BLEEDING"
+    },
+    {
+      "text": "A 2022 review of 195 children found 155 fistulas and 39 vocal cord paralyses.",
+      "caps": "A *2022 REVIEW | OF *195 CHILDREN | FOUND *155 FISTULAS | AND *39 | VOCAL CORD *PARALYSES"
+    },
+    {
+      "text": "Sometimes the battery erodes into the aorta, causing massive, fatal bleeding.",
+      "caps": "SOMETIMES THE *BATTERY | ERODES INTO | THE *AORTA | CAUSING *MASSIVE | *FATAL BLEEDING"
+    },
+    {
+      "text": "Doctors may give honey or sucralfate to coat the tissue while waiting for removal.",
+      "caps": "DOCTORS MAY GIVE | *HONEY OR *SUCRALFATE | TO *COAT THE TISSUE | WHILE WAITING | FOR *REMOVAL"
+    },
+    {
+      "text": "Kids often show no symptoms. So could a tiny battery be hiding in your child's toy right now?",
+      "caps": "KIDS OFTEN SHOW | *NO SYMPTOMS | SO COULD A *TINY BATTERY | BE *HIDING | IN YOUR *CHILD'S TOY | *RIGHT NOW?"
+    }
+  ]
+}

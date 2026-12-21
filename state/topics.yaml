@@ -1,401 +1,337 @@
-# Topic slate — BodyQuest 3D
-# scored 0-100 (niche fit 25, freshness 20, hook 20, evidence 15, originality 10, feasibility 10)
-# refreshed: 2026-11-11 (websearch API down today; scored on evergreen demand + November seasonal fit; facts sourced at script time)
 ideas:
-  - topic: What happens if you hold in a sneeze?
-    score: 86
-    why: extreme hook + perfect x-ray 3D visual (pressure buildup) + documented medical case reports (BMJ 2018 pharynx rupture)
-    sources_pending_script: true
-    used: true
-    used_on: "2026-11-11"
-    youtube_id: OgKfUT0gGH0
-  - topic: What happens if you sleep only 5 hours a night?
-    score: 82
-    why: November seasonal fit (dark cold nights), sleep content peak demand, strong evidence base (CDC/NIH sleep science)
-    used: true
-    used_on: "2026-11-12"
-    youtube_id: 86t9S_JerWA
-  - topic: What happens when you crack your knuckles?
-    score: 80
-    why: famous myth-bust (arthritis), 2015 JAMA-affiliated study evidence, great joint x-ray visual
-    used: true
-    used_on: "2026-11-13"
-    youtube_id: BOG831RQY3c
-    produced_by: local
-  - topic: What happens if you swallow chewing gum?
-    score: 78
-    why: classic evergreen myth-bust, huge search demand, kid-safe, simple gut-journey visuals
-    used: true
-    used_on: "2026-11-14"
-    youtube_id: ylaPmJTcXeo
-    produced_by: local
-  - topic: What happens if you drink only cold water?
-    score: 74
-    why: seasonal (winter), calorie-burn fact, mild-evidence flag (keep claims conservative)
-    used: true
-    used_on: "2026-12-04"
-    youtube_id: LPXeN5cYeXI
-    produced_by: cloud
-    notes: "uploaded 2026-12-06 14:20Z via Zapier (private + publishAt 2026-12-06T16:00Z); OAuth still revoked"
-  # --- VIRAL SPRINT SLATE added 2026-11-15 (websearch API down; scored on evergreen demand
-  # + documented medical evidence, same scoring as the original slate. All used:false.) ---
-  - topic: What happens if you never sleep at all?
-    score: 88
-    why: extreme hook + fatal familial insomnia (real documented cases, NMJ/NCBI) - total sleep deprivation kills; peak curiosity archetype
-    used: true
-    used_on: "2026-11-18"
-    youtube_id: -1_Ynf93Yvc
-    produced_by: cloud
-    # facts/never-sleep.json + QA'd shots.js committed 2026-11-17 (facts/never-sleep.qa.md PASS) - next cloud run picks it
-  - topic: What happens if you drink too much water?
-    score: 87
-    why: counterintuitive scare (water can kill - hyponatremia); documented marathon + water-chugging-contest deaths; perfect balance/overload x-ray visual
-    used: true
-    used_on: "2026-11-21"
-    youtube_id: 7lu_gEFMw6A
-    produced_by: local-max (2026-11-21, user-ordered 11:10 PKT slot, published via Zapier)
-    # facts/too-much-water.json + QA'd shots.js committed 2026-11-17 (facts/too-much-water.qa.md PASS)
-    # cloud rendered a copy 2026-11-19 but could not upload (OAuth revoked) - superseded by this MAX render
-  - topic: What happens if you sleep with your contact lenses in?
-    score: 85
-    why: fear archetype + real Pseudomonas/corneal-ulcer case reports (CDC/FDA warnings); millions of contact wearers personally affected - high share rate
-    used: true
-    used_on: "2026-11-16"
-    produced_by: "local (direct user order: 'make new content, ultra max detailed, check before upload')"
-    claimed_by: opencode-direct  # produced + uploaded directly by the interactive session, NOT the 16:00 runner
-  - topic: What happens if you stare at the sun?
-    score: 84
-    why: solar retinopathy - retina burn documented (NIH); eclipse Blindness stories; strong warning framing 'do not do this'
-    used: true
-    used_on: "2026-11-26"
-    youtube_id: a5FIWHDb5Cc
-    produced_by: cloud
-    # 2026-11-26 recovery: cloud rendered it 2026-11-20 but the upload died on the revoked OAuth token
-    # and no local copy exists (artifact expired). Re-opened so the cloud re-renders and actually publishes
-    # it instead of the topic being silently lost as PENDING_UPLOAD forever.
-    notes: "re-render + upload pending (2026-11-20 render lost, never published)"
-    # facts/stare-at-sun.json + QA'd shots.js committed 2026-11-18 (facts/stare-at-sun.qa.md PASS)
-  - topic: What are tonsil stones and why do they smell so bad?
-    score: 83
-    why: top gross-but-fascinating archetype; tonsilloliths documented (volatile sulfur compounds); huge search demand, people discover they have them mid-video
-    used: true
-    used_on: "2026-12-03"
-    youtube_id: lO4Q-Qp-WRw
-    produced_by: cloud
-    uploaded_by: local-catchup
-    ready: true
-    authored_on: "2026-12-01"
-    notes: "facts/tonsil-stones.json + shots.js + claims.csv + qa.md all committed 2026-12-01 (QA PASS at MAX res=2 aa=8 shadow=4096). Fixed in authoring: white NaN bloom box on the x-ray chest (xrayMaterial sanitized in the skill template too) and the stone that read as crumpled paper (stoneShape). CLOUD-READY - next run films it."
-  - topic: What happens inside when you get a brain freeze?
-    score: 80
-    why: universal experience + real mechanism (sphenopalatine ganglioneuralgia, anterior cerebral artery dilation studies); mystery-to-science structure
-    used: true
-    used_on: "2026-11-29"
-    published_on: "2026-11-29"
-    youtube_id: 216oKB8bwLM
-    produced_by: cloud
-    notes: "already PUBLIC on the channel since 2026-11-29 10:00Z (216oKB8bwLM); the 2026-11-29 cloud re-render could not upload (revoked OAuth), and the local recovery upload t6AReQvDh_c was deleted on 2026-11-30 as a duplicate before it went live"
-  - topic: What happens if you hold in a fart?
-    score: 80
-    why: funny + gross + shareable; composition/absorption documented; rare spontaneous pneumoscrotum case reports give real evidence
-    used: true
-    used_on: "2026-11-25"
-    youtube_id: YATY5kQUWYQ
-    produced_by: faceless-shorts (manual session, NOT this runner)
-    notes: "published via the manual faceless-shorts pipeline; marked used so the cloud cannot duplicate it"
-  - topic: What happens if you sneeze with your eyes open?
-    score: 78
-    why: the most argued body myth (eyes pop out - they do not; orbit anatomy); myth-bust archetype with strong comment bait 'try it'
-    used: true
-    used_on: "2026-12-10"
-    youtube_id: yeizy_JQrIc
-    produced_by: cloud
-    authored_on: "2026-12-09"
-    ready: true
-    facts: "facts/sneeze-eyes.json + facts/sneeze-eyes.shots.js"
-    qa: "facts/sneeze-eyes.qa.md - RESULT: PASS (local MAX render 2026-12-09, 58.7 s)"
-    notes: "uploaded 2026-12-10 via Zapier (official OAuth still invalid_grant), private + publishAt 2026-12-10T13:00Z (18:00 PKT); 58.7 s, custom thumbnail, uploadStatus processed."
-  - topic: What happens if you pop a pimple?
-    score: 77
-    why: gross-but-fascinating archetype (added 2026-11-17 - facts + QA'd shots already in facts/ bank, ready for cloud render)
-    used: true
-    used_on: "2026-11-17"
-    youtube_id: TsqIq439pBI
-    produced_by: cloud
-  - topic: What happens if you never wash your belly button?
-    score: 79
-    why: gross archetype; omphalolith case reports + the 2019 navel-biome study (2,300+ species); discovery moment is powerful
-    used: true
-    used_on: "2026-11-29"
-    youtube_id: 9uRwOsN4Lqc
-    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
-    notes: "PUBLIC 2026-11-29 13:00Z; 1,693 views by 2026-11-30. Was still marked used:false here - fixed so the cloud cannot duplicate it."
-  - topic: What happens if you swallow a cherry pit?
-    score: 76
-    why: common panic moment; documented obstruction/perforation case reports; strong x-ray + gut-journey visual
-    used: true
-    used_on: "2026-11-29"
-    youtube_id: FVBAJ2-2YwA
-    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
-    notes: "private + publishAt 2026-12-01T10:00Z (15:00 PKT)"
-  - topic: What happens if you hold in a cough?
-    score: 75
-    why: relatable suppression scenario; documented barotrauma/pneumothorax case reports; airway visuals
-    used: true
-    used_on: "2026-11-29"
-    youtube_id: kqUNpq2Cm_g
-    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
-    notes: "private + publishAt 2026-12-01T13:00Z (18:00 PKT)"
-  - topic: What happens if you stay awake for 24 hours?
-    score: 77
-    why: extreme scenario; documented cognitive/immune effects after 24h wakefulness; strong before/after framing
-    used: true
-    used_on: "2026-11-28"
-    youtube_id: FygTUrJAe50
-    produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
-    notes: "PUBLIC 2026-11-28 06:10Z; title carries an emoji (legacy packaging)"
-  - topic: What happens to your body if you sit for 24 hours straight?
-    score: 76
-    why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
-    used: true
-    used_on: "2026-12-08"
-    youtube_id: "-kzZJHTG1tc"
-    produced_by: cloud (run 47916697216) + Zapier upload
-    authored_on: "2026-12-07"
-    ready: true
-    notes: "cloud HQ render recovered from artifact 16108293301 and uploaded 2026-12-08 08:33Z via Zapier (private + publishAt 13:00Z = 18:00 PKT); official OAuth still invalid_grant. QA of the actual MP4: contact sheet + frames at 28/44.5/49.8 s; one pill rests on the hairline at 44 s, not on the face."
-
-  # --- reconciled 2026-12-03: topics already PUBLISHED by manual sessions (not in the slate) ---
-  - topic: What happens if you turn the volume up too loud?
-    score: 78
-    why: everyday habit + documented noise-induced hearing loss (WHO/NIH); strong "you are doing this right now" hook
-    used: true
-    used_on: "2026-12-02"
-    youtube_id: UI3lSZCCXnY
-    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
-    notes: "private + publishAt 2026-12-06T20:00Z"
-  - topic: What happens if you get sunburned?
-    score: 77
-    why: universal summer/UV exposure; documented UV DNA damage + inflammation; strong skin cross-section visuals
-    used: true
-    used_on: "2026-12-02"
-    youtube_id: 9ZJleUqyGL8
-    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
-    notes: "private + publishAt 2026-12-05T20:00Z"
-  - topic: What happens if you eat a ghost pepper?
-    score: 79
-    why: capsaicin receptor science + documented Scoville scale; extreme-reaction archetype, very shareable
-    used: true
-    used_on: "2026-12-02"
-    youtube_id: iv_0sS78S3Y
-    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
-    notes: "private + publishAt 2026-12-04T20:00Z"
-  - topic: What happens if you eat moldy bread?
-    score: 76
-    why: gross-but-fascinating food-safety scenario; documented mycotoxin risk (WHO/EFSA); strong macro mould visuals
-    used: true
-    used_on: "2026-12-02"
-    youtube_id: jIgb9-skta4
-    produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
-    notes: "private + publishAt 2026-12-03T20:00Z"
-  - topic: What happens if you hold your breath too long?
-    score: 81
-    why: >-
-      fear/health-scare archetype with a counterintuitive mechanism (CO2, not oxygen, drives the
-      urge; hyperventilation removes the warning) and documented deaths (MMWR 2015: 16 cases in
-      NY State, 1988-2011). Reuses the lungs/x-ray/vessel kit; no new sets.
-    used: true
-    used_on: "2026-12-04"
-    youtube_id: Rs2E2yd4BFs
-    produced_by: local MAX re-render (cloud render failed QA, fixed + re-rendered)
-    authored_on: "2026-12-03"
-    ready: true
-    notes: "facts/hold-breath.json + shots.js + claims.csv + qa.md committed 2026-12-03 (QA PASS at MAX res=2 aa=8 shadow=4096, review/max3.jpg). 45.81 s, 15 shots. 2026-12-04: cloud S09/S10 face geometry was broken - shots rewritten (near-frontal, head yaw <= 18 deg, apple out of frame), full MAX re-render, sheet QA PASS (review/max4.jpg), uploaded private + publishAt 2026-12-04T16:00Z via Zapier = Rs2E2yd4BFs."
-
-  - topic: What happens if you never clean your ears?
-    score: 84
-    why: >-
-      universal daily habit with a counterintuitive reveal (the canal cleans itself and wax is a
-      protective shield); hard documented numbers (263,338 US ER visits for cotton-bud ear injuries,
-      25.3% eardrum perforation) plus case reports of dislocated hearing bone and facial-nerve palsy;
-      strong macro/x-ray ear visuals. No gore, clear "don't do this" framing.
-    used: true
-    used_on: "2026-12-07"
-    youtube_id: 0cPpP16KCXk
-    produced_by: local MAX (fallback production - cloud produced 0 today)
-    authored_on: "2026-12-06"
-    ready: true
-    notes: "facts/earwax.json + claims.csv + shots.js + qa.md committed 2026-12-07. 13 lines, 49.2 s, 13 shots. Local MAX render (res=2 aa=8 shadow=4096, 1181 frames) + sheet QA PASS after fixing the S07 black slab (camera hold). Uploaded private + publishAt 2026-12-07T13:00Z via Zapier = 0cPpP16KCXk."
-
-  - topic: What happens if you swallow a pill without water?
-    score: 85
-    why: >-
-      daily habit + fear/health-scare archetype. Documented caustic injury (979 reported cases,
-      nearly 100 medications), hard transit numbers (22% of tablet swallows not cleared at 90 s;
-      10 of 11 supine swallows delayed) and a clear, actionable fix (a full glass, stay upright).
-      Macro lumen + x-ray esophagus visuals reuse the existing kit.
-    used: true
-    used_on: "2026-12-11"
-    youtube_id: FiSH7GogbZs
-    produced_by: cloud
-    ready: true
-    authored_on: "2026-12-10"
-    facts: "facts/pill-no-water.json + facts/pill-no-water.shots.js"
-    qa: "facts/pill-no-water.qa.md - RESULT: PASS (MAX sheet 2026-12-10, 58.32 s)"
-    notes: "13 lines, 58.32 s, 13 shots. Cloud episode built at episodes/2026-12-14-pill-no-water (QA PASS). Uploaded via Zapier YouTube 2026-12-19T11:16:18Z as FiSH7GogbZs, private + publishAt 2026-12-19T13:00:00Z (18:00 PKT), thumbnail set, uploadStatus processed; 2026-12-17 throttle cleared. Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733)."
-
-  - topic: What happens if you drink an energy drink?
-    score: 82
-    why: >-
-      Everyday habit + stimulant/caffeine scare; high search demand among teens and shift workers.
-      Produced by a manual session (dir energy-drink), not this runner.
-    used: true
-    used_on: "2026-12-16"
-    youtube_id: Fq9glpRKOaA
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Public 2026-12-16T06:00:00Z; 485 views by 2026-12-17 11:20Z. Found live via Zapier YouTube API and reconciled into uploads.yaml + ledger.jsonl."
-
-  - topic: What happens if you get a tattoo?
-    score: 83
-    why: >-
-      Evergreen curiosity + fear/health-scare archetype (ink in immune cells, infection risk);
-      manual session project dir tattoo (2026-12-15).
-    used: true
-    used_on: "2026-12-17"
-    youtube_id: TqLeqywDCOM
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Uploaded 2026-12-17T02:42:55Z, private + publishAt 2026-12-17T20:00:00Z (01:00 PKT Dec 18; off configured slots). Unledgered manual upload found live via Zapier and reconciled."
-
-  - topic: What happens if you eat raw chicken?
-    score: 84
-    why: >-
-      Strong food-safety fear archetype (Salmonella/Campylobacter); manual session project dir raw-chicken.
-    used: true
-    used_on: "2026-12-17"
-    youtube_id: RhUjdW5xSIQ
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Uploaded 2026-12-17T02:43:38Z, private + publishAt 2026-12-18T20:00:00Z (01:00 PKT Dec 19; off configured slots). Reconciled."
-
-  - topic: What happens if you swallow a coin?
-    score: 80
-    why: >-
-      Classic kid-curiosity + foreign-body scare; manual session project dir coin.
-    used: true
-    used_on: "2026-12-17"
-    youtube_id: Wi8YWptNlHs
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Uploaded 2026-12-17T02:43:45Z, private + publishAt 2026-12-19T20:00:00Z (01:00 PKT Dec 20; off configured slots). Reconciled."
-
-  - topic: What happens if you sleep with your mouth open?
-    score: 78
-    why: >-
-      Common sleep habit with dry-mouth, snoring and oral-health consequences; manual session project bq-mouth-open.
-    used: true
-    used_on: "2026-12-17"
-    youtube_id: Bkvhobxqvpg
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Replacement upload 2026-12-17T02:43:53Z, private + publishAt 2026-12-20T20:00:00Z (off configured slots); old public duplicate tk0-wWvMXzo still live - do not delete until all 5 replacements have IDs."
-
-  - topic: What happens if you swallow too much air?
-    score: 76
-    why: >-
-      Belching/bloating everyday curiosity; manual session project bq-swallow-air.
-    used: true
-    used_on: "2026-12-17"
-    youtube_id: n7De9yqqaVw
-    produced_by: manual session (ledger reconciled 2026-12-17)
-    notes: "Replacement upload 2026-12-17T03:35:23Z, private + publishAt 2026-12-21T20:00:00Z (off configured slots); old public duplicate 1-gZA2gGmbU still live - do not delete until all 5 replacements have IDs."
-
-  - topic: What happens if you eat too many meals in one day?
-    score: 77
-    why: >-
-      Holiday/feasting overeating curiosity; manual session project bq-meals.
-    used: true
-    used_on: "2026-12-16"
-    youtube_id: pKl5Q1qxWDk
-    produced_by: manual session (replacement upload reconciled 2026-12-19)
-    notes: "Old public upload yTyVqWdAAdo (2026-12-16T01:59:54Z) deleted 2026-12-18T02:58Z after replacement pKl5Q1qxWDk was uploaded 2026-12-18T02:53:22Z (private + publishAt 2026-12-22T20:00:00Z = 01:00 PKT Dec 23, off configured slots) and all 5 replacements were verified (pending-uploads.json)."
-
-  - topic: What happens if you yawn too much?
-    score: 74
-    why: >-
-      Everyday reflex curiosity (brain cooling, contagious yawning, fatigue); manual session project bq-yawn.
-    used: true
-    used_on: "2026-12-16"
-    youtube_id: sLAPTeUx3hQ
-    produced_by: manual session (replacement upload reconciled 2026-12-19)
-    notes: "Old public upload s-bmSZ0I3FE (2026-12-16T02:00:00Z) deleted 2026-12-18T02:58Z after replacement sLAPTeUx3hQ was uploaded 2026-12-18T02:54:41Z (private + publishAt 2026-12-23T20:00:00Z = 01:00 PKT Dec 24, off configured slots) and all 5 replacements were verified (pending-uploads.json)."
-
-  - topic: What happens if you hold your breath while sleeping?
-    score: 79
-    why: >-
-      Sleep-apnea-adjacent fear curiosity; manual session project bq-breath-sleep.
-    used: true
-    used_on: "2026-12-16"
-    youtube_id: UtcrQJDER9M
-    produced_by: manual session (replacement upload reconciled 2026-12-19)
-    notes: "Old public upload g6mPkix5Ji4 (2026-12-16T02:00:04Z) deleted 2026-12-18T02:58Z after replacement UtcrQJDER9M was uploaded 2026-12-18T02:55:17Z (private + publishAt 2026-12-24T20:00:00Z = 01:00 PKT Dec 25, off configured slots) and all 5 replacements were verified (pending-uploads.json)."
-
-  - topic: What happens if you eat too much salt?
-    score: 87
-    why: >-
-      Universal daily habit plus a fear/health-scare archetype with a counterintuitive mechanism
-      (sodium pulls water into the blood, the kidneys dump the excess, thirst follows, and habitual
-      high salt keeps pressure high). Strong dated evidence (DASH-Sodium, a 34-trial Cochrane
-      review, a 177k-adult stroke meta-analysis, WHO intake data) and fresh salt-specific visuals:
-      shaker/grains live, amber kidneys with sodium traffic, brain thirst signal, pressure stat
-      cards, WHO 11 g vs 5 g. Does not reuse the pill lumen; adds a kidney/heart x-ray kit.
-    used: true
-    used_on: "2026-12-18"
-    youtube_id: TDz8Ym0PfKc
-    produced_by: cloud
-    authored_on: "2026-12-17"
-    ready: true
-    facts: "facts/too-much-salt.json + facts/too-much-salt.shots.js"
-    qa: "facts/too-much-salt.qa.md - RESULT: PASS (MAX sheet 2026-12-17, 59.67 s)"
-    notes: "13 lines, 59.67 s, 13 shots, am_michael x1.07. Authored locally for the cloud queue on 2026-12-17; cloud artifact 50311769716 recovered 2026-12-19 (59.67 s, 1080x1920, 24 fps, QA PASS), uploaded via Zapier YouTube 2026-12-19T11:19:30Z as TDz8Ym0PfKc, private + publishAt 2026-12-19T16:00:00Z (21:00 PKT), thumbnail set, uploadStatus processed. Sources: Sacks 2001 NEJM (PMID 11136953), He 2013 BMJ (PMID 23558162), Strazzullo 2009 BMJ (PMID 19934192), Sonani 2023 StatPearls (PMID 28722989), Shrimanker 2023 StatPearls (PMID 31082167), Merck Manual Jul 2025, Yun 2023 Korean J Intern Med (PMID 36578134), WHO Sodium reduction fact sheet."
-
-
-  - topic: What happens if you eat too much black licorice?
-    score: 90
-    why: >-
-      Evergreen candy + health-scare hook with a counterintuitive mechanism (glycyrrhizic acid
-      blocks kidney 11-beta-HSD2, so cortisol acts like aldosterone: sodium kept, potassium lost,
-      water follows, blood pressure climbs). Deep dated evidence: a 2017 meta-analysis of 18
-      studies (n=337, systolic +5.45 mmHg, potassium -0.33 mmol/L), a 2-week 22-volunteer trial,
-      and severe hypokalemia / long-QT case reports including an 89-year-old woman with QTc
-      686 ms and >30 defibrillations. Fresh x-ray visuals: kidneys with enzyme lock, potassium
-      drain vs sodium/water, ECG normal -> long QT -> lethal rhythm -> normalized rhythm, stat
-      and case cards. Does not reuse the salt or pill spot.
-    used: true
-    used_on: "2026-12-20"
-    youtube_id: Wr0helbcSXo
-    produced_by: local-max (fallback production)
-    ready: true
-    authored_on: "2026-12-19"
-    facts: "facts/too-much-licorice.json + facts/too-much-licorice.shots.js"
-    qa: "facts/too-much-licorice.qa.md - RESULT: PASS (MAX sheet 2026-12-20 re-QA, 59.38 s)"
-    notes: "13 lines, 59.38 s after speed trim x1.15 (first authored pass 62.17 s at x1.07), 13 shots, am_michael. Authored locally 2026-12-19; rendered at MAX on GPU and uploaded locally 2026-12-20T11:50:21Z as Wr0helbcSXo (private + publishAt 2026-12-20T13:00:00Z = 18:00 PKT) via Zapier YouTube (official OAuth invalid_grant), thumbnail set. 2026-12-20 re-QA fixes: speed 1.07 -> 1.15 to fit the 60 s gate, captions NORMALLY / THE HEART'S keyword markers, S13 HOW MUCH TODAY? pill keyed to spoken word. Original visual QA fixes: S02 acid label anchored onto the twist; S11 30+ SHOCKS pill and S12 K+/QTc pill moved clear of captions; S13 HOW MUCH TODAY? pill synced to the spoken question. Sources: Omar 2012 (PMID 23185686), Sabbadin 2019 (PMID 31379750), Nazari 2017 (PMID 28833680), Penninkilampi 2017 (PMID 28660884), Hautaniemi 2017 (PMID 28887501), Smedegaard 2019 (PMID 31829973), Han & Park 2023 (PMID 36974404), Kwon 2020 (PMID 32791684), Je 2025 (PMID 39807221), Benge 2020 (PMID 33391895), Erkuş 2016 (PMID 27138313)."
-
-
-  - topic: What happens if you eat too much nutmeg?
-    score: 89
-    why: >-
-      Kitchen-spice health scare with a genuinely strange mechanism and a real delay: nutmeg's
-      myristicin may be converted to MMDA (an amphetamine-like hallucinogen) while slowing MAO,
-      and it blocks acetylcholine (dry mouth, racing heart); symptoms start 3-6 hours later and
-      can last 24-48 hours. Strong dated case evidence: 18-28 g -> severe psychotic episode
-      (Duarte 2019), young adult intubated in ICU (Casale 2023), accidental cooking dose with
-      tremors/dizziness/anxiety (Ichibayashi 2024), 6-year-old with six pieces of mace ->
-      reversible coma (Imtiaz 2024), seizures (Flam 2015), 75 g hospitalization (Usui 2023).
-      Fresh visuals: live kitchen with whole nutmeg seeds, grater and heaped spoon; amber
-      myristicin particles; x-ray torso/head with liver, heart and brain; case cards; clock
-      delay dial; seizure wave panel. Does not reuse the licorice, salt or pill spot.
-    used: false
-    ready: true
-    authored_on: "2026-12-20"
-    facts: "facts/too-much-nutmeg.json + facts/too-much-nutmeg.shots.js"
-    qa: "facts/too-much-nutmeg.qa.md - RESULT: PASS (MAX sheet 2026-12-20, 59.02 s)"
-    notes: "13 lines, 59.02 s, 13 shots, am_michael x1.30 (speed 1.18 -> 1.27 -> 1.30 to fit the 60 s gate). Authored locally 2026-12-20 for the cloud queue; NOT rendered or uploaded. QA fixes: reworded hook/payoff from 'a spoonful' to 'a few spoonfuls' to match the documented 18-28 g case; removed clipped AMPHETAMINE-LIKE and off-frame DRY MOUTH pointer labels; S12 SYMPTOMS CLEAR label fitted and anchored to the visible heart; case cards at 0.985 opacity (no rib ghosting); tick -> tock cue. Sources: Duarte 2019 (PMID 31962059), Johnson-Arbor 2021 (PMID 33191804), Imtiaz 2024 (PMID 39850188), Ichibayashi 2024 (PMID 39559662), Casale 2023 (PMID 37915877), Flam 2015 (PMID 26294051), Usui 2023 (PMID 37453146), LactMed 2026 (PMID 30000898)."
-
-last_refreshed: "2026-12-20"
+- topic: What happens if you hold in a sneeze?
+  score: 86
+  why: extreme hook + perfect x-ray 3D visual (pressure buildup) + documented medical case reports (BMJ 2018 pharynx rupture)
+  sources_pending_script: true
+  used: true
+  used_on: '2026-11-11'
+  youtube_id: OgKfUT0gGH0
+- topic: What happens if you sleep only 5 hours a night?
+  score: 82
+  why: November seasonal fit (dark cold nights), sleep content peak demand, strong evidence base (CDC/NIH sleep science)
+  used: true
+  used_on: '2026-11-12'
+  youtube_id: 86t9S_JerWA
+- topic: What happens when you crack your knuckles?
+  score: 80
+  why: famous myth-bust (arthritis), 2015 JAMA-affiliated study evidence, great joint x-ray visual
+  used: true
+  used_on: '2026-11-13'
+  youtube_id: BOG831RQY3c
+  produced_by: local
+- topic: What happens if you swallow chewing gum?
+  score: 78
+  why: classic evergreen myth-bust, huge search demand, kid-safe, simple gut-journey visuals
+  used: true
+  used_on: '2026-11-14'
+  youtube_id: ylaPmJTcXeo
+  produced_by: local
+- topic: What happens if you drink only cold water?
+  score: 74
+  why: seasonal (winter), calorie-burn fact, mild-evidence flag (keep claims conservative)
+  used: true
+  used_on: '2026-12-04'
+  youtube_id: LPXeN5cYeXI
+  produced_by: cloud
+  notes: uploaded 2026-12-06 14:20Z via Zapier (private + publishAt 2026-12-06T16:00Z); OAuth still revoked
+- topic: What happens if you never sleep at all?
+  score: 88
+  why: extreme hook + fatal familial insomnia (real documented cases, NMJ/NCBI) - total sleep deprivation kills; peak curiosity archetype
+  used: true
+  used_on: '2026-11-18'
+  youtube_id: -1_Ynf93Yvc
+  produced_by: cloud
+- topic: What happens if you drink too much water?
+  score: 87
+  why: counterintuitive scare (water can kill - hyponatremia); documented marathon + water-chugging-contest deaths; perfect balance/overload x-ray visual
+  used: true
+  used_on: '2026-11-21'
+  youtube_id: 7lu_gEFMw6A
+  produced_by: local-max (2026-11-21, user-ordered 11:10 PKT slot, published via Zapier)
+- topic: What happens if you sleep with your contact lenses in?
+  score: 85
+  why: fear archetype + real Pseudomonas/corneal-ulcer case reports (CDC/FDA warnings); millions of contact wearers personally affected - high share rate
+  used: true
+  used_on: '2026-11-16'
+  produced_by: 'local (direct user order: ''make new content, ultra max detailed, check before upload'')'
+  claimed_by: opencode-direct
+- topic: What happens if you stare at the sun?
+  score: 84
+  why: solar retinopathy - retina burn documented (NIH); eclipse Blindness stories; strong warning framing 'do not do this'
+  used: true
+  used_on: '2026-11-26'
+  youtube_id: a5FIWHDb5Cc
+  produced_by: cloud
+  notes: re-render + upload pending (2026-11-20 render lost, never published)
+- topic: What are tonsil stones and why do they smell so bad?
+  score: 83
+  why: top gross-but-fascinating archetype; tonsilloliths documented (volatile sulfur compounds); huge search demand, people discover they have them mid-video
+  used: true
+  used_on: '2026-12-03'
+  youtube_id: lO4Q-Qp-WRw
+  produced_by: cloud
+  uploaded_by: local-catchup
+  ready: true
+  authored_on: '2026-12-01'
+  notes: 'facts/tonsil-stones.json + shots.js + claims.csv + qa.md all committed 2026-12-01 (QA PASS at MAX res=2 aa=8 shadow=4096). Fixed in authoring: white NaN bloom box on the x-ray chest (xrayMaterial sanitized in the skill template too) and the stone that read as crumpled paper (stoneShape). CLOUD-READY - next run films it.'
+- topic: What happens inside when you get a brain freeze?
+  score: 80
+  why: universal experience + real mechanism (sphenopalatine ganglioneuralgia, anterior cerebral artery dilation studies); mystery-to-science structure
+  used: true
+  used_on: '2026-11-29'
+  published_on: '2026-11-29'
+  youtube_id: 216oKB8bwLM
+  produced_by: cloud
+  notes: already PUBLIC on the channel since 2026-11-29 10:00Z (216oKB8bwLM); the 2026-11-29 cloud re-render could not upload (revoked OAuth), and the local recovery upload t6AReQvDh_c was deleted on 2026-11-30 as a duplicate before it went live
+- topic: What happens if you hold in a fart?
+  score: 80
+  why: funny + gross + shareable; composition/absorption documented; rare spontaneous pneumoscrotum case reports give real evidence
+  used: true
+  used_on: '2026-11-25'
+  youtube_id: YATY5kQUWYQ
+  produced_by: faceless-shorts (manual session, NOT this runner)
+  notes: published via the manual faceless-shorts pipeline; marked used so the cloud cannot duplicate it
+- topic: What happens if you sneeze with your eyes open?
+  score: 78
+  why: the most argued body myth (eyes pop out - they do not; orbit anatomy); myth-bust archetype with strong comment bait 'try it'
+  used: true
+  used_on: '2026-12-10'
+  youtube_id: yeizy_JQrIc
+  produced_by: cloud
+  authored_on: '2026-12-09'
+  ready: true
+  facts: facts/sneeze-eyes.json + facts/sneeze-eyes.shots.js
+  qa: 'facts/sneeze-eyes.qa.md - RESULT: PASS (local MAX render 2026-12-09, 58.7 s)'
+  notes: uploaded 2026-12-10 via Zapier (official OAuth still invalid_grant), private + publishAt 2026-12-10T13:00Z (18:00 PKT); 58.7 s, custom thumbnail, uploadStatus processed.
+- topic: What happens if you pop a pimple?
+  score: 77
+  why: gross-but-fascinating archetype (added 2026-11-17 - facts + QA'd shots already in facts/ bank, ready for cloud render)
+  used: true
+  used_on: '2026-11-17'
+  youtube_id: TsqIq439pBI
+  produced_by: cloud
+- topic: What happens if you never wash your belly button?
+  score: 79
+  why: gross archetype; omphalolith case reports + the 2019 navel-biome study (2,300+ species); discovery moment is powerful
+  used: true
+  used_on: '2026-11-29'
+  youtube_id: 9uRwOsN4Lqc
+  produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+  notes: PUBLIC 2026-11-29 13:00Z; 1,693 views by 2026-11-30. Was still marked used:false here - fixed so the cloud cannot duplicate it.
+- topic: What happens if you swallow a cherry pit?
+  score: 76
+  why: common panic moment; documented obstruction/perforation case reports; strong x-ray + gut-journey visual
+  used: true
+  used_on: '2026-11-29'
+  youtube_id: FVBAJ2-2YwA
+  produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+  notes: private + publishAt 2026-12-01T10:00Z (15:00 PKT)
+- topic: What happens if you hold in a cough?
+  score: 75
+  why: relatable suppression scenario; documented barotrauma/pneumothorax case reports; airway visuals
+  used: true
+  used_on: '2026-11-29'
+  youtube_id: kqUNpq2Cm_g
+  produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+  notes: private + publishAt 2026-12-01T13:00Z (18:00 PKT)
+- topic: What happens if you stay awake for 24 hours?
+  score: 77
+  why: extreme scenario; documented cognitive/immune effects after 24h wakefulness; strong before/after framing
+  used: true
+  used_on: '2026-11-28'
+  youtube_id: FygTUrJAe50
+  produced_by: manual session (outside this runner; found live 2026-11-30 - ledger reconciled)
+  notes: PUBLIC 2026-11-28 06:10Z; title carries an emoji (legacy packaging)
+- topic: What happens to your body if you sit for 24 hours straight?
+  score: 76
+  why: relatable gamer/office scenario; DVT/insulin evidence documented; 'don't do this' framing fits monetization guard
+  used: true
+  used_on: '2026-12-08'
+  youtube_id: -kzZJHTG1tc
+  produced_by: cloud (run 47916697216) + Zapier upload
+  authored_on: '2026-12-07'
+  ready: true
+  notes: 'cloud HQ render recovered from artifact 16108293301 and uploaded 2026-12-08 08:33Z via Zapier (private + publishAt 13:00Z = 18:00 PKT); official OAuth still invalid_grant. QA of the actual MP4: contact sheet + frames at 28/44.5/49.8 s; one pill rests on the hairline at 44 s, not on the face.'
+- topic: What happens if you turn the volume up too loud?
+  score: 78
+  why: everyday habit + documented noise-induced hearing loss (WHO/NIH); strong "you are doing this right now" hook
+  used: true
+  used_on: '2026-12-02'
+  youtube_id: UI3lSZCCXnY
+  produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+  notes: private + publishAt 2026-12-06T20:00Z
+- topic: What happens if you get sunburned?
+  score: 77
+  why: universal summer/UV exposure; documented UV DNA damage + inflammation; strong skin cross-section visuals
+  used: true
+  used_on: '2026-12-02'
+  youtube_id: 9ZJleUqyGL8
+  produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+  notes: private + publishAt 2026-12-05T20:00Z
+- topic: What happens if you eat a ghost pepper?
+  score: 79
+  why: capsaicin receptor science + documented Scoville scale; extreme-reaction archetype, very shareable
+  used: true
+  used_on: '2026-12-02'
+  youtube_id: iv_0sS78S3Y
+  produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+  notes: private + publishAt 2026-12-04T20:00Z
+- topic: What happens if you eat moldy bread?
+  score: 76
+  why: gross-but-fascinating food-safety scenario; documented mycotoxin risk (WHO/EFSA); strong macro mould visuals
+  used: true
+  used_on: '2026-12-02'
+  youtube_id: jIgb9-skta4
+  produced_by: manual session (outside this runner; found live 2026-12-03 - ledger reconciled)
+  notes: private + publishAt 2026-12-03T20:00Z
+- topic: What happens if you hold your breath too long?
+  score: 81
+  why: 'fear/health-scare archetype with a counterintuitive mechanism (CO2, not oxygen, drives the urge; hyperventilation removes the warning) and documented deaths (MMWR 2015: 16 cases in NY State, 1988-2011). Reuses the lungs/x-ray/vessel kit; no new sets.'
+  used: true
+  used_on: '2026-12-04'
+  youtube_id: Rs2E2yd4BFs
+  produced_by: local MAX re-render (cloud render failed QA, fixed + re-rendered)
+  authored_on: '2026-12-03'
+  ready: true
+  notes: 'facts/hold-breath.json + shots.js + claims.csv + qa.md committed 2026-12-03 (QA PASS at MAX res=2 aa=8 shadow=4096, review/max3.jpg). 45.81 s, 15 shots. 2026-12-04: cloud S09/S10 face geometry was broken - shots rewritten (near-frontal, head yaw <= 18 deg, apple out of frame), full MAX re-render, sheet QA PASS (review/max4.jpg), uploaded private + publishAt 2026-12-04T16:00Z via Zapier = Rs2E2yd4BFs.'
+- topic: What happens if you never clean your ears?
+  score: 84
+  why: universal daily habit with a counterintuitive reveal (the canal cleans itself and wax is a protective shield); hard documented numbers (263,338 US ER visits for cotton-bud ear injuries, 25.3% eardrum perforation) plus case reports of dislocated hearing bone and facial-nerve palsy; strong macro/x-ray ear visuals. No gore, clear "don't do this" framing.
+  used: true
+  used_on: '2026-12-07'
+  youtube_id: 0cPpP16KCXk
+  produced_by: local MAX (fallback production - cloud produced 0 today)
+  authored_on: '2026-12-06'
+  ready: true
+  notes: facts/earwax.json + claims.csv + shots.js + qa.md committed 2026-12-07. 13 lines, 49.2 s, 13 shots. Local MAX render (res=2 aa=8 shadow=4096, 1181 frames) + sheet QA PASS after fixing the S07 black slab (camera hold). Uploaded private + publishAt 2026-12-07T13:00Z via Zapier = 0cPpP16KCXk.
+- topic: What happens if you swallow a pill without water?
+  score: 85
+  why: daily habit + fear/health-scare archetype. Documented caustic injury (979 reported cases, nearly 100 medications), hard transit numbers (22% of tablet swallows not cleared at 90 s; 10 of 11 supine swallows delayed) and a clear, actionable fix (a full glass, stay upright). Macro lumen + x-ray esophagus visuals reuse the existing kit.
+  used: true
+  used_on: '2026-12-11'
+  youtube_id: FiSH7GogbZs
+  produced_by: cloud
+  ready: true
+  authored_on: '2026-12-10'
+  facts: facts/pill-no-water.json + facts/pill-no-water.shots.js
+  qa: 'facts/pill-no-water.qa.md - RESULT: PASS (MAX sheet 2026-12-10, 58.32 s)'
+  notes: '13 lines, 58.32 s, 13 shots. Cloud episode built at episodes/2026-12-14-pill-no-water (QA PASS). Uploaded via Zapier YouTube 2026-12-19T11:16:18Z as FiSH7GogbZs, private + publishAt 2026-12-19T13:00:00Z (18:00 PKT), thumbnail set, uploadStatus processed; 2026-12-17 throttle cleared. Sources: Sharma 2026 StatPearls (PMID 31747225), Kikendall 1999 (PMID 10372925), Hey 1982 (PMID 6816343), Channer 1985 (PMID 3965238), Kadayifci 2004 (PMID 15230733).'
+- topic: What happens if you drink an energy drink?
+  score: 82
+  why: Everyday habit + stimulant/caffeine scare; high search demand among teens and shift workers. Produced by a manual session (dir energy-drink), not this runner.
+  used: true
+  used_on: '2026-12-16'
+  youtube_id: Fq9glpRKOaA
+  produced_by: manual session (ledger reconciled 2026-12-17)
+  notes: Public 2026-12-16T06:00:00Z; 485 views by 2026-12-17 11:20Z. Found live via Zapier YouTube API and reconciled into uploads.yaml + ledger.jsonl.
+- topic: What happens if you get a tattoo?
+  score: 83
+  why: Evergreen curiosity + fear/health-scare archetype (ink in immune cells, infection risk); manual session project dir tattoo (2026-12-15).
+  used: true
+  used_on: '2026-12-17'
+  youtube_id: TqLeqywDCOM
+  produced_by: manual session (ledger reconciled 2026-12-17)
+  notes: Uploaded 2026-12-17T02:42:55Z, private + publishAt 2026-12-17T20:00:00Z (01:00 PKT Dec 18; off configured slots). Unledgered manual upload found live via Zapier and reconciled.
+- topic: What happens if you eat raw chicken?
+  score: 84
+  why: Strong food-safety fear archetype (Salmonella/Campylobacter); manual session project dir raw-chicken.
+  used: true
+  used_on: '2026-12-17'
+  youtube_id: RhUjdW5xSIQ
+  produced_by: manual session (ledger reconciled 2026-12-17)
+  notes: Uploaded 2026-12-17T02:43:38Z, private + publishAt 2026-12-18T20:00:00Z (01:00 PKT Dec 19; off configured slots). Reconciled.
+- topic: What happens if you swallow a coin?
+  score: 80
+  why: Classic kid-curiosity + foreign-body scare; manual session project dir coin.
+  used: true
+  used_on: '2026-12-17'
+  youtube_id: Wi8YWptNlHs
+  produced_by: manual session (ledger reconciled 2026-12-17)
+  notes: Uploaded 2026-12-17T02:43:45Z, private + publishAt 2026-12-19T20:00:00Z (01:00 PKT Dec 20; off configured slots). Reconciled.
+- topic: What happens if you sleep with your mouth open?
+  score: 78
+  why: Common sleep habit with dry-mouth, snoring and oral-health consequences; manual session project bq-mouth-open.
+  used: true
+  used_on: '2026-12-17'
+  youtube_id: Bkvhobxqvpg
+  produced_by: manual session (ledger reconciled 2026-12-17)
+  notes: Replacement upload 2026-12-17T02:43:53Z, private + publishAt 2026-12-20T20:00:00Z (off configured slots); old public duplicate tk0-wWvMXzo still live - do not delete until all 5 replacements have IDs.
+- topic: What happens if you swallow too much air?
+  score: 76
+  why: Belching/bloating everyday curiosity; manual session project bq-swallow-air.
+  used: true
+  used_on: '2026-12-17'
+  youtube_id: n7De9yqqaVw
+  produced_by: manual session (ledger reconciled 2026-12-17)
+  notes: Replacement upload 2026-12-17T03:35:23Z, private + publishAt 2026-12-21T20:00:00Z (off configured slots); old public duplicate 1-gZA2gGmbU still live - do not delete until all 5 replacements have IDs.
+- topic: What happens if you eat too many meals in one day?
+  score: 77
+  why: Holiday/feasting overeating curiosity; manual session project bq-meals.
+  used: true
+  used_on: '2026-12-16'
+  youtube_id: pKl5Q1qxWDk
+  produced_by: manual session (replacement upload reconciled 2026-12-19)
+  notes: Old public upload yTyVqWdAAdo (2026-12-16T01:59:54Z) deleted 2026-12-18T02:58Z after replacement pKl5Q1qxWDk was uploaded 2026-12-18T02:53:22Z (private + publishAt 2026-12-22T20:00:00Z = 01:00 PKT Dec 23, off configured slots) and all 5 replacements were verified (pending-uploads.json).
+- topic: What happens if you yawn too much?
+  score: 74
+  why: Everyday reflex curiosity (brain cooling, contagious yawning, fatigue); manual session project bq-yawn.
+  used: true
+  used_on: '2026-12-16'
+  youtube_id: sLAPTeUx3hQ
+  produced_by: manual session (replacement upload reconciled 2026-12-19)
+  notes: Old public upload s-bmSZ0I3FE (2026-12-16T02:00:00Z) deleted 2026-12-18T02:58Z after replacement sLAPTeUx3hQ was uploaded 2026-12-18T02:54:41Z (private + publishAt 2026-12-23T20:00:00Z = 01:00 PKT Dec 24, off configured slots) and all 5 replacements were verified (pending-uploads.json).
+- topic: What happens if you hold your breath while sleeping?
+  score: 79
+  why: Sleep-apnea-adjacent fear curiosity; manual session project bq-breath-sleep.
+  used: true
+  used_on: '2026-12-16'
+  youtube_id: UtcrQJDER9M
+  produced_by: manual session (replacement upload reconciled 2026-12-19)
+  notes: Old public upload g6mPkix5Ji4 (2026-12-16T02:00:04Z) deleted 2026-12-18T02:58Z after replacement UtcrQJDER9M was uploaded 2026-12-18T02:55:17Z (private + publishAt 2026-12-24T20:00:00Z = 01:00 PKT Dec 25, off configured slots) and all 5 replacements were verified (pending-uploads.json).
+- topic: What happens if you eat too much salt?
+  score: 87
+  why: 'Universal daily habit plus a fear/health-scare archetype with a counterintuitive mechanism (sodium pulls water into the blood, the kidneys dump the excess, thirst follows, and habitual high salt keeps pressure high). Strong dated evidence (DASH-Sodium, a 34-trial Cochrane review, a 177k-adult stroke meta-analysis, WHO intake data) and fresh salt-specific visuals: shaker/grains live, amber kidneys with sodium traffic, brain thirst signal, pressure stat cards, WHO 11 g vs 5 g. Does not reuse the pill lumen; adds a kidney/heart x-ray kit.'
+  used: true
+  used_on: '2026-12-18'
+  youtube_id: TDz8Ym0PfKc
+  produced_by: cloud
+  authored_on: '2026-12-17'
+  ready: true
+  facts: facts/too-much-salt.json + facts/too-much-salt.shots.js
+  qa: 'facts/too-much-salt.qa.md - RESULT: PASS (MAX sheet 2026-12-17, 59.67 s)'
+  notes: '13 lines, 59.67 s, 13 shots, am_michael x1.07. Authored locally for the cloud queue on 2026-12-17; cloud artifact 50311769716 recovered 2026-12-19 (59.67 s, 1080x1920, 24 fps, QA PASS), uploaded via Zapier YouTube 2026-12-19T11:19:30Z as TDz8Ym0PfKc, private + publishAt 2026-12-19T16:00:00Z (21:00 PKT), thumbnail set, uploadStatus processed. Sources: Sacks 2001 NEJM (PMID 11136953), He 2013 BMJ (PMID 23558162), Strazzullo 2009 BMJ (PMID 19934192), Sonani 2023 StatPearls (PMID 28722989), Shrimanker 2023 StatPearls (PMID 31082167), Merck Manual Jul 2025, Yun 2023 Korean J Intern Med (PMID 36578134), WHO Sodium reduction fact sheet.'
+- topic: What happens if you eat too much black licorice?
+  score: 90
+  why: 'Evergreen candy + health-scare hook with a counterintuitive mechanism (glycyrrhizic acid blocks kidney 11-beta-HSD2, so cortisol acts like aldosterone: sodium kept, potassium lost, water follows, blood pressure climbs). Deep dated evidence: a 2017 meta-analysis of 18 studies (n=337, systolic +5.45 mmHg, potassium -0.33 mmol/L), a 2-week 22-volunteer trial, and severe hypokalemia / long-QT case reports including an 89-year-old woman with QTc 686 ms and >30 defibrillations. Fresh x-ray visuals: kidneys with enzyme lock, potassium drain vs sodium/water, ECG normal -> long QT -> lethal rhythm -> normalized rhythm, stat and case cards. Does not reuse the salt or pill spot.'
+  used: true
+  used_on: '2026-12-20'
+  youtube_id: Wr0helbcSXo
+  produced_by: local-max (fallback production)
+  ready: true
+  authored_on: '2026-12-19'
+  facts: facts/too-much-licorice.json + facts/too-much-licorice.shots.js
+  qa: 'facts/too-much-licorice.qa.md - RESULT: PASS (MAX sheet 2026-12-20 re-QA, 59.38 s)'
+  notes: '13 lines, 59.38 s after speed trim x1.15 (first authored pass 62.17 s at x1.07), 13 shots, am_michael. Authored locally 2026-12-19; rendered at MAX on GPU and uploaded locally 2026-12-20T11:50:21Z as Wr0helbcSXo (private + publishAt 2026-12-20T13:00:00Z = 18:00 PKT) via Zapier YouTube (official OAuth invalid_grant), thumbnail set. 2026-12-20 re-QA fixes: speed 1.07 -> 1.15 to fit the 60 s gate, captions NORMALLY / THE HEART''S keyword markers, S13 HOW MUCH TODAY? pill keyed to spoken word. Original visual QA fixes: S02 acid label anchored onto the twist; S11 30+ SHOCKS pill and S12 K+/QTc pill moved clear of captions; S13 HOW MUCH TODAY? pill synced to the spoken question. Sources: Omar 2012 (PMID 23185686), Sabbadin 2019 (PMID 31379750), Nazari 2017 (PMID 28833680), Penninkilampi 2017 (PMID 28660884), Hautaniemi 2017 (PMID 28887501), Smedegaard 2019 (PMID 31829973), Han & Park 2023 (PMID 36974404), Kwon 2020 (PMID 32791684), Je 2025 (PMID 39807221), Benge 2020 (PMID 33391895),
+    Erkuş 2016 (PMID 27138313).'
+- topic: What happens if you eat too much nutmeg?
+  score: 89
+  why: 'Kitchen-spice health scare with a genuinely strange mechanism and a real delay: nutmeg''s myristicin may be converted to MMDA (an amphetamine-like hallucinogen) while slowing MAO, and it blocks acetylcholine (dry mouth, racing heart); symptoms start 3-6 hours later and can last 24-48 hours. Strong dated case evidence: 18-28 g -> severe psychotic episode (Duarte 2019), young adult intubated in ICU (Casale 2023), accidental cooking dose with tremors/dizziness/anxiety (Ichibayashi 2024), 6-year-old with six pieces of mace -> reversible coma (Imtiaz 2024), seizures (Flam 2015), 75 g hospitalization (Usui 2023). Fresh visuals: live kitchen with whole nutmeg seeds, grater and heaped spoon; amber myristicin particles; x-ray torso/head with liver, heart and brain; case cards; clock delay dial; seizure wave panel. Does not reuse the licorice, salt or pill spot.'
+  used: true
+  ready: true
+  authored_on: '2026-12-20'
+  facts: facts/too-much-nutmeg.json + facts/too-much-nutmeg.shots.js
+  qa: 'facts/too-much-nutmeg.qa.md - RESULT: PASS (MAX sheet 2026-12-20, 59.02 s; final render 2026-12-21 59.0 s re-checked 59-frame sheet PASS)'
+  notes: '13 lines, 59.02 s, 13 shots, am_michael x1.30 (speed 1.18 -> 1.27 -> 1.30 to fit the 60 s gate). Authored locally 2026-12-20 for the cloud queue; NOT rendered or uploaded. QA fixes: reworded hook/payoff from ''a spoonful'' to ''a few spoonfuls'' to match the documented 18-28 g case; removed clipped AMPHETAMINE-LIKE and off-frame DRY MOUTH pointer labels; S12 SYMPTOMS CLEAR label fitted and anchored to the visible heart; case cards at 0.985 opacity (no rib ghosting); tick -> tock cue. Sources: Duarte 2019 (PMID 31962059), Johnson-Arbor 2021 (PMID 33191804), Imtiaz 2024 (PMID 39850188), Ichibayashi 2024 (PMID 39559662), Casale 2023 (PMID 37915877), Flam 2015 (PMID 26294051), Usui 2023 (PMID 37453146), LactMed 2026 (PMID 30000898).'
+  used_on: '2026-12-21'
+  youtube_id: JtC7tISiGBI
+  produced_by: local-max (fallback production; cloud produced 0 today)
+- topic: What happens if you swallow a button battery?
+  score: 88
+  why: 'Universal toddler-household fear with a counterintuitive mechanism: the danger is not that the cell is sharp but the current - in wet tissue the battery drives electrolysis so the negative pole makes hydroxide (caustic lye) that burns through the esophagus; severe burns in as little as 2 hours and 20-mm lithium cells are the worst. Strong dated evidence: 56,535 poison-center cases (Litovitz 2010), porcine esophagus electrolysis (Volker 2017), a 2024 series of 89 children (all mucosal erosion, 34.8% severe complications) and a 2022 review of 195 children (155 fistulas, 39 vocal cord paralyses), plus fatal aorta erosion and honey/sucralfate first aid. Fresh visuals: live kitchen with remote, toy car and printed CR2032 cells; x-ray torso with esophagus, trachea, aorta, heart and lungs; inside-esophagus macro tunnel with cyan lye; 20 mm measuring bracket, clock dial, case/stat cards. Does not reuse the nutmeg, licorice, salt or pill spot.'
+  used: false
+  ready: true
+  authored_on: '2026-12-21'
+  facts: facts/button-battery.json + facts/button-battery.shots.js
+  qa: 'facts/button-battery.qa.md - RESULT: PASS (MAX sheet 2026-12-21, 50.81 s)'
+  notes: '13 lines, 50.81 s, 13 shots, 42 cues, am_michael x1.38. Authored locally 2026-12-21 for the cloud queue; NOT rendered or uploaded. Sources: Litovitz 2010 Pediatrics (PMID 20498173), Jatana 2013 Int J Pediatr Otorhinolaryngol (PMID 23896385), Volker 2017 Int J Pediatr Otorhinolaryngol (PMID 28802391), Krom 2018 Eur J Pediatr (PMID 29717359), Lerner 2020 J Pediatr Gastroenterol Nutr (PMID 32022776), Philteos 2022 JAMA Otolaryngol Head Neck Surg (PMID 35616924), Xu 2024 BMC Pediatr (PMID 38851720), Duan 2021 Eur J Pediatr (PMID 33048238).'
+last_refreshed: '2026-12-21'

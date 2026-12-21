@@ -445,3 +445,15 @@ uploads:
     channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
     title: What Happens If You Eat Too Much Black Licorice?
     notes: "Local fallback MAX render (GPU, QS='&res=2&aa=8&shadow=4096', FPS=24, no SOFTWARE_GL; 1425 frames, 59.38 s, 1080x1920, QA PASS). Speed trimmed 1.07 -> 1.15 before render so duration fits the 60 s build gate; re-ran voice/words/cues/mix, 119-frame MAX sheet re-QA PASS; captions NORMALLY / THE HEART'S keyword fixes; S13 HOW MUCH TODAY? pill keyed to spoken word. Uploaded via Zapier YouTube (official OAuth invalid_grant), thumbnail set, private + publishAt 2026-12-20T13:00:00Z (18:00 PKT). Release tmp-licorice-20261220 deleted after upload."
+  - file: episodes/2026-12-21-too-much-nutmeg/video.mp4
+    file_hash: E9AC2C9290F9298AC527FFDBF08C0FCEFA6FDE29E5282ED950394DB2C8C22843
+    youtube_id: JtC7tISiGBI
+    visibility: "private + publishAt 2026-12-21T13:00:00Z (18:00 PKT)"
+    hosted_url: "GitHub release tmp-nutmeg-20261221 (deleted after upload)"
+    uploaded_at: "2026-12-21T11:41:42Z"
+    produced_by: "local MAX render (fallback production; cloud produced 0 today)"
+    uploaded_via: "zapier (YouTubeV4CLIAPI) - official OAuth still invalid_grant"
+    thumbnail_set: true
+    channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
+    title: What Happens If You Eat Too Much Nutmeg?
+    notes: "Local fallback MAX render (GPU, QS='&res=2&aa=8&shadow=4096', FPS=24, no SOFTWARE_GL; 1416 frames, 59.0 s, 1080x1920, QA PASS). Uploaded via Zapier YouTube (official OAuth invalid_grant), thumbnail set, uploadStatus processed, private + publishAt 2026-12-21T13:00:00Z (18:00 PKT). Release tmp-nutmeg-20261221 deleted after upload."

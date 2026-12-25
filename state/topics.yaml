@@ -340,12 +340,15 @@ ideas:
 - topic: What happens if you swallow two magnets?
   score: 87
   why: 'Counterintuitive mechanism with a strong parent-fear hook: two small neodymium magnets find each other across different loops of bowel, clamp the walls together and cut off blood flow, so the pinched tissue dies (pressure necrosis) and can burn a hole or leave a fistula tunnel. Strong dated evidence: 189-child multicentre cohort (Alansari 2024: single magnets no severe outcomes; multiple magnets 44.3% perforation, 59.1% vs 1.0% surgery), 130-child systematic review of entero-enteric fistulas (Kelaidi 2025: 95.5% surgery, one death), 146-child radiologic nomogram (Lai 2025: gap between magnets, lack of progression), 9-child serial-film series (Han 2020), 130-child surgical series (Chen 2025), caregiver survey (Nezhentsev 2026: 64% have high-power magnets at home, only 13% know about attraction injury). Fresh visuals: live kitchen with MAGNET TILES toy box, tile stack and chrome ball magnets; x-ray torso with single gold vs pair of cyan magnets; inside-gut macro showing clamp, pallor, pressure necrosis, hole and fistula tunnel; stat cards. Does not reuse the button-battery, nutmeg, licorice, salt or pill spot.'
-  used: false
   ready: true
   authored_on: '2026-12-25'
   facts: facts/two-magnets.json + facts/two-magnets.shots.js
   qa: 'facts/two-magnets.qa.md - RESULT: PASS (MAX sheet 2026-12-25, 47.32 s)'
   notes: '13 lines, 47.32 s, 13 shots, am_michael x1.38, 8 dated sources (Alansari 2024 PMID 38403623, Kelaidi 2025 PMID 40943994, Lai 2025 PMID 41239316, Han 2020 PMID 31937446, Seguier-Lipszyc 2022 PMID 35841278, Altokhais 2021 PMID 34422734, Chen 2025 PMID 39761080, Nezhentsev 2026 PMID 42580657). Authored locally 2026-12-24/25 for the cloud queue; QA fixes: S08 count-up layout (number and CHILDREN separated), S02 labels LOOSE MAGNETS / MAGNETIC TILES pulled inside frame and camera re-centred so MAGNET TILES box logo is fully on frame, S13 toy box moved left so logo is fully on frame. NOT rendered or uploaded.'
+  used: true
+  used_on: "2026-12-25"
+  youtube_id: PENDING_UPLOAD
+  produced_by: cloud
 - topic: What happens if you sleep with the lights on?
   score: 82
   why: 'Sleep-hygiene question with a clear mechanism (light sensed through closed lids suppresses melatonin) and high search interest; manual session topic.'

@@ -328,10 +328,46 @@ ideas:
 - topic: What happens if you swallow a button battery?
   score: 88
   why: 'Universal toddler-household fear with a counterintuitive mechanism: the danger is not that the cell is sharp but the current - in wet tissue the battery drives electrolysis so the negative pole makes hydroxide (caustic lye) that burns through the esophagus; severe burns in as little as 2 hours and 20-mm lithium cells are the worst. Strong dated evidence: 56,535 poison-center cases (Litovitz 2010), porcine esophagus electrolysis (Volker 2017), a 2024 series of 89 children (all mucosal erosion, 34.8% severe complications) and a 2022 review of 195 children (155 fistulas, 39 vocal cord paralyses), plus fatal aorta erosion and honey/sucralfate first aid. Fresh visuals: live kitchen with remote, toy car and printed CR2032 cells; x-ray torso with esophagus, trachea, aorta, heart and lungs; inside-esophagus macro tunnel with cyan lye; 20 mm measuring bracket, clock dial, case/stat cards. Does not reuse the nutmeg, licorice, salt or pill spot.'
-  used: false
+  used: true
   ready: true
   authored_on: '2026-12-21'
   facts: facts/button-battery.json + facts/button-battery.shots.js
   qa: 'facts/button-battery.qa.md - RESULT: PASS (MAX sheet 2026-12-21, 50.81 s)'
-  notes: '13 lines, 50.81 s, 13 shots, 42 cues, am_michael x1.38. Authored locally 2026-12-21 for the cloud queue; NOT rendered or uploaded. Sources: Litovitz 2010 Pediatrics (PMID 20498173), Jatana 2013 Int J Pediatr Otorhinolaryngol (PMID 23896385), Volker 2017 Int J Pediatr Otorhinolaryngol (PMID 28802391), Krom 2018 Eur J Pediatr (PMID 29717359), Lerner 2020 J Pediatr Gastroenterol Nutr (PMID 32022776), Philteos 2022 JAMA Otolaryngol Head Neck Surg (PMID 35616924), Xu 2024 BMC Pediatr (PMID 38851720), Duan 2021 Eur J Pediatr (PMID 33048238).'
-last_refreshed: '2026-12-21'
+  notes: '13 lines, 50.81 s, 13 shots, 42 cues, am_michael x1.38. Authored locally 2026-12-21 for the cloud queue. Rendered locally at MAX on GPU by the interrupted 2026-12-24 fallback run (1219 frames, 50.8 s, QA PASS, episode episodes/2026-12-24-button-battery) and uploaded 2026-12-24T11:30:15Z via official scripts/upload_video.py after OAuth re-auth: QaGvg6eGPik, private + publishAt 2026-12-24T13:00:00Z (18:00 PKT), thumbnail set, now PUBLIC. Reconciled 2026-12-25. Sources: Litovitz 2010 Pediatrics (PMID 20498173), Jatana 2013 Int J Pediatr Otorhinolaryngol (PMID 23896385), Volker 2017 Int J Pediatr Otorhinolaryngol (PMID 28802391), Krom 2018 Eur J Pediatr (PMID 29717359), Lerner 2020 J Pediatr Gastroenterol Nutr (PMID 32022776), Philteos 2022 JAMA Otolaryngol Head Neck Surg (PMID 35616924), Xu 2024 BMC Pediatr (PMID 38851720), Duan 2021 Eur J Pediatr (PMID 33048238).'
+  used_on: '2026-12-24'
+  youtube_id: QaGvg6eGPik
+  produced_by: local-max (interrupted 12-24 fallback; reconciled 2026-12-25)
+- topic: What happens if you swallow two magnets?
+  score: 87
+  why: 'Counterintuitive mechanism with a strong parent-fear hook: two small neodymium magnets find each other across different loops of bowel, clamp the walls together and cut off blood flow, so the pinched tissue dies (pressure necrosis) and can burn a hole or leave a fistula tunnel. Strong dated evidence: 189-child multicentre cohort (Alansari 2024: single magnets no severe outcomes; multiple magnets 44.3% perforation, 59.1% vs 1.0% surgery), 130-child systematic review of entero-enteric fistulas (Kelaidi 2025: 95.5% surgery, one death), 146-child radiologic nomogram (Lai 2025: gap between magnets, lack of progression), 9-child serial-film series (Han 2020), 130-child surgical series (Chen 2025), caregiver survey (Nezhentsev 2026: 64% have high-power magnets at home, only 13% know about attraction injury). Fresh visuals: live kitchen with MAGNET TILES toy box, tile stack and chrome ball magnets; x-ray torso with single gold vs pair of cyan magnets; inside-gut macro showing clamp, pallor, pressure necrosis, hole and fistula tunnel; stat cards. Does not reuse the button-battery, nutmeg, licorice, salt or pill spot.'
+  used: false
+  ready: true
+  authored_on: '2026-12-25'
+  facts: facts/two-magnets.json + facts/two-magnets.shots.js
+  qa: 'facts/two-magnets.qa.md - RESULT: PASS (MAX sheet 2026-12-25, 47.32 s)'
+  notes: '13 lines, 47.32 s, 13 shots, am_michael x1.38, 8 dated sources (Alansari 2024 PMID 38403623, Kelaidi 2025 PMID 40943994, Lai 2025 PMID 41239316, Han 2020 PMID 31937446, Seguier-Lipszyc 2022 PMID 35841278, Altokhais 2021 PMID 34422734, Chen 2025 PMID 39761080, Nezhentsev 2026 PMID 42580657). Authored locally 2026-12-24/25 for the cloud queue; QA fixes: S08 count-up layout (number and CHILDREN separated), S02 labels LOOSE MAGNETS / MAGNETIC TILES pulled inside frame and camera re-centred so MAGNET TILES box logo is fully on frame, S13 toy box moved left so logo is fully on frame. NOT rendered or uploaded.'
+- topic: What happens if you sleep with the lights on?
+  score: 82
+  why: 'Sleep-hygiene question with a clear mechanism (light sensed through closed lids suppresses melatonin) and high search interest; manual session topic.'
+  used: true
+  used_on: '2026-12-24'
+  youtube_id: 3MejMRUbgEs
+  produced_by: manual session (outside this runner; reconciled 2026-12-25)
+  notes: 'Manual-session project bq-lights-sleep (1080x1920, 35 s, QA sheet in project). Uploaded 2026-12-24T20:00:14Z, PUBLIC since 2026-12-24T20:00Z (01:00 PKT Dec 25); 423 views by 2026-12-25. Not ledgered at the time; reconciled 2026-12-25.'
+- topic: Why does garlic breath last so long?
+  score: 80
+  why: 'Everyday food-chemistry question with a neat mechanism (allicin -> allyl methyl sulfide absorbed into blood and exhaled by lungs); manual session topic.'
+  used: true
+  used_on: '2026-12-23'
+  youtube_id: 5B42hZ-JUUE
+  produced_by: manual session (outside this runner; reconciled 2026-12-25)
+  notes: 'Manual-session project bq-garlic (1080x1920, 36 s, QA sheet in project). Uploaded 2026-12-23T17:07:17Z, private + publishAt 2026-12-26T20:00:00Z (01:00 PKT Dec 27 - off the configured 15/18/21 PKT slots, flagged). Not ledgered at the time; reconciled 2026-12-25.'
+- topic: Why does beetroot turn your pee red?
+  score: 79
+  why: 'Harmless-scary food fact (beeturia: betanin pigment survives digestion in ~1 in 10 people); strong curiosity hook; manual session topic.'
+  used: true
+  used_on: '2026-12-23'
+  youtube_id: GFVM_ZLtvy0
+  produced_by: manual session (outside this runner; reconciled 2026-12-25)
+  notes: 'Manual-session project bq-beetroot (1080x1920, 38 s, QA sheet in project). Uploaded 2026-12-23T17:06:40Z, private + publishAt 2026-12-25T20:00:00Z (01:00 PKT Dec 26 - off the configured 15/18/21 PKT slots, flagged). Not ledgered at the time; reconciled 2026-12-25.'
+last_refreshed: '2026-12-25'

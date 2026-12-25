@@ -457,3 +457,47 @@ uploads:
     channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
     title: What Happens If You Eat Too Much Nutmeg?
     notes: "Local fallback MAX render (GPU, QS='&res=2&aa=8&shadow=4096', FPS=24, no SOFTWARE_GL; 1416 frames, 59.0 s, 1080x1920, QA PASS). Uploaded via Zapier YouTube (official OAuth invalid_grant), thumbnail set, uploadStatus processed, private + publishAt 2026-12-21T13:00:00Z (18:00 PKT). Release tmp-nutmeg-20261221 deleted after upload."
+  - file: episodes/2026-12-24-button-battery/video.mp4
+    file_hash: A7AF5C139A1895F1F4A7CA0E6165050B940008E4B850D4557D35C9DC39F96F68
+    youtube_id: QaGvg6eGPik
+    visibility: "private + publishAt 2026-12-24T13:00:00Z (18:00 PKT); now PUBLIC"
+    hosted_url: "official YouTube Data API upload from episodes/2026-12-24-button-battery/video.mp4"
+    uploaded_at: "2026-12-24T11:30:15Z"
+    produced_by: "local MAX render (interrupted 2026-12-24 fallback run; cloud produced 0 that day)"
+    uploaded_via: "scripts/upload_video.py (official OAuth restored 2026-12-24)"
+    thumbnail_set: true
+    channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
+    title: What Happens If You Swallow A Button Battery?
+    notes: "MAX GPU render 1219 frames, 50.8 s, 1080x1920, 24 fps, QA PASS. Uploaded 2026-12-24T11:30:15Z via official scripts/upload_video.py (publishAt 2026-12-24T13:00:00Z, 18:00 PKT); became public on schedule. Was not ledgered by the interrupted 2026-12-24 run; reconciled 2026-12-25. Live 2026-12-25: public, processed, 367 views, 9 likes."
+  - file: videos/manual-2026-12-23-bq-sneeze/bq-sneeze.mp4
+    youtube_id: _63Dyg0Hhsw
+    visibility: "public (published 2026-12-23T20:00:12Z = 01:00 PKT Dec 24)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-23T20:00:12Z"
+    produced_by: manual session (ledger reconciled 2026-12-25)
+    title: What Happens If You Hold In A Sneeze?
+    notes: "Manual-session project bq-sneeze (1080x1920, 36 s). Found live via official API 2026-12-25 and reconciled; NOT uploaded by this runner. Same title as older live upload OgKfUT0gGH0 (2026-11-11) - both are live; flagged for manual session. Off configured slots."
+  - file: videos/manual-2026-12-23-bq-beetroot/bq-beetroot.mp4
+    youtube_id: GFVM_ZLtvy0
+    visibility: "private + publishAt 2026-12-25T20:00:00Z (01:00 PKT Dec 26)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-23T17:06:40Z"
+    produced_by: manual session (ledger reconciled 2026-12-25)
+    title: Why Does Beetroot Turn Your Pee Red?
+    notes: "Manual-session project bq-beetroot (1080x1920, 38 s). Found live via official API 2026-12-25 and reconciled; NOT uploaded by this runner. Scheduled 20:00Z, off configured 15/18/21 PKT slots - flagged."
+  - file: videos/manual-2026-12-23-bq-garlic/bq-garlic.mp4
+    youtube_id: 5B42hZ-JUUE
+    visibility: "private + publishAt 2026-12-26T20:00:00Z (01:00 PKT Dec 27)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-23T17:07:17Z"
+    produced_by: manual session (ledger reconciled 2026-12-25)
+    title: Why Does Garlic Breath Last So Long?
+    notes: "Manual-session project bq-garlic (1080x1920, 36 s). Found live via official API 2026-12-25 and reconciled; NOT uploaded by this runner. Scheduled 20:00Z, off configured 15/18/21 PKT slots - flagged."
+  - file: videos/manual-2026-12-24-bq-lights-sleep/bq-lights-sleep.mp4
+    youtube_id: 3MejMRUbgEs
+    visibility: "public (published 2026-12-24T20:00:14Z = 01:00 PKT Dec 25)"
+    hosted_url: "manual session (outside this runner)"
+    uploaded_at: "2026-12-24T20:00:14Z"
+    produced_by: manual session (ledger reconciled 2026-12-25)
+    title: What Happens If You Sleep With The Lights On?
+    notes: "Manual-session project bq-lights-sleep (1080x1920, 35 s). Found live via official API 2026-12-25 and reconciled; NOT uploaded by this runner. Off configured slots."

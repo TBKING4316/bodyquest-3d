@@ -1,22 +1,82 @@
 {
-  "fetched_at": "2026-12-21T12:21:16Z",
-  "source": "Zapier YouTubeV4CLIAPI raw GET (channels/playlistItems/videos) because token.json refresh is revoked",
+  "fetched_at": "2026-12-25T12:17:47Z",
+  "source": "official YouTube Data API via scripts/yt_auth.py (OAuth token refreshed 2026-12-24 16:02 PKT)",
   "channel": {
     "title": "BodyQuest 3D",
-    "subs": 34,
-    "views": 35745,
-    "videos": 43,
+    "subs": 36,
+    "views": 39151,
+    "videos": 48,
     "hidden_subs": false
   },
   "videos": [
     {
-      "id": "JtC7tISiGBI",
-      "title": "What Happens If You Eat Too Much Nutmeg?",
+      "id": "3MejMRUbgEs",
+      "title": "What Happens If You Sleep With The Lights On?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-24T20:00:14Z",
+      "views": 423,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "id": "QaGvg6eGPik",
+      "title": "What Happens If You Swallow A Button Battery?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-24T13:00:33Z",
+      "views": 369,
+      "likes": 9,
+      "comments": 0
+    },
+    {
+      "id": "_63Dyg0Hhsw",
+      "title": "What Happens If You Hold In A Sneeze?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-23T20:00:12Z",
+      "views": 130,
+      "likes": 2,
+      "comments": 0
+    },
+    {
+      "id": "5B42hZ-JUUE",
+      "title": "Why Does Garlic Breath Last So Long?",
       "status": "private",
-      "publishAt": "2026-12-21T13:00:00Z",
-      "publishedAt": "2026-12-21T11:41:42Z",
+      "publishAt": "2026-12-26T20:00:00Z",
+      "publishedAt": "2026-12-23T17:07:17Z",
       "views": 0,
       "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "GFVM_ZLtvy0",
+      "title": "Why Does Beetroot Turn Your Pee Red?",
+      "status": "private",
+      "publishAt": "2026-12-25T20:00:00Z",
+      "publishedAt": "2026-12-23T17:06:40Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "id": "UtcrQJDER9M",
+      "title": "What Happens If You Hold Your Breath While Sleeping? 😶",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-21T20:00:12Z",
+      "views": 1084,
+      "likes": 13,
+      "comments": 0
+    },
+    {
+      "id": "JtC7tISiGBI",
+      "title": "What Happens If You Eat Too Much Nutmeg?",
+      "status": "public",
+      "publishAt": null,
+      "publishedAt": "2026-12-21T13:00:01Z",
+      "views": 228,
+      "likes": 10,
       "comments": 0
     },
     {
@@ -25,7 +85,7 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-20T20:00:18Z",
-      "views": 1177,
+      "views": 1403,
       "likes": 11,
       "comments": 1
     },
@@ -35,8 +95,8 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-20T13:00:03Z",
-      "views": 114,
-      "likes": 3,
+      "views": 135,
+      "likes": 4,
       "comments": 0
     },
     {
@@ -45,9 +105,9 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-19T20:00:06Z",
-      "views": 773,
+      "views": 827,
       "likes": 11,
-      "comments": 1
+      "comments": 2
     },
     {
       "id": "TDz8Ym0PfKc",
@@ -65,7 +125,7 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-19T13:00:25Z",
-      "views": 1047,
+      "views": 1050,
       "likes": 14,
       "comments": 0
     },
@@ -75,25 +135,15 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-18T20:00:03Z",
-      "views": 1289,
+      "views": 1301,
       "likes": 16,
-      "comments": 0
-    },
-    {
-      "id": "UtcrQJDER9M",
-      "title": "What Happens If You Hold Your Breath While Sleeping? 😶",
-      "status": "private",
-      "publishAt": "2026-12-24T20:00:00Z",
-      "publishedAt": "2026-12-18T02:55:17Z",
-      "views": 0,
-      "likes": 0,
       "comments": 0
     },
     {
       "id": "sLAPTeUx3hQ",
       "title": "What Happens If You Yawn Too Much? 🥱",
-      "status": "private",
-      "publishAt": "2026-12-23T20:00:00Z",
+      "status": "public",
+      "publishAt": null,
       "publishedAt": "2026-12-18T02:54:41Z",
       "views": 0,
       "likes": 0,
@@ -102,8 +152,8 @@
     {
       "id": "pKl5Q1qxWDk",
       "title": "What Happens If You Eat Too Many Meals In One Day? 🍽️",
-      "status": "private",
-      "publishAt": "2026-12-22T20:00:00Z",
+      "status": "public",
+      "publishAt": null,
       "publishedAt": "2026-12-18T02:53:22Z",
       "views": 0,
       "likes": 0,
@@ -115,18 +165,8 @@
       "status": "public",
       "publishAt": null,
       "publishedAt": "2026-12-17T20:00:40Z",
-      "views": 1393,
-      "likes": 12,
-      "comments": 0
-    },
-    {
-      "id": "n7De9yqqaVw",
-      "title": "What Happens If You Swallow Too Much Air? 💨",
-      "status": "private",
-      "publishAt": "2026-12-21T20:00:00Z",
-      "publishedAt": "2026-12-17T03:35:23Z",
-      "views": 0,
-      "likes": 0,
+      "views": 1398,
+      "likes": 13,
       "comments": 0
     }
   ]

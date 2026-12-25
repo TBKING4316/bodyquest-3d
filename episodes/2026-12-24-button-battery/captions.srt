@@ -1,0 +1,51 @@
+1
+00:00:00,350 --> 00:00:03,466
+A tiny coin-shaped battery can burn a hole in your food pipe in two hours.
+
+2
+00:00:03,726 --> 00:00:06,362
+It's a button battery, and kids swallow them from remotes and toys.
+
+3
+00:00:06,622 --> 00:00:08,881
+The danger isn't that it's sharp. It's the electricity.
+
+4
+00:00:09,141 --> 00:00:12,354
+In wet tissue, the current turns water into hydroxide, a caustic lye.
+
+5
+00:00:12,614 --> 00:00:14,980
+That lye burns through tissue, and the damage keeps spreading.
+
+6
+00:00:15,240 --> 00:00:17,741
+The worst are big lithium cells, twenty millimeters wide.
+
+7
+00:00:18,001 --> 00:00:20,351
+Poison data show severe burns in as little as two hours.
+
+8
+00:00:20,611 --> 00:00:24,487
+In 2024, doctors reviewed 89 children with swallowed button batteries.
+
+9
+00:00:24,747 --> 00:00:30,841
+Every one had tissue damage; about a third had severe complications: perforation, fistula, vocal cord paralysis, or bleeding.
+
+10
+00:00:31,101 --> 00:00:37,763
+A 2022 review of 195 children found 155 fistulas and 39 vocal cord paralyses.
+
+11
+00:00:38,023 --> 00:00:41,411
+Sometimes the battery erodes into the aorta, causing massive, fatal bleeding.
+
+12
+00:00:41,671 --> 00:00:45,193
+Doctors may give honey or sucralfate to coat the tissue while waiting for removal.
+
+13
+00:00:45,453 --> 00:00:49,551
+Kids often show no symptoms. So could a tiny battery be hiding in your child's toy right now?

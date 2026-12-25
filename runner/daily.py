@@ -90,12 +90,38 @@ def latest_daily_date():
     return max(datetime.strptime(d, "%Y-%m-%d").date() for d in dates)
 
 
+def _unquote(s):
+    s = s.strip()
+    if len(s) >= 2 and s[0] == s[-1] and s[0] in ("'", '"'):
+        q = s[0]
+        return s[1:-1].replace(q + q, q)
+    return s
+
+
+def _topic_blocks(text):
+    """Split topics.yaml into (topic, block_text). Handles BOTH list styles:
+    '  - topic:' (old 2-space) and '- topic:' (standard YAML, as rewritten 2026-12-21).
+    Bug fixed 2026-12-24: the old ^  - topic: regex matched nothing after that rewrite,
+    so cloud runs 2026-12-21..23 failed rc=2 NO READY TOPIC while a READY topic existed."""
+    blocks = []
+    cur = None
+    for line in text.splitlines(keepends=True):
+        m = re.match(r"^(\s*)- topic:\s*(.+?)\s*$", line)
+        if m:
+            if cur is not None:
+                blocks.append(cur)
+            cur = [_unquote(m.group(2)), line]
+        elif cur is not None:
+            cur[1] += line
+    if cur is not None:
+        blocks.append(cur)
+    return blocks
+
+
 def pick_topic():
     """Highest-score topic with used:false that has BOTH facts/<slug>.json AND facts/<slug>.shots.js.
     Returns (topic, facts_path). Topics missing shots.js are skipped with a log line."""
     text = (STATE / "topics.yaml").read_text(encoding="utf-8")
-    # simple block parse: topic line, then score, used fields within the block
-    blocks = re.split(r"\n(?=  - topic:)", text)
     candidates = []
     facts = {}
     for f in FACTS.glob("*.json"):
@@ -103,17 +129,14 @@ def pick_topic():
             j = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
             continue
-        facts[j["topic"]] = f
-    for b in blocks:
-        m = re.match(r"  - topic: (.+)", b)
-        if not m:
+        if isinstance(j, dict) and "topic" in j:
+            facts[j["topic"]] = f
+    for topic, b in _topic_blocks(text):
+        if re.search(r"^\s+used:\s*true\s*$", b, re.M):
             continue
-        topic = m.group(1).strip()
-        if re.search(r"\n    used: true", b):
-            continue
-        if re.search(r"\n    claimed_by:", b):
+        if re.search(r"^\s+claimed_by:", b, re.M):
             continue  # claimed by an interactive session - it owns the topic
-        sm = re.search(r"\n    score: (\d+)", b)
+        sm = re.search(r"^\s+score:\s*(\d+)", b, re.M)
         score = int(sm.group(1)) if sm else 0
         if topic not in facts:
             log(f"topic has no facts file yet, skipping: {topic} (score {score})")
@@ -145,7 +168,10 @@ def produced_today():
 def daily_quota():
     try:
         cfg = json.loads((ROOT / "channel-config.json").read_text(encoding="utf-8"))
-        return int(cfg.get("uploads_per_day", 2))
+        q = cfg.get("uploads_per_day")
+        if q is None:
+            q = (cfg.get("viral_sprint") or {}).get("uploads_per_day")
+        return int(q) if q is not None else 2
     except Exception:
         return 2
 
@@ -157,16 +183,48 @@ def write_state_updates(topic, title, video_rel, youtube_id, hosted_url, duratio
     uploaded = bool(youtube_id)
 
     t = (STATE / "topics.yaml").read_text(encoding="utf-8")
-    # mark used within that topic's block
-    blocks = re.split(r"\n(?=  - topic:)", t)
-    for i, b in enumerate(blocks):
-        if b.startswith(f"  - topic: {topic}\n") or b.lstrip().startswith(f"- topic: {topic}"):
-            b = re.sub(r"\n    used: false", f'\n    used: true\n    used_on: "{today}"\n    youtube_id: {youtube_id or "PENDING_UPLOAD"}\n    produced_by: cloud', b, count=1)
-            blocks[i] = b
+    # mark used within that topic's block (line-based: works for both indent styles)
+    lines = t.splitlines(keepends=True)
+    start = None
+    for i, l in enumerate(lines):
+        m = re.match(r"^(\s*)- topic:\s*(.+?)\s*$", l)
+        if m and _unquote(m.group(2)) == topic:
+            start = i
             break
-    (STATE / "topics.yaml").write_text("\n".join(blocks), encoding="utf-8")
+    if start is not None:
+        end = len(lines)
+        for j in range(start + 1, len(lines)):
+            if re.match(r"^\s*- topic:\s*", lines[j]):
+                end = j
+                break
+        tail = ""
+        while end > start + 1 and not lines[end - 1].strip():
+            end -= 1
+            tail += "\n"
+        ind = None
+        for l in lines[start + 1:end]:
+            fm = re.match(r"^(\s+)[A-Za-z_]+:", l)
+            if fm:
+                ind = fm.group(1)
+                break
+        if ind is None:
+            ind = re.match(r"^(\s*)", lines[start]).group(1) + "  "
+        block = [l for l in lines[start + 1:end]
+                 if not re.match(r"^\s*(used|used_on|youtube_id|produced_by|claimed_by|claimed_at):", l)]
+        while block and not block[-1].strip():
+            block.pop()
+        block += [
+            f"{ind}used: true\n",
+            f'{ind}used_on: "{today}"\n',
+            f"{ind}youtube_id: {youtube_id or 'PENDING_UPLOAD'}\n",
+            f"{ind}produced_by: cloud\n",
+        ]
+        lines = lines[:start + 1] + block + lines[end:]
+        (STATE / "topics.yaml").write_text("".join(lines) + (tail if end == len(lines) else ""), encoding="utf-8")
 
     up = (STATE / "uploads.yaml").read_text(encoding="utf-8")
+    if up and not up.endswith("\n"):
+        up += "\n"
     up += (
         f"  - file: {video_rel}\n"
         f"    youtube_id: {youtube_id or 'PENDING_UPLOAD'}\n"
@@ -179,6 +237,8 @@ def write_state_updates(topic, title, video_rel, youtube_id, hosted_url, duratio
     (STATE / "uploads.yaml").write_text(up, encoding="utf-8")
 
     j = (STATE / "journal.md").read_text(encoding="utf-8")
+    if j and not j.endswith("\n"):
+        j += "\n"
     j += (
         f"{today} | CLOUD-DAILY | {topic} (cloud render+upload) | {video_rel} "
         f"| {youtube_id or 'PENDING_UPLOAD'} | {('private+publishAt ' + slot) if uploaded else 'pending_upload_local'} "

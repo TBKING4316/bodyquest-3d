@@ -19,6 +19,28 @@ VIDEOS THIS WEEK (live stats)
 TOP PERFORMER
   "What Happens If You Sleep With Your Mouth Open? 😴" - 1403 views, 11 likes
 
+WEEK IN REVIEW (week ending Friday 2026-12-25)
+  - Growth: +4 subscribers (32 -> 36) and +6,887 views (32,264 -> 39,151) over the week.
+  - Published/uploaded this week (reconciled 2026-12-25):
+      * 12-20 too-much-licorice Wr0helbcSXo (local MAX fallback) - PUBLIC
+      * 12-21 too-much-nutmeg JtC7tISiGBI (local MAX fallback, Zapier upload) - PUBLIC
+      * 12-23 sneeze _63Dyg0Hhsw (manual session) - PUBLIC 12-23T20:00Z, 130 views
+      * 12-23 garlic 5B42hZ-JUUE (manual session) - scheduled 12-26T20:00Z (off-slot)
+      * 12-23 beetroot GFVM_ZLtvy0 (manual session) - scheduled 12-25T20:00Z (off-slot)
+      * 12-24 button-battery QaGvg6eGPik (local MAX fallback) - PUBLIC 12-24T13:00Z, 369 views
+      * 12-24 lights-sleep 3MejMRUbgEs (manual session) - PUBLIC 12-24T20:00Z, 423 views
+  - Authored for the cloud queue: button-battery (12-21, later rendered locally 12-24),
+    two-magnets (12-25, QA PASS at MAX; READY unused queue 1/2).
+  - Cloud production: 0 videos this week. Scheduled runs 12-21..12-24 failed rc=2 NO READY TOPIC
+    on runner/daily.py parser/quota bugs; fixed and pushed 2026-12-25 (6450568..10f1422).
+  - Gaps: 2026-12-25 cloud produced 0 and local fallback skipped (0 READY unused at quota check)
+    -> ALERT sent. Local fallbacks covered 12-20, 12-21 and 12-24.
+  - YouTube OAuth: official token refreshed 2026-12-24 16:02 PKT; live API reads and
+    scripts/upload_video.py restored.
+  - Facebook: PAUSED all week (channel.yaml facebook.enabled=false) - no Facebook calls.
+  - Housekeeping: 5 unledgered uploads reconciled (button-battery + 4 manual-session uploads),
+    uploads.yaml 52 -> 57, ledger rows added, live_stats.json + stats_history row 2026-12-25.
+
 WORK LOG (last 7 days, from journal)
   2026-12-20 | PENDING | state/uploads.yaml pending_upload_local entries = 0 (50 uploads ledgered, none pending); nothing to upload. | state/uploads.yaml | - | - | NONE
   2026-12-20 | QUOTA | uploads today (PKT) = 0 at quota check (latest uploaded_at 2026-12-19T11:19:30Z = 16:19 PKT 12-19); quota = 3/day, so a local fallback render was due. | - | - | - | FALLBACK DUE

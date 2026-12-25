@@ -5,6 +5,40 @@ CHANNEL
   BodyQuest 3D (@bodyquest_3d)
   Subscribers: 36 | Total views: 39151 | Videos: 48
 
+STATUS TODAY (Friday 2026-12-25, run ~17:20 PKT)
+  - Cloud runs today: no GitHub Actions 'daily' run recorded for 2026-12-25 as of ~17:10 PKT
+    (remaining 13:30 UTC / 18:30 PKT schedule may still fire). Earlier scheduled runs all FAILED:
+    51609616025 12-24T14:57Z (13s), 51362743636 12-23T14:59Z, 51091367235 12-22T15:08Z,
+    50852325960 12-21T16:59Z - rc=2 NO READY TOPIC caused by runner/daily.py parser/quota bugs
+    (topics.yaml block indentation, ready/used fields, uploads_per_day path). Fixed in
+    runner/daily.py; committed + pushed 2026-12-25 (6450568..10f1422) so the next cloud run can
+    pick READY topics. Cloud produced 0 videos today.
+  - Local fallback: uploads today (PKT) = 0 vs quota 3/day, but READY unused queue = 0 at quota
+    check after reconciling 12-24's button-battery (today's authoring topic two-magnets was still
+    mid-QA). No local MAX render produced.
+  - >>> PRODUCTION GAP: cloud 0 + local 0 today -> ALERT email sent immediately. <<<
+  - Reconciled 5 unledgered uploads found live via official API (uploads.yaml 52 -> 57,
+    ledger +6 rows incl. authored two-magnets):
+      * QaGvg6eGPik button-battery - 12-24 local MAX fallback (1219 frames, 50.8 s, QA PASS),
+        uploaded 12-24T11:30:15Z via official scripts/upload_video.py, publishAt 12-24T13:00Z,
+        now PUBLIC, 369 views / 9 likes.
+      * _63Dyg0Hhsw sneeze - manual session, PUBLIC 12-23T20:00:12Z, 130 views (same title as
+        older live OgKfUT0gGH0 - flagged).
+      * 3MejMRUbgEs lights-sleep - manual session, PUBLIC 12-24T20:00:14Z, 423 views.
+      * 5B42hZ-JUUE garlic - manual session, private + publishAt 12-26T20:00Z (off-slot flagged).
+      * GFVM_ZLtvy0 beetroot - manual session, private + publishAt 12-25T20:00Z (off-slot flagged).
+  - Authoring: two-magnets "What Happens If You Swallow Two Magnets?" QA PASS at MAX
+    (facts/two-magnets.json + .shots.js + .claims.csv + .qa.md + qa-sheet.jpg; 47.32 s, 13 lines,
+    13 shots, 8 dated PMID sources). NOT rendered or uploaded. READY unused queue = 1
+    (two-magnets, score 87) - below the target of 2; one more topic due next run.
+  - OAuth: official YouTube Data API token refreshed 2026-12-24 16:02 PKT; live stats reads and
+    scripts/upload_video.py work again (still flag token history/refresh risk).
+  - Pending uploads: 0. Cloud report catches: none. Weekly report due today (Friday) - sent
+    separately; monthly not due (not the 1st).
+  - Git: runner fix + facts/two-magnets.* + episodes/2026-12-24-button-battery + reconciled
+    state/ledger/journal/reports committed and pushed to origin master.
+  - Facebook: PAUSED (channel.yaml facebook.enabled=false) - no Facebook calls of any kind.
+
 TODAY'S WORK (from journal)
   2026-12-25 | CLOUD-CATCHUP | no state/cloud_report_*.md present for 2026-12-25; nothing emailed or moved. | - | - | - | NONE
   2026-12-25 | PENDING | state/uploads.yaml pending_upload_local entries = 0 (57 uploads ledgered after reconciliation; none pending); nothing to upload. | state/uploads.yaml | - | - | NONE
@@ -16,7 +50,7 @@ TODAY'S WORK (from journal)
   2026-12-25 | STATS | live_stats.json refreshed via official YouTube Data API (OAuth token refreshed 2026-12-24 16:02 PKT, reads OK) at 2026-12-25T12:17:47Z: 36 subs / 39,151 views / 48 videos (was 34/35,745/43 on 12-21). Recent: lights-sleep 3MejMRUbgEs PUBLIC 423 views, button-battery QaGvg6eGPik PUBLIC 369 views/9 likes, sneeze _63Dyg0Hhsw PUBLIC 130 views, garlic 5B42hZ-JUUE scheduled private 2026-12-26T20:00Z, beetroot GFVM_ZLtvy0 scheduled private 2026-12-25T20:00Z. stats_history row 2026-12-25 added. | state/live_stats.json + state/stats_history.jsonl | - | - | OK
   2026-12-25 | ALERT | BodyQuest 3D ALERT: production gap 2026-12-25 - cloud produced 0 (no cloud run recorded today; 12-21..12-24 scheduled runs failed rc=2 NO READY TOPIC on runner parser/quota bug, fixed locally and pushed) and local fallback skipped at quota check because READY unused queue = 0 after reconciling 12-24 button-battery; today's authoring two-magnets now READY unused (queue 1, below target 2); 5 unledgered uploads reconciled; OAuth restored 12-24; remaining 13:30 UTC cloud run may still fire on the fixed runner. | - | - | - | GAP
 
-UPLOAD / PUBLISH PIPELINE
+UPLOAD / PUBLISH PIPELINE (reconciled; pending_upload_local = 0)
   - "What Happens If You Swallow A Button Battery?" (QaGvg6eGPik) | "private + publishAt 2026-12-24T13:00:00Z (18:00 PKT); now PUBLIC"
   - "Why Does Beetroot Turn Your Pee Red?" (GFVM_ZLtvy0) | "private + publishAt 2026-12-25T20:00:00Z (01:00 PKT Dec 26)"
   - "Why Does Garlic Breath Last So Long?" (5B42hZ-JUUE) | "private + publishAt 2026-12-26T20:00:00Z (01:00 PKT Dec 27)"

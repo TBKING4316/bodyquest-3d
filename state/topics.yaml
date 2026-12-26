@@ -347,8 +347,9 @@ ideas:
   notes: '13 lines, 47.32 s, 13 shots, am_michael x1.38, 8 dated sources (Alansari 2024 PMID 38403623, Kelaidi 2025 PMID 40943994, Lai 2025 PMID 41239316, Han 2020 PMID 31937446, Seguier-Lipszyc 2022 PMID 35841278, Altokhais 2021 PMID 34422734, Chen 2025 PMID 39761080, Nezhentsev 2026 PMID 42580657). Authored locally 2026-12-24/25 for the cloud queue; QA fixes: S08 count-up layout (number and CHILDREN separated), S02 labels LOOSE MAGNETS / MAGNETIC TILES pulled inside frame and camera re-centred so MAGNET TILES box logo is fully on frame, S13 toy box moved left so logo is fully on frame. NOT rendered or uploaded.'
   used: true
   used_on: "2026-12-25"
-  youtube_id: PENDING_UPLOAD
+  youtube_id: -JJKm0emLI4
   produced_by: cloud
+  notes2: 'Cloud HQ render (run 51803182801) uploaded locally 2026-12-26T11:25Z as -JJKm0emLI4, private + publishAt 2026-12-26T13:00:00Z (18:00 PKT), after cloud upload failed on invalid_grant. QA PASS on artifact sheet + 4 frames.'
 - topic: What happens if you sleep with the lights on?
   score: 82
   why: 'Sleep-hygiene question with a clear mechanism (light sensed through closed lids suppresses melatonin) and high search interest; manual session topic.'
@@ -373,4 +374,12 @@ ideas:
   youtube_id: GFVM_ZLtvy0
   produced_by: manual session (outside this runner; reconciled 2026-12-25)
   notes: 'Manual-session project bq-beetroot (1080x1920, 38 s, QA sheet in project). Uploaded 2026-12-23T17:06:40Z, private + publishAt 2026-12-25T20:00:00Z (01:00 PKT Dec 26 - off the configured 15/18/21 PKT slots, flagged). Not ledgered at the time; reconciled 2026-12-25.'
-last_refreshed: '2026-12-25'
+- topic: What happens if you swallow a water bead?
+  score: 89
+  why: 'Hot 2025-26 parent-safety topic with a counterintuitive mechanism: dry superabsorbent polymer beads are tiny enough to swallow unnoticed, then swell fastest just past the stomach (duodenal pH 6.0: 33.2 mm in 6 h vs 14.6 mm at gastric pH 2.0 in 2026 lab tests) until they plug a young child''s small intestine, and plain X-rays miss them because they are radiolucent. Strong dated evidence: 2026 PRISMA review (Makele 2026: 62 known-age cases, 79% <=18 months, 86% needed surgery, missed beads OR 299.67), 2026 in-vitro pH study (Tirado 2026: 33.2 mm duodenal vs 14.6 mm gastric), 2025 Pediatrics case with acrylamide neurotoxicity (Haugen 2025), 2025 Children series with second operations for missed expanding beads (Schuh 2025), counterweight U.S. poison center series (Dong 2025: 217 cases, 0 obstructions), NEISS +131% ED visits 2021-2022 (Joynes 2024), 2024 NEISS series (Pasman 2024), BMC Pediatr 11-case series (Lei 2026), radiolucency/US-CT (Bollettini 2025). Fresh visuals: live kitchen play island with a glass bowl of colourful hydrated beads; x-ray torso with gel bead dropping, swelling and blocking the duodenum; lab bench with two pH beakers; gut lumen macro plugging with droplets; X-ray vs ultrasound imaging panels; 3D bar chart. Does not reuse the two-magnets, button-battery, nutmeg, licorice, salt or pill spot.'
+  ready: true
+  authored_on: '2026-12-26'
+  facts: facts/water-beads.json + facts/water-beads.shots.js
+  qa: 'facts/water-beads.qa.md - RESULT: PASS (MAX sheet 2026-12-26, 53.89 s)'
+  notes: '13 lines, 53.89 s, 13 shots, 61 cues, am_michael x1.50, 9 dated PubMed-verified sources (Makele 2026 PMID 43077095, Tirado 2026 PMID 41355788, Haugen 2025 PMID 39870106, Dong 2025 PMID 39689629, Joynes 2024 PMID 39096713, Pasman 2024 PMID 39045753, Bollettini 2025 PMID 39644294, Schuh 2025 PMID 40868493, Lei 2026 PMID 41526860). Authored locally 2026-12-26 for the cloud queue; NOT rendered or uploaded. QA fixes: S12 bar chart camera/labels re-centred (55/127/2021/2022 on bar tops), S08 count-up starts on "poison center", S06 lumen swell capped + label anchor moved inward, S11 bottom/source pills moved clear of captions and glass head shell raised so the glowing brain reads, S01/S03 exposure lowered.'
+last_refreshed: '2026-12-26'

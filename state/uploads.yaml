@@ -502,9 +502,16 @@ uploads:
     title: What Happens If You Sleep With The Lights On?
     notes: "Manual-session project bq-lights-sleep (1080x1920, 35 s). Found live via official API 2026-12-25 and reconciled; NOT uploaded by this runner. Off configured slots."
   - file: videos/2026-12-25-two-magnets/two-magnets.mp4
-    youtube_id: PENDING_UPLOAD
-    visibility: pending_upload_local
-    hosted_url: -
-    uploaded_at: "2026-12-25T21:12:47.887268+05:00"
+    file_hash: D4B70FA9A47908978B1B9DE3DEED1AFBABAE10C81A6DE8C2884D660FB33CF547
+    youtube_id: -JJKm0emLI4
+    visibility: "private + publishAt 2026-12-26T13:00:00Z (18:00 PKT)"
+    hosted_url: "GitHub Actions artifact 17859086049 (run 51803182801), downloaded locally for upload"
+    uploaded_at: "2026-12-26T11:25:00Z"
+    produced_at: "2026-12-25T16:12:50Z"
     produced_by: cloud
+    uploaded_by: local-catchup
+    uploaded_via: "scripts/upload_video.py (official OAuth worked locally 2026-12-26; cloud YT_TOKEN secret still invalid_grant)"
+    thumbnail_set: true
+    channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
     title: What Happens If You Swallow Two Magnets?
+    notes: "Cloud HQ render (run 51803182801, 2026-12-25 14:56Z) recovered from Actions artifact 17859086049: 47.32 s, 1080x1920, 24 fps, 26.5 MB. Contact sheet + 4 full frames QA PASS. Episode built at episodes/2026-12-26-two-magnets; uploaded via official scripts/upload_video.py 2026-12-26T11:25Z: -JJKm0emLI4, private + publishAt 2026-12-26T13:00:00Z (18:00 PKT), thumbnail set. Cloud upload had failed on RefreshError invalid_grant."

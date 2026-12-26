@@ -1,0 +1,76 @@
+{
+  "slug": "water-beads",
+  "topic": "What happens if you swallow a water bead?",
+  "title": "What Happens If You Swallow A Water Bead?",
+  "voice": "am_michael",
+  "speed": 1.5,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Makele F, Zhang W, Yang Y. 'Superabsorbent polymer bead ingestion in children: a systematic review of clinical presentation, diagnostic challenges, treatment strategies, and factors associated with serious outcomes.' Pediatr Surg Int 2026;43(1) (PMID 43077095): PRISMA systematic review (PubMed, Embase, Scopus, Web of Science, CNKI searched through March 2026) of 58 reports describing 107 paediatric superabsorbent polymer bead cases; primary analysis of 62 known-age cases: 57/62 (91.9%) underwent at least one procedural intervention and 53/62 (85.5%) underwent surgery; 49/62 (79.0%) were aged 18 months or younger; exploratory analyses associated serious outcomes with multiple-bead ingestion (OR 3.55), multiple gastrointestinal sites (OR 5.19), duodenal involvement (OR 4.48) and retained or missed beads (OR 299.67); imaging in 50/62 cases and findings were discordant in 34/36 (94.4%) cases receiving multiple modalities; ultrasonography had the highest positive-detection proportion (27/32, 84.4%); authors caution the associations are vulnerable to selection bias and confounding.",
+    "Tirado D, Hendrickson RG. 'Effect of various mediums on water bead expansion in acidic and neutral solutions.' Clin Toxicol (Phila) 2026 (PMID 41355788; e-published 2025): in-vitro study of one brand of polyacrylamide expanding water beads in hydrochloric acid pH 2.0 (stomach simulant) and water pH 6.0 (duodenal simulant); largest bead in the gastric simulant control group expanded to 14.6 mm at 6 h; largest bead in the duodenal simulant-only group expanded to 33.2 mm in 6 h; mean expansion rate 0.96 mm/h in gastric simulant vs 2.47 mm/h in duodenal simulant (P<0.05); whole milk or orange juice added to duodenal simulant blunted expansion (18.6 mm and 20.4 mm at 6 h); authors suggest proximal small bowel obstruction from expanding water beads may be explained by the change in acid-base environment from stomach to duodenum.",
+    "Haugen A, Friedman E, Duff I, et al. 'Intestinal Obstruction and Neurotoxicity Associated With Water Bead Ingestion.' Pediatrics 2025;155(2) (PMID 39870106): water beads are superabsorbent polymer balls now sold as sensory toys; upon ingestion they absorb liquid and can increase in volume by more than a hundredfold, causing intestinal obstruction; they are made of polymerized acrylamide monomer, and acrylamide monomer can be toxic at high levels; a 13-month-old presented with vomiting, lethargy, weight loss over weeks, insomnia and facial dermatitis; exploratory laparotomy removed a mass of water beads from the distal small intestine, a second operation removed multiple fragments of water bead material from the large intestine, and after surgery speech, gross and fine motor, sensory and neurological functions continued to worsen.",
+    "Dong C, Oyekanmi O, Deuell Z, Chambers A, Kershner E, Rose SR. 'Outcomes of ingested superabsorbent polymers (\"water beads\"): A poison center study.' Am J Emerg Med 2025;89:24-26 (PMID 39689629): retrospective review of regional poison center records January 2002-April 2023; 217 included cases, 84% of ingestions in children under six years; no patient developed bowel obstruction, no abnormal imaging, no admissions, no major effects or deaths; 54.8% had no clinical effects, 4.1% minor effects; 83.4% monitored at home; authors note bowel obstruction is reported in the literature but appears rare and advise case-by-case clinical evaluation.",
+    "Joynes HJ, Kistamgari S, Casavant MJ, Smith GA. 'Pediatric water bead-related visits to United States emergency departments.' Am J Emerg Med 2024;84:81-86 (PMID 39096713): National Electronic Injury Surveillance System data 2007-2022; 307 reported cases representing an estimated 8,159 ED visits among under-20-year-olds; 55.0% of cases involved children under 5; ingestion was the most common mechanism (45.9%), followed by ear canal insertion (32.6%), nasal insertion (11.7%) and eye injury (8.8%); admission proportion highest among under-5s (10.1%) and that age group accounted for 17 of 19 admissions, all involving ingestion; ED cases increased 130.9% from 55 in 2021 to 127 in 2022.",
+    "Pasman EA, Khan MA, Kolasinski NT, Reeves PT. 'Water bead injuries by children presenting to emergency departments 2013-2023: An expanding issue.' J Pediatr Gastroenterol Nutr 2024;79(3):752-757 (PMID 39045753): NEISS analysis 2013-2023; 226 water bead injuries, 66% ingestion; children under 2 years comprised 29% of injuries; multiple water beads involved in 56% of cases; significant uptrend in water bead injury frequency after 2020; 16 (7%) cases required escalation of care; notes a 2023 product recall described the risk of morbidity and mortality for children ingesting water beads.",
+    "Bollettini T, Mogiatti M, Benigna A, et al. 'Water beads: Expanding toy and \"new\" problem for paediatric surgeons and community.' J Paediatr Child Health 2025 (PMID 39644294): two children with intestinal obstruction after ingestion of superabsorbent polymer water beads; water beads can lead to bowel obstruction that can sometimes be fatal; because water beads are radiolucent, ultrasound or CT scans are crucial for diagnosis; contrast radiography can help; laparotomy with enterotomy is the main surgical approach reported, and one of the two cases was managed endoscopically.",
+    "Schuh JM, Olson HM, Leack KM, et al. 'Tiny Beads, Big Problems: Water Bead Ingestions-A Case Series.' Children (Basel) 2025 (PMID 40868493): three children aged 8-36 months presented after water bead ingestion; two developed clinical small bowel obstruction and required laparotomy, and both required repeat laparotomy after further expansion of previously missed beads; the third ingested dozens of water beads without obstruction; X-rays, cross-sectional imaging and ultrasound gave variable results; variable bead expansion rates can necessitate multiple interventions.",
+    "Lei H, Yang J, Bian H, Duan X, Wang X, Guo Q. 'Superabsorbent polymer beads ingestion by children: a single-center retrospective study of 11 cases.' BMC Pediatr 2026;26(1) (PMID 41526860): 11 children treated September 2018-September 2025, median age 1 year 4 months; median time from ingestion to presentation 12 h and to symptom onset 5 h (range 2-24 h); vomiting 6/11, fever 5/11, irritability 4/11, abdominal distension 3/11; three remained asymptomatic; CT and ultrasound were useful for diagnosis; intestinal obstruction in 5/11; management included laparotomy, endoscopy and enemas."
+  ],
+  "lines": [
+    {
+      "text": "A water bead swallowed by a toddler can swell inside the gut and block it completely.",
+      "caps": "*WATER BEAD | SWALLOWED BY A *TODDLER | CAN *SWELL | INSIDE THE GUT | AND *BLOCK IT | *COMPLETELY"
+    },
+    {
+      "text": "They're superabsorbent polymer balls, sold as sensory toys.",
+      "caps": "THEY'RE *SUPERABSORBENT | *POLYMER BALLS | SOLD AS *SENSORY TOYS"
+    },
+    {
+      "text": "Dry, they're smaller than a pea, so a toddler swallows one unnoticed.",
+      "caps": "DRY, THEY'RE *SMALLER | THAN A *PEA | SO A *TODDLER | SWALLOWS ONE | *UNNOTICED"
+    },
+    {
+      "text": "Then it soaks up fluid and swells to over a hundred times its volume.",
+      "caps": "THEN IT *SOAKS UP | *FLUID | AND *SWELLS | TO OVER | A *HUNDRED TIMES | ITS *VOLUME"
+    },
+    {
+      "text": "In 2026 lab tests, beads swelled fastest just past the stomach: 33 millimeters in six hours.",
+      "caps": "IN *2026 LAB TESTS | BEADS *SWELLED FASTEST | JUST *PAST | THE *STOMACH | *33 MILLIMETERS | IN *SIX HOURS"
+    },
+    {
+      "text": "That's wider than a young child's small intestine, so it can plug the passage.",
+      "caps": "THAT'S *WIDER THAN | A YOUNG CHILD'S | *SMALL INTESTINE | SO IT CAN *PLUG | THE *PASSAGE"
+    },
+    {
+      "text": "A 2026 review: 79 percent of known-age children were under 18 months, and 86 percent needed surgery.",
+      "caps": "A *2026 REVIEW | *79 PERCENT | OF KNOWN-AGE *CHILDREN | WERE UNDER | *18 MONTHS | AND *86 PERCENT | NEEDED *SURGERY"
+    },
+    {
+      "text": "But not every bead causes a blockage. One U.S. poison center tracked 217 cases and found none.",
+      "caps": "BUT *NOT EVERY BEAD | CAUSES A *BLOCKAGE | ONE U.S. *POISON CENTER | TRACKED *217 CASES | AND FOUND *NONE"
+    },
+    {
+      "text": "X-rays miss them, because water beads are radiolucent. Ultrasound and CT find them.",
+      "caps": "*X-RAYS MISS THEM | WATER BEADS ARE | *RADIOLUCENT | *ULTRASOUND AND CT | *FIND THEM"
+    },
+    {
+      "text": "Some children need a second operation, because missed beads keep swelling.",
+      "caps": "SOME CHILDREN NEED | A *SECOND OPERATION | BECAUSE *MISSED BEADS | KEEP *SWELLING"
+    },
+    {
+      "text": "The beads are made with acrylamide, which can be toxic to nerves at high levels.",
+      "caps": "THE BEADS ARE MADE | WITH *ACRYLAMIDE | WHICH CAN BE | *TOXIC TO NERVES | AT *HIGH LEVELS"
+    },
+    {
+      "text": "In the U.S., emergency visits for water beads jumped 131 percent from 2021 to 2022.",
+      "caps": "IN THE *U.S. | *EMERGENCY VISITS | FOR WATER BEADS | JUMPED *131 PERCENT | FROM *2021 TO 2022"
+    },
+    {
+      "text": "So if your child swallowed a water bead, would you recognize the warning signs?",
+      "caps": "SO IF YOUR CHILD | SWALLOWED A *WATER BEAD | WOULD YOU *RECOGNIZE | THE *WARNING SIGNS?"
+    }
+  ]
+}

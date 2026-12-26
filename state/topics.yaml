@@ -383,3 +383,7 @@ ideas:
   qa: 'facts/water-beads.qa.md - RESULT: PASS (MAX sheet 2026-12-26, 53.89 s)'
   notes: '13 lines, 53.89 s, 13 shots, 61 cues, am_michael x1.50, 9 dated PubMed-verified sources (Makele 2026 PMID 43077095, Tirado 2026 PMID 41355788, Haugen 2025 PMID 39870106, Dong 2025 PMID 39689629, Joynes 2024 PMID 39096713, Pasman 2024 PMID 39045753, Bollettini 2025 PMID 39644294, Schuh 2025 PMID 40868493, Lei 2026 PMID 41526860). Authored locally 2026-12-26 for the cloud queue; NOT rendered or uploaded. QA fixes: S12 bar chart camera/labels re-centred (55/127/2021/2022 on bar tops), S08 count-up starts on "poison center", S06 lumen swell capped + label anchor moved inward, S11 bottom/source pills moved clear of captions and glass head shell raised so the glowing brain reads, S01/S03 exposure lowered.'
 last_refreshed: '2026-12-26'
+  used: true
+  used_on: "2026-12-26"
+  youtube_id: PENDING_UPLOAD
+  produced_by: cloud

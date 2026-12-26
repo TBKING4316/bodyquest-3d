@@ -515,3 +515,10 @@ uploads:
     channel: "Entertainment-with-king (UCLCWgg7WdcQ10JGh5X8XG7w)"
     title: What Happens If You Swallow Two Magnets?
     notes: "Cloud HQ render (run 51803182801, 2026-12-25 14:56Z) recovered from Actions artifact 17859086049: 47.32 s, 1080x1920, 24 fps, 26.5 MB. Contact sheet + 4 full frames QA PASS. Episode built at episodes/2026-12-26-two-magnets; uploaded via official scripts/upload_video.py 2026-12-26T11:25Z: -JJKm0emLI4, private + publishAt 2026-12-26T13:00:00Z (18:00 PKT), thumbnail set. Cloud upload had failed on RefreshError invalid_grant."
+  - file: videos/2026-12-26-water-beads/water-beads.mp4
+    youtube_id: PENDING_UPLOAD
+    visibility: pending_upload_local
+    hosted_url: -
+    uploaded_at: "2026-12-26T20:38:49.666611+05:00"
+    produced_by: cloud
+    title: What Happens If You Swallow A Water Bead?
